@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Sprawdza ceny lotów bezpośrednich/czarterów i wysyła powiadomienia przez ntfy."""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from html.parser import HTMLParser
+
+MONTHS = {m: i + 1 for i, m in enumerate("sty lut mar kwi maj cze lip sie wrz paź lis gru".split())}
+ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl"}
+UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/605.1.15"
+
+
+class _Text(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self.skip += 1
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if not self.skip and data.strip():
+            self.parts.append(data.strip())
+
+
+def to_text(html):
+    p = _Text()
+    p.feed(html)
+    return re.sub(r"\s+", " ", " ".join(p.parts))
+
+
+def num(s):
+    return int(re.sub(r"\D", "", s))
+
+
+PRICE = r"(\d{1,3}(?:\s?\d{3})*)\s*zł"
+
+
+def parse_rainbow(text):
+    """Ceny w obie strony: najtańsza w każdym miesiącu + najtańsza oferta z datami."""
+    offers = []
+    for price, mon, year in re.findall(PRICE + r"\s+(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|paź|lis|gru)\s+(20\d\d)", text):
+        offers.append({"key": f"{year}-{MONTHS[mon]:02d}", "price": num(price),
+                       "when": f"najtaniej w: {mon} {year}"})
+    m = re.search(r"Wylot (\d\d\.\d\d\.20\d\d):\s*" + PRICE + r"/os\.\s*Powrót (\d\d\.\d\d\.20\d\d):\s*" + PRICE, text)
+    if m:
+        offers.append({"key": f"{m[1]}-{m[3]}", "price": num(m[2]) + num(m[4]), "when": f"{m[1]} – {m[3]}"})
+    return offers
+
+
+def guess_date(day, mon, today):
+    d = dt.date(today.year, MONTHS[mon], int(day))
+    return d if d >= today else d.replace(year=today.year + 1)
+
+
+def parse_itaka(text, today=None):
+    """Lista ofert w obie strony z datami."""
+    today = today or dt.date.today()
+    mon = r"(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|paź|lis|gru)"
+    found = {}
+    for block in text.split("Wylot:")[1:]:
+        dates = re.match(r"\s*\w+,\s*(\d{1,2}) " + mon + r".*?Powrót:\s*\w+,\s*(\d{1,2}) " + mon, block)
+        price = re.search(PRICE + r"\s*/os", block)
+        if not dates or not price:
+            continue
+        out = guess_date(dates[1], dates[2], today)
+        back = guess_date(dates[3], dates[4], today)
+        origin = re.search(r"((?:Warszawa|Katowice|Poznań|Gdańsk|Wrocław|Kraków|Łódź|Rzeszów|Szczecin|Bydgoszcz|Lublin)[\w-]*)\s+\d\d:\d\d", block)
+        origin = origin[1] if origin else "Polska"
+        key = f"{origin}-{out}-{back}"
+        offer = {"key": key, "price": num(price[1]),
+                 "when": f"{out:%d.%m.%Y} – {back:%d.%m.%Y}, {origin}"}
+        if key not in found or offer["price"] < found[key]["price"]:
+            found[key] = offer
+    return list(found.values())
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pl-PL,pl"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def google_flights(dest, key, today):
+    """Rejsowe loty bez przesiadek (np. LOT WAW-BKK) przez SerpApi. 3 terminy na wywołanie."""
+    offers = []
+    for i, weeks in enumerate((4, 8, 12)):
+        out = today + dt.timedelta(weeks=weeks)
+        back = out + dt.timedelta(days=14)
+        q = {"engine": "google_flights", "departure_id": "WAW", "arrival_id": dest["iata"],
+             "outbound_date": out.isoformat(), "return_date": back.isoformat(),
+             "stops": "1", "currency": "PLN", "hl": "pl", "api_key": key}
+        data = json.loads(get("https://serpapi.com/search.json?" + urllib.parse.urlencode(q)))
+        prices = [f["price"] for k in ("best_flights", "other_flights") for f in data.get(k, []) if "price" in f]
+        if prices:
+            link = data.get("search_metadata", {}).get("google_flights_url", "https://www.google.com/travel/flights")
+            offers.append({"key": f"{out}-{back}", "price": min(prices), "url": link,
+                           "when": f"{out:%d.%m.%Y} – {back:%d.%m.%Y}, Warszawa"})
+    return offers
+
+
+def push(title, message, url=None):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        print("BRAK NTFY_TOPIC – nie wysłano:", title)
+        return False
+    body = {"topic": topic, "title": title, "message": message, "priority": 5, "tags": ["airplane"]}
+    if url:
+        body["click"] = url
+    req = urllib.request.Request("https://ntfy.sh", json.dumps(body).encode(), {"Content-Type": "application/json"})
+    urllib.request.urlopen(req, timeout=30).read()
+    return True
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save(path, obj):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+def select_new(offers, seen):
+    """Oferty w progu, których jeszcze nie zgłoszono albo które staniały (od najtańszej)."""
+    hits = [o for o in offers if o["price"] <= o["limit"] and o["price"] < seen.get(o["id"], 10**9)]
+    return sorted(hits, key=lambda o: o["price"])
+
+
+def main():
+    if os.environ.get("TEST_PUSH") == "true":
+        push("Test powiadomień", "Działa. Tak będą przychodzić okazje.")
+    config = load("config.json", {})
+    catalog = load("destinations.json", []) + config.get("custom", [])
+    state = load("state.json", {"seen": {}, "fails": {}, "google_day": ""})
+    old = load("data.json", {"offers": []})
+    today = dt.date.today()
+    serp = os.environ.get("SERPAPI_KEY")
+    google_due = bool(serp) and state.get("google_day") != today.isoformat()
+    offers, status = [], {}
+
+    for dest in catalog:
+        rule = config.get("destinations", {}).get(dest["id"], {})
+        if not rule.get("enabled"):
+            continue
+        sources = [("Rainbow", u, parse_rainbow) for u in dest.get("rainbow", [])]
+        sources += [("Itaka", u, parse_itaka) for u in dest.get("itaka", [])]
+        for name, url, parser in sources:
+            label = f"{name} {dest['name']} {urllib.parse.urlparse(url).path.rstrip('/').split('/')[-1]}"
+            try:
+                parts = urllib.parse.urlparse(url)
+                if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
+                    raise ValueError("niedozwolony adres")
+                found = parser(to_text(get(url)))
+                status[label] = f"{len(found)} ofert" if found else "0 ofert"
+                if not found:
+                    raise ValueError("nie znaleziono cen")
+                state["fails"].pop(label, None)
+                for o in found:
+                    offers.append({**o, "url": url, "source": name, "dest": dest["name"],
+                                   "id": f"{name}:{dest['id']}:{o['key']}", "limit": rule.get("max", 0)})
+            except Exception as e:
+                status[label] = f"błąd: {e}"
+                state["fails"][label] = state["fails"].get(label, 0) + 1
+                if state["fails"][label] == 6:
+                    push("Źródło nie działa", f"{label}: {e}. Sprawdzaj tę stronę ręcznie.", url)
+            time.sleep(2)
+
+        if dest.get("iata") and serp:
+            prefix = f"Google:{dest['id']}:"
+            if google_due:
+                try:
+                    found = google_flights(dest, serp, today)
+                    status[f"Google Flights {dest['name']}"] = f"{len(found)} ofert"
+                    for o in found:
+                        offers.append({**o, "source": "Google Flights", "dest": dest["name"],
+                                       "id": prefix + o["key"], "limit": rule.get("max", 0)})
+                except Exception as e:
+                    status[f"Google Flights {dest['name']}"] = f"błąd: {type(e).__name__}"
+            else:
+                offers += [{**o, "limit": rule.get("max", 0)} for o in old["offers"] if o["id"].startswith(prefix)]
+    if google_due:
+        state["google_day"] = today.isoformat()
+
+    new = select_new(offers, state["seen"])
+    by_dest = {}
+    for o in new:
+        by_dest.setdefault(o["dest"], []).append(o)
+    for dest, items in by_dest.items():
+        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" for o in items[:5]]
+        if len(items) > 5:
+            lines.append(f"…i {len(items) - 5} więcej w aplikacji")
+        if push(f"Okazja: {dest} od {items[0]['price']} zł", "\n".join(lines), items[0]["url"]):
+            for o in items:
+                state["seen"][o["id"]] = o["price"]
+
+    # Gdy oferta wróci powyżej progu, zapomnij ją – kolejny spadek znów powiadomi.
+    for o in offers:
+        if o["price"] > o["limit"]:
+            state["seen"].pop(o["id"], None)
+
+    offers.sort(key=lambda o: o["price"])
+    save("state.json", state)
+    save("data.json", {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
+                       "status": status, "offers": offers[:200]})
+    print(json.dumps(status, ensure_ascii=False, indent=1))
+    if status and all(v.startswith(("błąd", "0 ")) for v in status.values()):
+        sys.exit("Żadne źródło nie odpowiedziało poprawnie")
+
+
+if __name__ == "__main__":
+    main()

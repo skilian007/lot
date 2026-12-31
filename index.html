@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Okazje lotów">
+<link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
+<title>Okazje lotów</title>
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--fg:#111;--mut:#6b6b70;--acc:#0a66d8;--ok:#127a35}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--fg:#f5f5f7;--mut:#9a9aa0;--acc:#4da0ff;--ok:#4cd471}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 16px 40px}
+h1{font-size:28px}h2{font-size:14px;color:var(--mut);text-transform:uppercase;margin:24px 4px 8px}
+.card{background:var(--card);border-radius:12px;padding:12px;margin-bottom:8px}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+input,button{font:inherit;color:inherit;border-radius:8px;border:1px solid #8884;background:transparent;padding:8px}
+input[type=number]{width:90px}input[type=checkbox]{width:22px;height:22px}
+input.wide{width:100%;box-sizing:border-box;margin:4px 0}
+button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-top:8px}
+.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
+</style></head><body>
+<h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small>
+<h2>Kierunki i maks. cena (zł/os., w obie strony)</h2>
+<div id="dest"></div><button id="save">Zapisz ustawienia</button>
+<h2>Znalezione loty</h2><div id="offers"></div>
+<h2>Dodaj kierunek</h2>
+<div class="card">
+<input class="wide" id="cName" placeholder="Nazwa, np. Wietnam – Phu Quoc">
+<input class="wide" id="cRain" placeholder="Adres z r.pl/bilety-czarterowe/…">
+<input class="wide" id="cIta" placeholder="Adres z itaka.pl/bilety-lotnicze/…">
+<input class="wide" id="cIata" placeholder="Kod lotniska (opcjonalnie), np. PQC">
+<button id="add">Dodaj i zapisz</button></div>
+<h2>Połączenie z GitHubem</h2>
+<div class="card"><small>Token potrzebny tylko do zapisywania ustawień. Zostaje w tym telefonie.</small>
+<input class="wide" id="token" type="password" placeholder="github_pat_…"></div>
+<script>
+const $=id=>document.getElementById(id);
+const owner=location.hostname.split('.')[0], repo=location.pathname.split('/')[1];
+const api=`https://api.github.com/repos/${owner}/${repo}/contents/config.json`;
+const raw=f=>`https://raw.githubusercontent.com/${owner}/${repo}/main/${f}?t=${Date.now()}`;
+const store={get(){try{return localStorage.getItem('t')||''}catch{return''}},set(v){try{localStorage.setItem('t',v)}catch{}}};
+let cfg={destinations:{},custom:[]}, catalog=[], sha=null;
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const headers=()=>Object.assign({Accept:'application/vnd.github+json'},$('token').value?{Authorization:'Bearer '+$('token').value.trim()}:{});
+
+function renderDest(){
+  $('dest').replaceChildren(...catalog.concat(cfg.custom).map(d=>{
+    const r=cfg.destinations[d.id]||{enabled:false,max:4000};
+    const on=el('input',{type:'checkbox',checked:r.enabled}), max=el('input',{type:'number',value:r.max,step:100,inputMode:'numeric'});
+    on.onchange=max.onchange=()=>cfg.destinations[d.id]={enabled:on.checked,max:+max.value};
+    return el('div',{className:'card row'},el('label',{className:'row'},on,d.name),max);
+  }));
+}
+function renderData(d){
+  const when=d.checked?new Date(d.checked).toLocaleString('pl-PL'):'jeszcze nie';
+  const bad=Object.entries(d.status||{}).filter(([,v])=>/^(błąd|0 )/.test(v));
+  $('info').textContent=`Ostatnie sprawdzenie: ${when}`+(bad.length?` · nie działa: ${bad.map(b=>b[0]).join(', ')}`:'');
+  $('offers').replaceChildren(...(d.offers.length?d.offers.slice(0,60).map(o=>{
+    const limit=o.limit||0;
+    const a=el('a',{textContent:`Otwórz w ${o.source}`,target:'_blank',rel:'noopener'});
+    if(/^https:\/\//.test(o.url))a.href=o.url;
+    return el('div',{className:'card'},
+      el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:`${o.price} zł`}),
+      el('div',{textContent:o.dest}),el('small',{textContent:o.when}),el('div',{},a));
+  }):[el('div',{className:'card',textContent:'Brak danych. Poczekaj na pierwsze sprawdzenie.'})]));
+}
+async function load(){
+  $('token').value=store.get();
+  try{
+    catalog=await (await fetch(raw('destinations.json'))).json();
+    const r=await fetch(api,{headers:headers(),cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    const j=await r.json(); sha=j.sha;
+    cfg=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));
+    cfg.custom??=[]; renderDest();
+    renderData(await (await fetch(raw('data.json'))).json());
+  }catch(e){$('info').textContent='Nie udało się wczytać danych ('+e.message+'). Spróbuj za chwilę.'}
+}
+async function save(){
+  if(!sha)return alert('Ustawienia nie są wczytane – odśwież stronę.');
+  if(!$('token').value)return alert('Najpierw wklej token na dole strony.');
+  store.set($('token').value.trim());
+  const bytes=new TextEncoder().encode(JSON.stringify(cfg,null,1));
+  const r=await fetch(api,{method:'PUT',headers:headers(),body:JSON.stringify({message:'ustawienia',sha,content:btoa(String.fromCharCode(...bytes))})});
+  if(r.ok){sha=(await r.json()).content.sha;alert('Zapisane. Sprawdzenie ruszy za chwilę.')}
+  else alert('Błąd zapisu '+r.status+'. Sprawdź token.');
+}
+$('save').onclick=save;
+$('add').onclick=()=>{
+  const name=$('cName').value.trim(), r=$('cRain').value.trim(), i=$('cIta').value.trim(), iata=$('cIata').value.trim().toUpperCase();
+  if(!name||!(r||i||iata))return alert('Podaj nazwę i przynajmniej jeden adres lub kod lotniska.');
+  const d={id:'c'+Date.now(),name,rainbow:r?[r]:[],itaka:i?[i]:[]}; if(iata)d.iata=iata;
+  cfg.custom.push(d); cfg.destinations[d.id]={enabled:true,max:4000}; renderDest(); save();
+};
+load();
+</script></body></html>

@@ -1,0 +1,8 @@
+{
+ "destinations": {
+  "bangkok": {"enabled": true, "max": 3500},
+  "phuket": {"enabled": true, "max": 4000},
+  "krabi": {"enabled": true, "max": 4000}
+ },
+ "custom": []
+}
