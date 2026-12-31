@@ -79,6 +79,14 @@
   "w-egzotyka": {
    "enabled": true,
    "max": 3000
+  },
+  "penang": {
+   "enabled": true,
+   "max": 4000
+  },
+  "dubaj": {
+   "enabled": true,
+   "max": 4000
   }
  },
  "custom": []
