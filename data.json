@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T16:02+00:00",
+ "checked": "2026-12-31T16:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -43,7 +43,6 @@
   "TUI wycieczka Wycieczka: Malediwy oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Malediwy malediwy": "10 ofert",
   "Rainbow wycieczka Wycieczka: Mauritius mauritius": "10 ofert",
-  "Rainbow wycieczka Wycieczka: Kuba (Cayo Largo) cayo-largo": "10 ofert",
   "Itaka wycieczka Wycieczka: inne dalekie kierunki egzotyka-last-minute": "5 ofert",
   "Serwis fly4free.pl": "brak pasujących wpisów",
   "Serwis mlecznepodroze.pl": "3 pasujących",
@@ -135,16 +134,6 @@
    "limit": 4000
   },
   {
-   "key": "2027-01-02-Warszawa- - Kapadocja - Riwiera Egejska - Riwiera Turecka Turcja - Smak Orientu",
-   "price": 2429,
-   "when": "02.01.2027 (8 dni), Warszawa ·  - Kapadocja - Riwiera Egejska - Riwiera Turecka Turcja - Smak Orientu",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa- - Kapadocja - Riwiera Egejska - Riwiera Turecka Turcja - Smak Orientu",
-   "limit": 3000
-  },
-  {
    "key": "2027-03-15-2027-03-29",
    "price": 2773,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAzLTE1KABqBwgBEgNXQVdyBwgBEgNKRksaIBIKMjAyNy0wMy0yOSgAagcIARIDSkZLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -212,16 +201,6 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-02",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Porto Bello Hotel",
-   "price": 3482,
-   "when": "02.01.2027 (8 dni), Warszawa · Last Minute! Wypoczynek • Turcja: Riwiera Turecka Porto Bello Hotel",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Porto Bello Hotel",
    "limit": 3000
   },
   {
@@ -332,16 +311,6 @@
    "source": "Itaka",
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Katowice-2027-03-18-2027-03-25",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Warszawa-ły Last Minute! Wypoczynek • Turcja: Riwiera Turecka Sunprime C-Lounge",
-   "price": 3853,
-   "when": "02.01.2027 (8 dni), Warszawa · ły Last Minute! Wypoczynek • Turcja: Riwiera Turecka Sunprime C-Lounge",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-ły Last Minute! Wypoczynek • Turcja: Riwiera Turecka Sunprime C-Lounge",
    "limit": 3000
   },
   {
@@ -525,16 +494,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Adalya Elite Lara",
-   "price": 4032,
-   "when": "02.01.2027 (8 dni), Warszawa · Last Minute! Wypoczynek • Turcja: Riwiera Turecka Adalya Elite Lara",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Adalya Elite Lara",
-   "limit": 3000
-  },
-  {
    "key": "2027-02",
    "price": 4046,
    "when": "najtaniej w: lut 2027",
@@ -542,36 +501,6 @@
    "source": "Rainbow",
    "dest": "Kenia – Mombasa",
    "id": "Rainbow:mombasa:2027-02",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Poznań-Last Minute! Wypoczynek • Portugalia: Madera Orca Praia",
-   "price": 4076,
-   "when": "02.01.2027 (9 dni), Poznań · Last Minute! Wypoczynek • Portugalia: Madera Orca Praia",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Poznań-Last Minute! Wypoczynek • Portugalia: Madera Orca Praia",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Taj Mahal",
-   "price": 4152,
-   "when": "02.01.2027 (8 dni), Warszawa · Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Taj Mahal",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Taj Mahal",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Poznań-zd + wypoczynek • Portugalia: Madera Madera - Festiwal wiecznej wiosny",
-   "price": 4185,
-   "when": "02.01.2027 (9 dni), Poznań · zd + wypoczynek • Portugalia: Madera Madera - Festiwal wiecznej wiosny",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Poznań-zd + wypoczynek • Portugalia: Madera Madera - Festiwal wiecznej wiosny",
    "limit": 3000
   },
   {
@@ -812,16 +741,6 @@
    "source": "Rainbow",
    "dest": "Tanzania – Zanzibar",
    "id": "Rainbow:zanzibar:2027-01",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Rzeszów-st Minute! Wypoczynek • Egipt: Marsa Alam Protels Crystal Beach Resort",
-   "price": 4253,
-   "when": "02.01.2027 (8 dni), Rzeszów · st Minute! Wypoczynek • Egipt: Marsa Alam Protels Crystal Beach Resort",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Rzeszów-st Minute! Wypoczynek • Egipt: Marsa Alam Protels Crystal Beach Resort",
    "limit": 3000
   },
   {
@@ -1102,26 +1021,6 @@
    "source": "Rainbow",
    "dest": "Tanzania – Zanzibar",
    "id": "Rainbow:zanzibar:2027-02",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Warszawa-nute! Wypoczynek • Turcja: Riwiera Turecka Seaden Quality Resort & SPA",
-   "price": 4532,
-   "when": "02.01.2027 (8 dni), Warszawa · nute! Wypoczynek • Turcja: Riwiera Turecka Seaden Quality Resort & SPA",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-nute! Wypoczynek • Turcja: Riwiera Turecka Seaden Quality Resort & SPA",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Wings",
-   "price": 4532,
-   "when": "02.01.2027 (8 dni), Warszawa · Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Wings",
-   "url": "https://r.pl/kuba/cayo-largo/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kuba (Cayo Largo)",
-   "id": "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa-Last Minute! Wypoczynek • Turcja: Riwiera Turecka Royal Wings",
    "limit": 3000
   },
   {
@@ -4065,6 +3964,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Poznań-etnamu z Phu Quoc Amerys Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "price": 10186,
+   "when": "03.01.2027 (16 dni), Poznań · etnamu z Phu Quoc Amerys Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-etnamu z Phu Quoc Amerys Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "price": 10200,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -4332,16 +4241,6 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA-2027-02-13-Warszawa-Okęcie",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Poznań-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "price": 11614,
-   "when": "03.01.2027 (16 dni), Poznań · etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
    "limit": 3000
   },
   {
@@ -4675,13 +4574,13 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000
   },
   {
