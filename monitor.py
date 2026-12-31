@@ -184,7 +184,10 @@ def parse_tui(text):
 # Dalekie kierunki szukane w tytułach wpisów.
 FAR = re.compile(r"Tajland|Bangkok|Phuket|Krabi|Meksyk|Cancun|Dominikan|Punta Cana|\bKub(a|y|ę|ie)\b|Keni[aięą]|Mombas|Zanzibar|"
                  r"Malediw|Mauritius|Seszel|Sri Lan|Cejlon|Wietnam|Phu Quoc|\bBali\b|Indonez|Japoni|Tokio|Filipin|Brazyli|"
-                 r"Argentyn|Kolumbi|\bPeru\b|Kostaryk|\bUSA\b|Stan\w* Zjednoczon|Now\w+ Jork|Miami|Chicago|Los Angeles|Floryd|Hawaj", re.I)
+                 r"Argentyn|Kolumbi|\bPeru\b|Kostaryk|\bUSA\b|Stan\w* Zjednoczon|Now\w+ Jork|Miami|Chicago|Los Angeles|Floryd|Hawaj|"
+                 r"\bChin(y|ach|ami|om)?\b|chińsk|Pekin|Szanghaj|Hainan|Hajnan|Hongkong|Hong Kong|Makau|"
+                 r"\bKore(a|i|ę|ą)\b|Seul|\bRPA\b|Kapsztad|Południow\w+ Afry|\bIndi(e|i|ach|om)\b|Delhi|Mumbaj|\bGoa\b|"
+                 r"Kanad|Toronto|Vancouver|Australi|Sydney|Now\w+ Zeland", re.I)
 FOREIGN = re.compile(r"\bz (Berlina|Pragi|Wiednia|Wilna|Budapesztu|Londynu|Frankfurtu|Mediolanu|Rzymu|Paryża|Sztokholmu|Kopenhagi|Bratysławy)\b")
 
 
@@ -338,9 +341,16 @@ def main():
     serp = os.environ.get("SERPAPI_KEY")
     offers, status = [], {}
     # Darmowy limit SerpApi: 7 zapytań dziennie. Pierwszy kierunek (Bangkok) dostaje resztę po 1 dla pozostałych.
-    google_ids = [d["id"] for d in catalog if d.get("iata") and config.get("destinations", {}).get(d["id"], {}).get("enabled")]
+    google_ids = [d["id"] for d in catalog if d.get("iata")
+                  and config.get("destinations", {}).get(d["id"], {"enabled": d.get("nowy")}).get("enabled")]
     google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}/{len(google_ids)}"
     google_due = bool(serp) and state.get("google_day") != google_stamp
+    # Więcej kierunków niż zapytań: pierwszy codziennie, pozostałe po kolei.
+    google_today = google_ids
+    if len(google_ids) > len(GOOGLE_DATES):
+        rest, n = google_ids[1:], len(GOOGLE_DATES) - 1
+        start = today.toordinal() * n % len(rest)
+        google_today = google_ids[:1] + [rest[(start + i) % len(rest)] for i in range(n)]
     diag = {}
     for dest in catalog:
         rule = config.get("destinations", {}).get(dest["id"]) or ({"enabled": True, "max": 3000} if dest.get("feeds") or dest.get("nowy") else {})
@@ -418,12 +428,12 @@ def main():
 
         if dest.get("iata") and serp:
             prefix = f"Google:{dest['id']}:"
-            if google_due:
+            if google_due and dest["id"] in google_today:
                 try:
                     found = google_flights(dest, serp, today,
                                            max(1, len(GOOGLE_DATES) - len(google_ids) + 1) if dest["id"] == google_ids[0] else 1,
                                            0 if dest["id"] == google_ids[0] else today.toordinal())
-                    status[f"Google Flights {dest['name']}"] = f"{len(found)} ofert"
+                    status[f"Google Flights {dest['name']}"] = f"{len(found)} ofert" if found else "brak lotów bez przesiadek w sprawdzonych terminach"
                     for o in found:
                         offers.append({**o, "source": "Google Flights", "dest": dest["name"],
                                        "id": prefix + o["key"], "limit": rule.get("max", 0)})
