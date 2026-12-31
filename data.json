@@ -1,13 +1,53 @@
 {
- "checked": "2026-12-31T14:01+00:00",
+ "checked": "2026-12-31T14:06+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert"
  },
  "offers": [
+  {
+   "key": "2027-01",
+   "price": 2100,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-01",
+   "limit": 4000
+  },
+  {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-02",
+   "limit": 3500
+  },
+  {
+   "key": "2027-01",
+   "price": 3699,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 3500
+  },
+  {
+   "key": "2027-03",
+   "price": 3949,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-03",
+   "limit": 3500
+  },
   {
    "key": "2027-04-06-2027-04-16",
    "price": 4148,
@@ -17,6 +57,16 @@
    "dest": "Tajlandia – Bangkok",
    "id": "Google:bangkok:2027-04-06-2027-04-16",
    "limit": 3500
+  },
+  {
+   "key": "2027-03",
+   "price": 4899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-03",
+   "limit": 4000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
@@ -57,6 +107,16 @@
    "dest": "Tajlandia – Bangkok",
    "id": "Google:bangkok:2027-02-28-2027-03-07",
    "limit": 3500
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-02",
+   "limit": 4000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-24-2027-02-08",
