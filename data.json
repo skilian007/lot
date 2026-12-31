@@ -1,8 +1,9 @@
 {
- "checked": "2026-12-31T13:45+00:00",
+ "checked": "2026-12-31T13:51+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
+  "Google Flights Tajlandia – Bangkok": "2 ofert",
   "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert"
@@ -76,6 +77,16 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-11-2027-01-19",
+   "limit": 3500
+  },
+  {
+   "key": "2027-02-25-2027-03-11",
+   "price": 5298,
+   "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAyLTI1KABqBwgBEgNXQVdyBwgBEgNCS0saIBIKMjAyNy0wMy0xMSgAagcIARIDQktLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
+   "when": "25.02.2027 – 11.03.2027, Warszawa",
+   "source": "Google Flights",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Google:bangkok:2027-02-25-2027-03-11",
    "limit": 3500
   },
   {
@@ -477,6 +488,16 @@
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-03-07-2027-03-22",
    "limit": 4000
+  },
+  {
+   "key": "2027-01-28-2027-02-11",
+   "price": 6716,
+   "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAxLTI4KABqBwgBEgNXQVdyBwgBEgNCS0saIBIKMjAyNy0wMi0xMSgAagcIARIDQktLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
+   "when": "28.01.2027 – 11.02.2027, Warszawa",
+   "source": "Google Flights",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Google:bangkok:2027-01-28-2027-02-11",
+   "limit": 3500
   }
  ]
 }
