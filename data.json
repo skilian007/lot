@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T18:17+00:00",
+ "checked": "2026-12-31T18:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2646,6 +2646,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "price": 6994,
+   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "limit": 3000
+  },
+  {
    "key": "Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
    "price": 6999,
    "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Phuket Hotel Mida Grande Resort Phuket",
@@ -3186,16 +3196,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "price": 8001,
-   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
    "price": 8002,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
@@ -3436,16 +3436,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
-   "price": 8608,
-   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Gdańsk-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8616,
    "when": "14.01 – 22.01.2027 (7 nocy), Gdańsk · HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3543,6 +3533,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "TUI wycieczka:w-meksyk:2027-01-15-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-19-Kraków-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
+   "price": 8841,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
    "limit": 3000
   },
   {
@@ -3806,16 +3806,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
-   "price": 9377,
-   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
-   "limit": 3000
-  },
-  {
    "key": "Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
    "price": 9399,
    "when": "13.01 – 21.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino",
@@ -3866,13 +3856,13 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-11-Warszawa-Chopina-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
-   "price": 9750,
-   "when": "11.01 – 20.01.2027 (7 nocy), Warszawa-Chopina · 1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
+   "key": "2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
+   "price": 9740,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-11-Warszawa-Chopina-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
    "limit": 3000
   },
   {
@@ -3946,16 +3936,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
-   "price": 10100,
-   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Warszawa-te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
    "price": 10104,
    "when": "14.01.2027 (11 dni), Warszawa · te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
@@ -3976,6 +3956,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 10132,
+   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "price": 10200,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -3983,16 +3973,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10239,
-   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000
   },
   {
@@ -4013,6 +3993,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
+   "price": 10326,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "limit": 3000
   },
   {
@@ -4106,16 +4096,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-13-Kraków-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10724,
-   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
    "price": 10871,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
@@ -4156,6 +4136,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Kraków-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 11045,
+   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-19-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
    "price": 11100,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4193,6 +4183,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
+   "price": 11235,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
    "limit": 3000
   },
   {
@@ -4576,13 +4576,13 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000
   },
   {
