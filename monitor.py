@@ -321,6 +321,23 @@ def save(path, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
+def mark_seen_at(offers, state, now):
+    """Dopisuje ofertom „seen_at”: kiedy monitor pierwszy raz zobaczył je w tej cenie."""
+    start = "first" not in state  # przy pierwszym uruchomieniu nie wiemy, od kiedy wiszą
+    old = state.get("first", {})
+    # Krótka przerwa (np. strona nie odpowiedziała) nie zeruje czasu; po 30 minutach zapominamy.
+    limit = (now - dt.timedelta(minutes=30)).isoformat(timespec="minutes")
+    stamp = now.isoformat(timespec="minutes")
+    first = {k: v for k, v in old.items() if v[1] >= limit}
+    for o in offers:
+        k = f"{o['id']}|{o['price']}"
+        since = first[k][0] if k in first else "" if start else stamp
+        first[k] = [since, stamp]
+        if since:
+            o["seen_at"] = since
+    state["first"] = first
+
+
 def select_new(offers, seen):
     """Oferty w progu, których jeszcze nie zgłoszono albo których cena się zmieniła (od najtańszej)."""
     hits = [o for o in offers if o["price"] <= o["limit"] and o["price"] != seen.get(o["id"])]
@@ -454,6 +471,7 @@ def main():
     # Wpisy szybko znikają z kanałów, więc w aplikacji trzymamy je przez 3 dni.
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat(timespec="minutes")
     kept = [o for o in old["offers"] if o.get("source") == "Serwis" and o["id"] not in ids and o.get("date", "") > cutoff]
+    mark_seen_at(offers, state, dt.datetime.now(dt.timezone.utc))
     new = select_new(offers, state["seen"])
     offers += kept
     by_dest = {}

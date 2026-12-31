@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-v="7"><head><meta charset="utf-8">
+<html lang="pl" data-v="8"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Okazje lotów">
@@ -122,6 +122,12 @@ function pick(list){
   const have=new Set(top.map(o=>o.dest));
   return top.concat(list.slice(40).filter(o=>!have.has(o.dest)&&have.add(o.dest)));
 }
+// Kiedy monitor pierwszy raz zobaczył tę cenę (dla wpisów z serwisów: kiedy je opublikowano).
+function since(o){
+  const t=o.source==='Serwis'?o.date:o.seen_at; if(!t)return '';
+  const txt=new Date(t).toLocaleString('pl-PL',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+  return (o.source==='Serwis'?'Opublikowano: ':'🕒 Pojawiła się: ')+txt;
+}
 function renderOffers(){
   const list=((data&&data.offers)||[]).filter(o=>kindOfOffer(o)===tab);
   if(tab==='O')list.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
@@ -131,7 +137,7 @@ function renderOffers(){
     if(/^https:\/\//.test(o.url))a.href=o.url;
     return el('div',{className:'card'},
       el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:o.price?`${o.price} zł`:o.hint?`od ok. ${o.hint} zł`:'cena we wpisie'}),
-      el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},a));
+      el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},el('small',{textContent:since(o)})),el('div',{},a));
   }):[el('div',{className:'card',textContent:'Brak ofert. Poczekaj na następne sprawdzenie.'})]));
 }
 function show(t){
