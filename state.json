@@ -1,1 +1,12 @@
-{"seen":{},"fails":{},"google_day":""}
+{
+ "seen": {
+  "Rainbow:phuket:2027-01": 2100
+ },
+ "fails": {
+  "Itaka Tajlandia – Bangkok bangkok": 1,
+  "Itaka Tajlandia – Phuket warszawa-do-pukhet": 1,
+  "Itaka Tajlandia – Phuket katowice-do-pukhet": 1,
+  "Itaka Tajlandia – Krabi krabi": 1
+ },
+ "google_day": ""
+}

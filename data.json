@@ -1,1 +1,73 @@
-{"checked":null,"status":{},"offers":[]}
+{
+ "checked": "2026-12-31T12:18+00:00",
+ "status": {
+  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Itaka Tajlandia – Bangkok bangkok": "błąd: nie znaleziono cen",
+  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Itaka Tajlandia – Phuket warszawa-do-pukhet": "błąd: nie znaleziono cen",
+  "Itaka Tajlandia – Phuket katowice-do-pukhet": "błąd: nie znaleziono cen",
+  "Itaka Tajlandia – Krabi krabi": "błąd: nie znaleziono cen"
+ },
+ "offers": [
+  {
+   "key": "2027-01",
+   "price": 2100,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-01",
+   "limit": 4000
+  },
+  {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-02",
+   "limit": 3500
+  },
+  {
+   "key": "2027-01",
+   "price": 3699,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 3500
+  },
+  {
+   "key": "2027-03",
+   "price": 3949,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-03",
+   "limit": 3500
+  },
+  {
+   "key": "2027-03",
+   "price": 4899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-03",
+   "limit": 4000
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-02",
+   "limit": 4000
+  }
+ ]
+}
