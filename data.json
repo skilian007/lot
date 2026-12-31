@@ -1,22 +1,304 @@
 {
- "checked": "2026-12-31T14:56+00:00",
+ "checked": "2026-12-31T15:01+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
+  "Google Flights Tajlandia – Bangkok": "2 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
-  "Itaka Tajlandia – Krabi krabi": "10 ofert"
+  "Itaka Tajlandia – Krabi krabi": "10 ofert",
+  "Rainbow Meksyk – Cancun cancun": "3 ofert",
+  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "2 ofert",
+  "Rainbow Kuba – Varadero varadero": "błąd: nie znaleziono cen",
+  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
+  "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
+  "Rainbow Malediwy male": "błąd: nie znaleziono cen",
+  "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
+  "Google Flights USA – Nowy Jork": "1 ofert",
+  "Google Flights USA – Chicago": "0 ofert",
+  "Google Flights USA – Miami": "0 ofert",
+  "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "30 ofert",
+  "Itaka wycieczka Wycieczka: Meksyk meksyk": "3 ofert",
+  "Itaka wycieczka Wycieczka: Dominikana dominikana": "17 ofert",
+  "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "28 ofert",
+  "Itaka wycieczka Wycieczka: Wyspy Zielonego Przylądka wyspy-zielonego-przyladka": "12 ofert",
+  "Itaka wycieczka Wycieczka: inne dalekie kierunki egzotyka-last-minute": "10 ofert"
+ },
+ "diag": {
+  "Rainbow Kuba – Varadero varadero": "html=277248 tekst=6173 | e skarby. Wybierając wyjazd z Rainbow, możesz liczyć nie tylko na wygodne transfery, ale też wsparcie rezydentów w miejscu pobytu. Ty odpoczywasz, my dbamy o resztę! 5.0/6 (1716 opinii) Bestseller Objazd + wypoczynek • Dominikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort 7 150 zł/os. 5.0/6 (1734 opinie) Bestseller Objazd + wypoczynek • Dominikana: Puerto Plata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort 7 200 zł/os. 5.0/6 (771 opinii) Last Minute! Bestseller Objazd + wypoczynek • Dominikana: Puerto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort 7 729 zł/os. 5.0/6 (789 opinii) Last Minute! Bestseller Objazd + wypoczynek • Domini",
+  "Rainbow Malediwy male": "html=274200 tekst=3656 |  nieznane skarby. Wybierając wyjazd z Rainbow, możesz liczyć nie tylko na wygodne transfery, ale też wsparcie rezydentów w miejscu pobytu. Ty odpoczywasz, my dbamy o resztę! 5.2/6 (97 opinii) Last Minute! Objazd + wypoczynek • Sri Lanka i Malediwy Esencja Cejlonu z wypoczynkiem na Malediwach 10 301 zł/os. 4.3/6 (15 opinii) Last Minute! Objazd + wypoczynek • Sri Lanka i Malediwy Esencja Cejlonu Premium z wypoczynkiem na Malediwach 12 579 zł/os. 4.5/6 (90 opinii) Objazd + wypoczynek • Gruzja: Batumi Ach Batumi - Gruzja Light 3 276 zł/os. Cena regularna: 3 876 zł Najniższa cena z 30 dni: 3 101 zł 5.0/6 (90 opinii) Objazd + wypoczynek • Gruzja: Batumi Podróże ze smakiem - Gruzja 4 087 zł/os. Cen"
  },
  "offers": [
   {
-   "key": "2027-04-06-2027-04-16",
-   "price": 4148,
-   "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA2KABqBwgBEgNXQVdyBwgBEgNCS0saIBIKMjAyNy0wNC0xNigAagcIARIDQktLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
-   "when": "06.04.2027 – 16.04.2027, Warszawa",
+   "key": "2027-01",
+   "price": 2100,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-01",
+   "limit": 4000
+  },
+  {
+   "key": "2027-03-15-2027-03-29",
+   "price": 2773,
+   "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAzLTE1KABqBwgBEgNXQVdyBwgBEgNKRksaIBIKMjAyNy0wMy0yOSgAagcIARIDSkZLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
+   "when": "15.03.2027 – 29.03.2027, Warszawa",
    "source": "Google Flights",
+   "dest": "USA – Nowy Jork",
+   "id": "Google:nyc:2027-03-15-2027-03-29",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2799,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2999,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3099,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3299,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3449,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 3499,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
    "dest": "Tajlandia – Bangkok",
-   "id": "Google:bangkok:2027-04-06-2027-04-16",
+   "id": "Rainbow:bangkok:2027-02",
    "limit": 3500
+  },
+  {
+   "key": "2027-01",
+   "price": 3699,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 3500
+  },
+  {
+   "key": "2027-02",
+   "price": 3899,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3949,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-03",
+   "limit": 3500
+  },
+  {
+   "key": "2027-03",
+   "price": 3959,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 3999,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4046,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 4199,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4399,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 4599,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "-4% Sprawdź ofertę Last Minute Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
+   "price": 4599,
+   "when": "06.01 – 14.01.2027 (8 dni), Gdańsk · -4% Sprawdź ofertę Last Minute Zanzibar Blackstone Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-4% Sprawdź ofertę Last Minute Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "-4% Sprawdź ofertę Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
+   "price": 4599,
+   "when": "06.01 – 14.01.2027 (8 dni), Gdańsk · -4% Sprawdź ofertę Zanzibar Blackstone Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-4% Sprawdź ofertę Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "2027-06",
+   "price": 4621,
+   "when": "najtaniej w: cze 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-06",
+   "limit": 3000
+  },
+  {
+   "key": "2027-10",
+   "price": 4664,
+   "when": "najtaniej w: paź 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-10",
+   "limit": 3000
+  },
+  {
+   "key": "2027-09",
+   "price": 4685,
+   "when": "najtaniej w: wrz 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-09",
+   "limit": 3000
+  },
+  {
+   "key": "2027-07",
+   "price": 4793,
+   "when": "najtaniej w: lip 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-07",
+   "limit": 3000
+  },
+  {
+   "key": "2027-08",
+   "price": 4793,
+   "when": "najtaniej w: sie 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-08",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 4899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-03",
+   "limit": 4000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
@@ -39,14 +321,24 @@
    "limit": 3500
   },
   {
-   "key": "2027-03-15-2027-03-29",
-   "price": 5023,
-   "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAzLTE1KABqBwgBEgNXQVdyBwgBEgNCS0saIBIKMjAyNy0wMy0yOSgAagcIARIDQktLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
-   "when": "15.03.2027 – 29.03.2027, Warszawa",
-   "source": "Google Flights",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Google:bangkok:2027-03-15-2027-03-29",
-   "limit": 3500
+   "key": "nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
+   "price": 4999,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
+   "price": 4999,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
   },
   {
    "key": "2027-02-28-2027-03-07",
@@ -59,6 +351,96 @@
    "limit": 3500
   },
   {
+   "key": " Minute Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
+   "price": 5399,
+   "when": "29.03 – 06.04.2027 (8 dni), Katowice ·  Minute Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp: Minute Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": " Filtry Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
+   "price": 5399,
+   "when": "29.03 – 06.04.2027 (8 dni), Katowice ·  Filtry Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp: Filtry Wyspy Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-02",
+   "limit": 4000
+  },
+  {
+   "key": "rtę Wybór klientów 2025 Last Minute Zanzibar Hotel Dongwe Club Vacanze-2027-03-10-Poznań",
+   "price": 5599,
+   "when": "10.03 – 18.03.2027 (8 dni), Poznań · rtę Wybór klientów 2025 Last Minute Zanzibar Hotel Dongwe Club Vacanze",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:rtę Wybór klientów 2025 Last Minute Zanzibar Hotel Dongwe Club Vacanze-2027-03-10-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "-1% Sprawdź ofertę Zanzibar Hotel Dongwe Club Vacanze-2027-03-10-Poznań",
+   "price": 5599,
+   "when": "10.03 – 18.03.2027 (8 dni), Poznań · -1% Sprawdź ofertę Zanzibar Hotel Dongwe Club Vacanze",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-1% Sprawdź ofertę Zanzibar Hotel Dongwe Club Vacanze-2027-03-10-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": " i TFP) Sprawdź ofertę Bestseller Last Minute Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
+   "price": 5599,
+   "when": "07.03 – 14.03.2027 (8 dni), Warszawa-Okęcie ·  i TFP) Sprawdź ofertę Bestseller Last Minute Senegal Hotel Riu Baobab",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka: i TFP) Sprawdź ofertę Bestseller Last Minute Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
+   "price": 5599,
+   "when": "07.03 – 14.03.2027 (8 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Senegal Hotel Riu Baobab",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:(TFG i TFP) Sprawdź ofertę Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " potwierdzony Lot dreamlinerem Tajlandia , Hua Hin Sawasdee Tajlandia!-2027-01-11-Warszawa-Okęcie",
+   "price": 5699,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie ·  potwierdzony Lot dreamlinerem Tajlandia , Hua Hin Sawasdee Tajlandia!",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: potwierdzony Lot dreamlinerem Tajlandia , Hua Hin Sawasdee Tajlandia!-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Tajlandia , Hua Hin Sawasdee Tajlandia!-2027-01-11-Warszawa-Okęcie",
+   "price": 5699,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Tajlandia , Hua Hin Sawasdee Tajlandia!",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:(TFG i TFP) Sprawdź ofertę Tajlandia , Hua Hin Sawasdee Tajlandia!-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-24-2027-02-08",
    "price": 5796,
    "when": "24.01.2027 – 08.02.2027, Warszawa-Okęcie",
@@ -67,6 +449,36 @@
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-24-2027-02-08",
    "limit": 4000
+  },
+  {
+   "key": "2027-01",
+   "price": 5799,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
+   "price": 5899,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:nute Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
+   "price": 5899,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:ertę Wyspy Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-18-2027-01-26",
@@ -449,6 +861,616 @@
    "limit": 4000
   },
   {
+   "key": "ie Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Kilindini Resort-2027-01-10-Katowice",
+   "price": 5999,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · ie Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Kilindini Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:ie Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Kilindini Resort-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "ę Wybór klientów 2025 Last Minute Zanzibar Hotel Kiwengwa Beach Resort-2027-01-13-Gdańsk",
+   "price": 5999,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · ę Wybór klientów 2025 Last Minute Zanzibar Hotel Kiwengwa Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:ę Wybór klientów 2025 Last Minute Zanzibar Hotel Kiwengwa Beach Resort-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "Ile osób 2 + 0 os., 1 pokój Filtry Zanzibar Hotel SBH Kilindini Resort-2027-01-10-Katowice",
+   "price": 5999,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · Ile osób 2 + 0 os., 1 pokój Filtry Zanzibar Hotel SBH Kilindini Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:Ile osób 2 + 0 os., 1 pokój Filtry Zanzibar Hotel SBH Kilindini Resort-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "-7% Sprawdź ofertę Zanzibar Hotel Kiwengwa Beach Resort-2027-01-13-Gdańsk",
+   "price": 5999,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · -7% Sprawdź ofertę Zanzibar Hotel Kiwengwa Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-7% Sprawdź ofertę Zanzibar Hotel Kiwengwa Beach Resort-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "ast Minute Lot dreamlinerem Wietnam , Phan Thiet Seahorse Resort & Spa-2027-01-8-Warszawa-Okęcie",
+   "price": 5999,
+   "when": "08.01 – 16.01.2027 (8 dni), Warszawa-Okęcie · ast Minute Lot dreamlinerem Wietnam , Phan Thiet Seahorse Resort & Spa",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:ast Minute Lot dreamlinerem Wietnam , Phan Thiet Seahorse Resort & Spa-2027-01-8-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "r klientów 2025 Last Minute Kenia Diamonds Leisure Beach & Golf Resort-2027-03-11-Katowice",
+   "price": 5999,
+   "when": "11.03 – 19.03.2027 (8 dni), Katowice · r klientów 2025 Last Minute Kenia Diamonds Leisure Beach & Golf Resort",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:r klientów 2025 Last Minute Kenia Diamonds Leisure Beach & Golf Resort-2027-03-11-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Wietnam , Phan Thiet Seahorse Resort & Spa-2027-01-8-Warszawa-Okęcie",
+   "price": 5999,
+   "when": "08.01 – 16.01.2027 (8 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Wietnam , Phan Thiet Seahorse Resort & Spa",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:(TFG i TFP) Sprawdź ofertę Wietnam , Phan Thiet Seahorse Resort & Spa-2027-01-8-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Kenia Diamonds Leisure Beach & Golf Resort-2027-03-11-Katowice",
+   "price": 5999,
+   "when": "11.03 – 19.03.2027 (8 dni), Katowice · (TFG i TFP) Sprawdź ofertę Kenia Diamonds Leisure Beach & Golf Resort",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:(TFG i TFP) Sprawdź ofertę Kenia Diamonds Leisure Beach & Golf Resort-2027-03-11-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "ast Minute Lot dreamlinerem Tajlandia , Pattaya Bayphere Hotel Pattaya-2027-01-11-Warszawa-Okęcie",
+   "price": 6099,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · ast Minute Lot dreamlinerem Tajlandia , Pattaya Bayphere Hotel Pattaya",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:ast Minute Lot dreamlinerem Tajlandia , Pattaya Bayphere Hotel Pattaya-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "-1% Sprawdź ofertę Tajlandia , Pattaya Bayphere Hotel Pattaya-2027-01-11-Warszawa-Okęcie",
+   "price": 6099,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · -1% Sprawdź ofertę Tajlandia , Pattaya Bayphere Hotel Pattaya",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:-1% Sprawdź ofertę Tajlandia , Pattaya Bayphere Hotel Pattaya-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "e Lot dreamlinerem Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
+   "price": 6199,
+   "when": "06.01 – 14.01.2027 (9 dni), Warszawa-Okęcie · e Lot dreamlinerem Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:e Lot dreamlinerem Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "st Minute Lot dreamlinerem Tajlandia , Phuket Kora Beach Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "price": 6199,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · st Minute Lot dreamlinerem Tajlandia , Phuket Kora Beach Resort Phuket",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:st Minute Lot dreamlinerem Tajlandia , Phuket Kora Beach Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "FP) Sprawdź ofertę Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
+   "price": 6199,
+   "when": "06.01 – 14.01.2027 (9 dni), Warszawa-Okęcie · FP) Sprawdź ofertę Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:FP) Sprawdź ofertę Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Tajlandia , Phuket Kora Beach Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "price": 6199,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Tajlandia , Phuket Kora Beach Resort Phuket",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:(TFG i TFP) Sprawdź ofertę Tajlandia , Phuket Kora Beach Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ierdzony Wyspy Zielonego Przylądka , Sal Sal – śladami słońca i wiatru-2027-01-25-Warszawa-Okęcie",
+   "price": 6199,
+   "when": "25.01 – 02.02.2027 (8 dni), Warszawa-Okęcie · ierdzony Wyspy Zielonego Przylądka , Sal Sal – śladami słońca i wiatru",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:ierdzony Wyspy Zielonego Przylądka , Sal Sal – śladami słońca i wiatru-2027-01-25-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "linerem Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
+   "price": 6299,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · linerem Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:linerem Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "Lot dreamlinerem Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa-2027-02-28-Warszawa-Okęcie",
+   "price": 6299,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · Lot dreamlinerem Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:Lot dreamlinerem Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " ofertę Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
+   "price": 6299,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie ·  ofertę Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: ofertę Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": ") Sprawdź ofertę Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa-2027-02-28-Warszawa-Okęcie",
+   "price": 6299,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · ) Sprawdź ofertę Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:) Sprawdź ofertę Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "-3% Sprawdź ofertę Last Minute Zanzibar JAZ Elite Adonia-2027-01-10-Katowice",
+   "price": 6399,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · -3% Sprawdź ofertę Last Minute Zanzibar JAZ Elite Adonia",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-3% Sprawdź ofertę Last Minute Zanzibar JAZ Elite Adonia-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "rtę Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Monica Zanzibar-2027-01-13-Gdańsk",
+   "price": 6399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · rtę Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Monica Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:rtę Wybór klientów 2025 Last Minute Zanzibar Hotel SBH Monica Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "ertę Wybór klientów 2025 Last Minute Zanzibar Kwanza Resort by Sunrise-2027-01-13-Gdańsk",
+   "price": 6399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · ertę Wybór klientów 2025 Last Minute Zanzibar Kwanza Resort by Sunrise",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:ertę Wybór klientów 2025 Last Minute Zanzibar Kwanza Resort by Sunrise-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "-3% Sprawdź ofertę Zanzibar JAZ Elite Adonia-2027-01-10-Katowice",
+   "price": 6399,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · -3% Sprawdź ofertę Zanzibar JAZ Elite Adonia",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-3% Sprawdź ofertę Zanzibar JAZ Elite Adonia-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "-8% Sprawdź ofertę Zanzibar Hotel SBH Monica Zanzibar-2027-01-13-Gdańsk",
+   "price": 6399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · -8% Sprawdź ofertę Zanzibar Hotel SBH Monica Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-8% Sprawdź ofertę Zanzibar Hotel SBH Monica Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Zanzibar Kwanza Resort by Sunrise-2027-01-13-Gdańsk",
+   "price": 6399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · (TFG i TFP) Sprawdź ofertę Zanzibar Kwanza Resort by Sunrise",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Zanzibar Kwanza Resort by Sunrise-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "ot dreamlinerem Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa-2027-03-14-Warszawa-Okęcie",
+   "price": 6399,
+   "when": "14.03 – 22.03.2027 (8 dni), Warszawa-Okęcie · ot dreamlinerem Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:ot dreamlinerem Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa-2027-03-14-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " Sprawdź ofertę Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa-2027-03-14-Warszawa-Okęcie",
+   "price": 6399,
+   "when": "14.03 – 22.03.2027 (8 dni), Warszawa-Okęcie ·  Sprawdź ofertę Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: Sprawdź ofertę Tajlandia , Phuket Hotel Phuket Graceland Resort & Spa-2027-03-14-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ybór klientów 2025 Last Minute Oman , Salalah Hotel Fanar & Residences-2027-03-5-Poznań",
+   "price": 6399,
+   "when": "05.03 – 12.03.2027 (8 dni), Poznań · ybór klientów 2025 Last Minute Oman , Salalah Hotel Fanar & Residences",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:ybór klientów 2025 Last Minute Oman , Salalah Hotel Fanar & Residences-2027-03-5-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "r klientów 2025 Last Minute Oman , Salalah Hotel Salalah Rotana Resort-2027-03-5-Poznań",
+   "price": 6399,
+   "when": "05.03 – 12.03.2027 (8 dni), Poznań · r klientów 2025 Last Minute Oman , Salalah Hotel Salalah Rotana Resort",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:r klientów 2025 Last Minute Oman , Salalah Hotel Salalah Rotana Resort-2027-03-5-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "-7% Sprawdź ofertę Oman , Salalah Hotel Fanar & Residences-2027-03-5-Poznań",
+   "price": 6399,
+   "when": "05.03 – 12.03.2027 (8 dni), Poznań · -7% Sprawdź ofertę Oman , Salalah Hotel Fanar & Residences",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:-7% Sprawdź ofertę Oman , Salalah Hotel Fanar & Residences-2027-03-5-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "-7% Sprawdź ofertę Oman , Salalah Hotel Salalah Rotana Resort-2027-03-5-Poznań",
+   "price": 6399,
+   "when": "05.03 – 12.03.2027 (8 dni), Poznań · -7% Sprawdź ofertę Oman , Salalah Hotel Salalah Rotana Resort",
+   "url": "https://www.itaka.pl/egzotyka-last-minute/?page=1",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Itaka wycieczka:w-egzotyka:-7% Sprawdź ofertę Oman , Salalah Hotel Salalah Rotana Resort-2027-03-5-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "-6% Sprawdź ofertę Bestseller Last Minute Zanzibar Jaz Amaluna-2027-01-10-Katowice",
+   "price": 6599,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · -6% Sprawdź ofertę Bestseller Last Minute Zanzibar Jaz Amaluna",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-6% Sprawdź ofertę Bestseller Last Minute Zanzibar Jaz Amaluna-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": ") Sprawdź ofertę Last Minute Zanzibar Hotel Karafuu Beach Resort & Spa-2027-03-7-Katowice",
+   "price": 6599,
+   "when": "07.03 – 15.03.2027 (8 dni), Katowice · ) Sprawdź ofertę Last Minute Zanzibar Hotel Karafuu Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:) Sprawdź ofertę Last Minute Zanzibar Hotel Karafuu Beach Resort & Spa-2027-03-7-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "-6% Sprawdź ofertę Zanzibar Jaz Amaluna-2027-01-10-Katowice",
+   "price": 6599,
+   "when": "10.01 – 18.01.2027 (8 dni), Katowice · -6% Sprawdź ofertę Zanzibar Jaz Amaluna",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-6% Sprawdź ofertę Zanzibar Jaz Amaluna-2027-01-10-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Zanzibar Hotel Karafuu Beach Resort & Spa-2027-03-7-Katowice",
+   "price": 6599,
+   "when": "07.03 – 15.03.2027 (8 dni), Katowice · (TFG i TFP) Sprawdź ofertę Zanzibar Hotel Karafuu Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Zanzibar Hotel Karafuu Beach Resort & Spa-2027-03-7-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "zony Lot dreamlinerem Tajlandia , Krabi Bambusowe łodzie Złotego Buddy-2027-01-11-Warszawa-Okęcie",
+   "price": 6599,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · zony Lot dreamlinerem Tajlandia , Krabi Bambusowe łodzie Złotego Buddy",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:zony Lot dreamlinerem Tajlandia , Krabi Bambusowe łodzie Złotego Buddy-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "potwierdzony Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka-2027-01-11-Katowice",
+   "price": 6599,
+   "when": "11.01 – 19.01.2027 (8 dni), Katowice · potwierdzony Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:potwierdzony Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka-2027-01-11-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "rawdź ofertę Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka-2027-01-11-Katowice",
+   "price": 6599,
+   "when": "11.01 – 19.01.2027 (8 dni), Katowice · rawdź ofertę Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:rawdź ofertę Wyspy Zielonego Przylądka , Sal Wyspy Zielonego Przylądka-2027-01-11-Katowice",
+   "limit": 3000
+  },
+  {
+   "key": "ast Minute Lot dreamlinerem Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
+   "price": 6899,
+   "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · ast Minute Lot dreamlinerem Tajlandia , Krabi Chada Lanta Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:ast Minute Lot dreamlinerem Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
+   "price": 6899,
+   "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Tajlandia , Krabi Chada Lanta Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:(TFG i TFP) Sprawdź ofertę Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "te Lot dreamlinerem Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "price": 6999,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · te Lot dreamlinerem Tajlandia , Phuket Hotel Mida Grande Resort Phuket",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:te Lot dreamlinerem Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "-11% Sprawdź ofertę Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "price": 6999,
+   "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · -11% Sprawdź ofertę Tajlandia , Phuket Hotel Mida Grande Resort Phuket",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:-11% Sprawdź ofertę Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "% Sprawdź ofertę Last Minute Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
+   "price": 7199,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · % Sprawdź ofertę Last Minute Zanzibar Hotel Sultan Sands Island Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:% Sprawdź ofertę Last Minute Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "-4% Sprawdź ofertę Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
+   "price": 7199,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · -4% Sprawdź ofertę Zanzibar Hotel Sultan Sands Island Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-4% Sprawdź ofertę Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 7299,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "ór klientów 2025 Last Minute Zanzibar Hotel Bluebay Beach Resort & Spa-2027-01-6-Poznań",
+   "price": 7299,
+   "when": "06.01 – 14.01.2027 (8 dni), Poznań · ór klientów 2025 Last Minute Zanzibar Hotel Bluebay Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:ór klientów 2025 Last Minute Zanzibar Hotel Bluebay Beach Resort & Spa-2027-01-6-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "-4% Sprawdź ofertę Zanzibar Hotel Bluebay Beach Resort & Spa-2027-01-6-Poznań",
+   "price": 7299,
+   "when": "06.01 – 14.01.2027 (8 dni), Poznań · -4% Sprawdź ofertę Zanzibar Hotel Bluebay Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-4% Sprawdź ofertę Zanzibar Hotel Bluebay Beach Resort & Spa-2027-01-6-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": " ofertę Last Minute Wyspy Zielonego Przylądka , Sal W sercu Cabo Verde-2027-03-5-Warszawa-Okęcie",
+   "price": 7299,
+   "when": "05.03 – 13.03.2027 (8 dni), Warszawa-Okęcie ·  ofertę Last Minute Wyspy Zielonego Przylądka , Sal W sercu Cabo Verde",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp: ofertę Last Minute Wyspy Zielonego Przylądka , Sal W sercu Cabo Verde-2027-03-5-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 7399,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "-8% Sprawdź ofertę Last Minute Zanzibar The Mora Zanzibar-2027-01-13-Gdańsk",
+   "price": 7399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · -8% Sprawdź ofertę Last Minute Zanzibar The Mora Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-8% Sprawdź ofertę Last Minute Zanzibar The Mora Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": " Sprawdź ofertę Last Minute Zanzibar Hotel Diamonds Mapenzi Beach Club-2027-03-3-Gdańsk",
+   "price": 7399,
+   "when": "03.03 – 11.03.2027 (8 dni), Gdańsk ·  Sprawdź ofertę Last Minute Zanzibar Hotel Diamonds Mapenzi Beach Club",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar: Sprawdź ofertę Last Minute Zanzibar Hotel Diamonds Mapenzi Beach Club-2027-03-3-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "-8% Sprawdź ofertę Zanzibar The Mora Zanzibar-2027-01-13-Gdańsk",
+   "price": 7399,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · -8% Sprawdź ofertę Zanzibar The Mora Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-8% Sprawdź ofertę Zanzibar The Mora Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "-3% Sprawdź ofertę Zanzibar Hotel Diamonds Mapenzi Beach Club-2027-03-3-Gdańsk",
+   "price": 7399,
+   "when": "03.03 – 11.03.2027 (8 dni), Gdańsk · -3% Sprawdź ofertę Zanzibar Hotel Diamonds Mapenzi Beach Club",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:-3% Sprawdź ofertę Zanzibar Hotel Diamonds Mapenzi Beach Club-2027-03-3-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "t dreamlinerem Dominikana , Punta Cana Grand Sirenis Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
+   "price": 7399,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · t dreamlinerem Dominikana , Punta Cana Grand Sirenis Punta Cana Resort",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:t dreamlinerem Dominikana , Punta Cana Grand Sirenis Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "Sprawdź ofertę Dominikana , Punta Cana Grand Sirenis Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
+   "price": 7399,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Sprawdź ofertę Dominikana , Punta Cana Grand Sirenis Punta Cana Resort",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:Sprawdź ofertę Dominikana , Punta Cana Grand Sirenis Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "nute Lot dreamlinerem Tajlandia , Hua Hin Mövenpick Asara Resort & Spa-2027-01-11-Warszawa-Okęcie",
+   "price": 7499,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · nute Lot dreamlinerem Tajlandia , Hua Hin Mövenpick Asara Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:nute Lot dreamlinerem Tajlandia , Hua Hin Mövenpick Asara Resort & Spa-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "0 os., 1 pokój Filtry Tajlandia , Hua Hin Mövenpick Asara Resort & Spa-2027-01-11-Warszawa-Okęcie",
+   "price": 7499,
+   "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · 0 os., 1 pokój Filtry Tajlandia , Hua Hin Mövenpick Asara Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:0 os., 1 pokój Filtry Tajlandia , Hua Hin Mövenpick Asara Resort & Spa-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Anaya Zanzibar-2027-03-10-Poznań",
+   "price": 7699,
+   "when": "10.03 – 18.03.2027 (8 dni), Poznań · (TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Anaya Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Anaya Zanzibar-2027-03-10-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Zanzibar Anaya Zanzibar-2027-03-10-Poznań",
+   "price": 7699,
+   "when": "10.03 – 18.03.2027 (8 dni), Poznań · (TFG i TFP) Sprawdź ofertę Zanzibar Anaya Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Zanzibar Anaya Zanzibar-2027-03-10-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "e Lot dreamlinerem Dominikana , Punta Cana Hotel Impressive Punta Cana-2027-01-9-Warszawa-Okęcie",
+   "price": 7799,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · e Lot dreamlinerem Dominikana , Punta Cana Hotel Impressive Punta Cana",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:e Lot dreamlinerem Dominikana , Punta Cana Hotel Impressive Punta Cana-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "-1% Sprawdź ofertę Dominikana , Punta Cana Hotel Impressive Punta Cana-2027-01-9-Warszawa-Okęcie",
+   "price": 7799,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · -1% Sprawdź ofertę Dominikana , Punta Cana Hotel Impressive Punta Cana",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:-1% Sprawdź ofertę Dominikana , Punta Cana Hotel Impressive Punta Cana-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-14-2027-01-28",
    "price": 7873,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAxLTE0KABqBwgBEgNXQVdyBwgBEgNCS0saIBIKMjAyNy0wMS0yOCgAagcIARIDQktLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -457,6 +1479,286 @@
    "dest": "Tajlandia – Bangkok",
    "id": "Google:bangkok:2027-01-14-2027-01-28",
    "limit": 3500
+  },
+  {
+   "key": "te Lot dreamlinerem Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
+   "price": 7879,
+   "when": "15.03 – 23.03.2027 (8 dni), Warszawa-Okęcie · te Lot dreamlinerem Tajlandia , Pattaya Sea Sand Sun Resort and Villas",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:te Lot dreamlinerem Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "-3% Sprawdź ofertę Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
+   "price": 7879,
+   "when": "15.03 – 23.03.2027 (8 dni), Warszawa-Okęcie · -3% Sprawdź ofertę Tajlandia , Pattaya Sea Sand Sun Resort and Villas",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:-3% Sprawdź ofertę Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "erdzony Lot dreamlinerem Dominikana , Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
+   "price": 7899,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · erdzony Lot dreamlinerem Dominikana , Punta Cana Karaibskie inspiracje",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:erdzony Lot dreamlinerem Dominikana , Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "rem Dominikana , Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-9-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · rem Dominikana , Punta Cana Serenade Caribe Club Family & Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:rem Dominikana , Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "inute Lot dreamlinerem Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort-2027-01-17-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "17.01 – 25.01.2027 (8 dni), Warszawa-Okęcie · inute Lot dreamlinerem Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:inute Lot dreamlinerem Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort-2027-01-17-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " dreamlinerem Tajlandia , Phuket Tajski raj: Krabi - Khao Lak - Phuket-2027-01-10-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie ·  dreamlinerem Tajlandia , Phuket Tajski raj: Krabi - Khao Lak - Phuket",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: dreamlinerem Tajlandia , Phuket Tajski raj: Krabi - Khao Lak - Phuket-2027-01-10-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " i TFP) Sprawdź ofertę Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort-2027-01-17-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "17.01 – 25.01.2027 (8 dni), Warszawa-Okęcie ·  i TFP) Sprawdź ofertę Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: i TFP) Sprawdź ofertę Tajlandia , Krabi Avani+ Koh Lanta Krabi Resort-2027-01-17-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "in potwierdzony Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "29.01 – 06.02.2027 (8 dni), Warszawa-Okęcie · in potwierdzony Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp:in potwierdzony Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " Sprawdź ofertę Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
+   "price": 7999,
+   "when": "29.01 – 06.02.2027 (8 dni), Warszawa-Okęcie ·  Sprawdź ofertę Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde",
+   "url": "https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Wyspy Zielonego Przylądka",
+   "id": "Itaka wycieczka:w-wzp: Sprawdź ofertę Wyspy Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "linerem Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
+   "price": 8299,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · linerem Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:linerem Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " ofertę Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
+   "price": 8299,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie ·  ofertę Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana: ofertę Dominikana , Punta Cana Serenade Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Hotel Meliá Zanzibar-2027-01-13-Gdańsk",
+   "price": 8499,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · (TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Hotel Meliá Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Last Minute Zanzibar Hotel Meliá Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Zanzibar Hotel Meliá Zanzibar-2027-01-13-Gdańsk",
+   "price": 8499,
+   "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · (TFG i TFP) Sprawdź ofertę Zanzibar Hotel Meliá Zanzibar",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:(TFG i TFP) Sprawdź ofertę Zanzibar Hotel Meliá Zanzibar-2027-01-13-Gdańsk",
+   "limit": 3000
+  },
+  {
+   "key": " Dominikana , Punta Cana Hotel Vista Sol Punta Cana Beach Resort & Spa-2027-03-3-Warszawa-Okęcie",
+   "price": 9299,
+   "when": "03.03 – 11.03.2027 (8 dni), Warszawa-Okęcie ·  Dominikana , Punta Cana Hotel Vista Sol Punta Cana Beach Resort & Spa",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana: Dominikana , Punta Cana Hotel Vista Sol Punta Cana Beach Resort & Spa-2027-03-3-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "erem Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
+   "price": 9399,
+   "when": "13.01 – 21.01.2027 (8 dni), Warszawa-Okęcie · erem Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:erem Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ertę Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
+   "price": 9399,
+   "when": "13.01 – 21.01.2027 (8 dni), Warszawa-Okęcie · ertę Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:ertę Dominikana , Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " Lot dreamlinerem Dominikana , Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
+   "price": 9699,
+   "when": "06.01 – 14.01.2027 (8 dni), Warszawa-Okęcie ·  Lot dreamlinerem Dominikana , Punta Cana Hotel Caribe Deluxe Princess",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana: Lot dreamlinerem Dominikana , Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "P) Sprawdź ofertę Dominikana , Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
+   "price": 9699,
+   "when": "06.01 – 14.01.2027 (8 dni), Warszawa-Okęcie · P) Sprawdź ofertę Dominikana , Punta Cana Hotel Caribe Deluxe Princess",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:P) Sprawdź ofertę Dominikana , Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-04",
+   "price": 9999,
+   "when": "najtaniej w: kwi 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-04",
+   "limit": 3000
+  },
+  {
+   "key": "ominikana , Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
+   "price": 10499,
+   "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · ominikana , Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:ominikana , Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "araiby - Wyspy Dziewicze, Antyle i Dominikana z Miami - MSC Meraviglia-2027-02-11-Warszawa-Okęcie",
+   "price": 10499,
+   "when": "11.02 – 22.02.2027 (11 dni), Warszawa-Okęcie · araiby - Wyspy Dziewicze, Antyle i Dominikana z Miami - MSC Meraviglia",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:araiby - Wyspy Dziewicze, Antyle i Dominikana z Miami - MSC Meraviglia-2027-02-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ot dreamlinerem Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort-2027-03-7-Warszawa-Okęcie",
+   "price": 10499,
+   "when": "07.03 – 15.03.2027 (8 dni), Warszawa-Okęcie · ot dreamlinerem Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:ot dreamlinerem Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort-2027-03-7-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " Sprawdź ofertę Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort-2027-03-7-Warszawa-Okęcie",
+   "price": 10499,
+   "when": "07.03 – 15.03.2027 (8 dni), Warszawa-Okęcie ·  Sprawdź ofertę Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia: Sprawdź ofertę Tajlandia , Krabi Hotel Dusit Thani Krabi Beach Resort-2027-03-7-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": ", Małe Antyle, Saint Kitts, Gwadelupa z Santo Domingo - Costa Favolosa-2027-01-16-Warszawa-Okęcie",
+   "price": 10999,
+   "when": "16.01 – 28.01.2027 (12 dni), Warszawa-Okęcie · , Małe Antyle, Saint Kitts, Gwadelupa z Santo Domingo - Costa Favolosa",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:, Małe Antyle, Saint Kitts, Gwadelupa z Santo Domingo - Costa Favolosa-2027-01-16-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": " Sprawdź ofertę Last Minute Termin potwierdzony Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
+   "price": 11199,
+   "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie ·  Sprawdź ofertę Last Minute Termin potwierdzony Meksyk W samo południe",
+   "url": "https://www.itaka.pl/last-minute/meksyk/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Itaka wycieczka:w-meksyk: Sprawdź ofertę Last Minute Termin potwierdzony Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "(TFG i TFP) Sprawdź ofertę Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
+   "price": 11199,
+   "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie · (TFG i TFP) Sprawdź ofertę Meksyk W samo południe",
+   "url": "https://www.itaka.pl/last-minute/meksyk/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Itaka wycieczka:w-meksyk:(TFG i TFP) Sprawdź ofertę Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "m Karaiby - Bahamy i Meksyk z Orlando (Port Canaveral) - MSC Grandiosa-2027-02-18-Warszawa-Okęcie",
+   "price": 11399,
+   "when": "18.02 – 28.02.2027 (10 dni), Warszawa-Okęcie · m Karaiby - Bahamy i Meksyk z Orlando (Port Canaveral) - MSC Grandiosa",
+   "url": "https://www.itaka.pl/last-minute/meksyk/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Itaka wycieczka:w-meksyk:m Karaiby - Bahamy i Meksyk z Orlando (Port Canaveral) - MSC Grandiosa-2027-02-18-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA-2027-02-13-Warszawa-Okęcie",
+   "price": 11399,
+   "when": "13.02 – 25.02.2027 (12 dni), Warszawa-Okęcie · ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA",
+   "url": "https://www.itaka.pl/last-minute/dominikana/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Itaka wycieczka:w-dominikana:ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA-2027-02-13-Warszawa-Okęcie",
+   "limit": 3000
   }
  ]
 }
