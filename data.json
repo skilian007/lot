@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T20:42+00:00",
+ "checked": "2026-12-31T20:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4317,17 +4317,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 11434,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2026-12-31T20:37+00:00"
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "price": 11694,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 1538 opinii Reethi Faru Resort Malediwy Atol Raa",
@@ -4336,6 +4325,17 @@
    "dest": "Wycieczka: Malediwy",
    "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 11701,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2026-12-31T20:47+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
