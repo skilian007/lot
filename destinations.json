@@ -15,9 +15,9 @@
  {"id": "nyc", "name": "USA – Nowy Jork", "iata": "JFK"},
  {"id": "chicago", "name": "USA – Chicago", "iata": "ORD"},
  {"id": "miami", "name": "USA – Miami", "iata": "MIA"},
- {"id": "w-zanzibar", "name": "Wycieczka: Zanzibar", "targets": ["Zanzibar"], "pakiety": ["https://www.itaka.pl/last-minute/zanzibar/"]},
- {"id": "w-meksyk", "name": "Wycieczka: Meksyk", "targets": ["Meksyk"], "pakiety": ["https://www.itaka.pl/last-minute/meksyk/"]},
- {"id": "w-dominikana", "name": "Wycieczka: Dominikana", "targets": ["Dominikana", "Punta Cana"], "pakiety": ["https://www.itaka.pl/last-minute/dominikana/"]},
+ {"id": "w-zanzibar", "name": "Wycieczka: Zanzibar", "targets": ["Zanzibar"], "pakiety": ["https://www.itaka.pl/last-minute/zanzibar/"], "tui": ["https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute"]},
+ {"id": "w-meksyk", "name": "Wycieczka: Meksyk", "targets": ["Meksyk"], "pakiety": ["https://www.itaka.pl/last-minute/meksyk/"], "tui": ["https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute"]},
+ {"id": "w-dominikana", "name": "Wycieczka: Dominikana", "targets": ["Dominikana", "Punta Cana"], "pakiety": ["https://www.itaka.pl/last-minute/dominikana/"], "tui": ["https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute"]},
  {"id": "w-tajlandia", "name": "Wycieczka: Tajlandia", "targets": ["Tajlandia"], "pakiety": ["https://www.itaka.pl/last-minute/tajlandia/"]},
  {"id": "w-wzp", "name": "Wycieczka: Wyspy Zielonego Przylądka", "targets": ["Zielonego Przylądka"], "pakiety": ["https://www.itaka.pl/last-minute/wyspy-zielonego-przyladka/"]},
  {"id": "w-egzotyka", "name": "Wycieczka: inne dalekie kierunki", "targets": ["Kenia", "Wietnam", "Senegal", "Oman", "Sri Lanka", "Malediwy", "Mauritius", "Kuba", "Seszele", "Brazylia", "Malezja", "Indonezja", "Madagaskar"], "pakiety": ["https://www.itaka.pl/egzotyka-last-minute/?page=1"]}

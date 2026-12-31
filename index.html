@@ -65,7 +65,7 @@ function renderData(d){
   renderOffers();
 }
 function renderOffers(){
-  const list=((data&&data.offers)||[]).filter(o=>(o.source==='Itaka wycieczka')===(tab==='W'));
+  const list=((data&&data.offers)||[]).filter(o=>o.source.endsWith('wycieczka')===(tab==='W'));
   $('offers').replaceChildren(...(list.length?list.slice(0,40).map(o=>{
     const limit=o.limit||0;
     const a=el('a',{textContent:`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});

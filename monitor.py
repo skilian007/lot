@@ -11,7 +11,7 @@ import urllib.request
 from html.parser import HTMLParser
 
 MONTHS = {m: i + 1 for i, m in enumerate("sty lut mar kwi maj cze lip sie wrz paź lis gru".split())}
-ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl"}
+ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl", "www.tui.pl"}
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/605.1.15"
 
 
@@ -103,11 +103,34 @@ def parse_packages(text, targets=()):
         if not airport or (targets and not any(t in before for t in targets)):
             continue
         head = re.split(r"\d\.\d\s*/\s*6", before)[0]
-        name = re.split(r"zł(?:\s*/\s*os\.?)?", head)[-1].strip(" .")[-70:]
+        name = re.split(r"zł(?:\s*/\s*os\.?)?", head)[-1]
+        # Utnij etykiety sprzed nazwy kraju, żeby ta sama oferta nie pojawiała się dwa razy.
+        cut = max([name.rfind(t) for t in targets if len(t) > 3] or [-1])
+        name = name[max(cut, 0):].strip(" .")[-70:]
         year = int(m[5]) - (int(m[2]) > int(m[4]))
         key = f"{name}-{year}-{m[2]}-{m[1]}-{airport[1]}"
         offer = {"key": key, "price": num(m[8]),
                  "when": f"{int(m[1]):02d}.{m[2]} – {int(m[3]):02d}.{m[4]}.{m[5]} ({m[6]} dni), {airport[1]} · {name}"}
+        if key not in found or offer["price"] < found[key]["price"]:
+            found[key] = offer
+    return list(found.values()), seen_any
+
+
+def parse_tui(text):
+    """Wycieczki TUI. Zwraca (oferty z polskich lotnisk, liczba wszystkich na stronie)."""
+    pattern = (r"(\d\d)\.(\d\d)\.(20\d\d)\s*-\s*(\d\d)\.(\d\d)\.(20\d\d)\s*\(\s*(\d+)\s*(?:noclegów|noclegi|nocleg|nocy|noce|noc)\s*\)"
+               r"(.{0,200}?)(?<![\d:.,])" + PRICE + r"\s*/?\s*os")
+    found, end, seen_any = {}, 0, 0
+    for m in re.finditer(pattern, text):
+        seen_any += 1
+        before, end = text[max(end, m.start() - 160):m.start()], m.end()
+        airport = re.search(POLISH, m[8])
+        if not airport:
+            continue
+        name = re.split(r"zł(?:\s*/?\s*os(?:oba|\.)?)?|\d[.,]\d\s*/\s*\d+(?:\s*opini\w*)?", before)[-1].strip(" .•-")[-60:]
+        key = f"{m[3]}-{m[2]}-{m[1]}-{airport[1]}-{name}"
+        offer = {"key": key, "price": num(m[9]),
+                 "when": f"{m[1]}.{m[2]} – {m[4]}.{m[5]}.{m[6]} ({m[7]} nocy), {airport[1]} · {name}"}
         if key not in found or offer["price"] < found[key]["price"]:
             found[key] = offer
     return list(found.values()), seen_any
@@ -213,6 +236,7 @@ def main():
         sources = [("Rainbow", u, parse_rainbow) for u in dest.get("rainbow", [])]
         sources += [("Itaka", u, parse_itaka) for u in dest.get("itaka", [])]
         sources += [("Itaka wycieczka", u, parse_packages) for u in dest.get("pakiety", [])]
+        sources += [("TUI wycieczka", u, parse_tui) for u in dest.get("tui", [])]
         for name, url, parser in sources:
             label = f"{name} {dest['name']} {urllib.parse.urlparse(url).path.rstrip('/').split('/')[-1]}"
             try:
@@ -226,6 +250,10 @@ def main():
                     found, total = parse_packages(text, dest.get("targets", ()))
                     if total and not found:
                         empty = "brak ofert z Polski"
+                elif parser is parse_tui:
+                    found, total = parse_tui(text)
+                    if total and not found:
+                        empty = "brak ofert z Polski"
                 elif parser is parse_itaka:
                     found = parse_itaka(text, targets=dest.get("targets", ()))
                 else:
@@ -237,7 +265,7 @@ def main():
                     status[label] = empty
                 elif not found:
                     diagnose(label, page)
-                    i = max(text.find("dni)" if parser is parse_packages else "zł") - 300, 0)
+                    i = max(text.find("dni)" if parser is parse_packages else "nocleg" if parser is parse_tui else "zł") - 300, 0)
                     diag[label] = f"html={len(page)} tekst={len(text)} | {text[i:i + 700]}"
                     raise ValueError("nie znaleziono cen")
                 state["fails"].pop(label, None)
@@ -289,7 +317,7 @@ def main():
     offers.sort(key=lambda o: o["price"])
     save("state.json", state)
     save("data.json", {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-                       "status": status, "diag": diag, "offers": offers[:200]})
+                       "status": status, "diag": diag, "offers": offers[:400]})
     print(json.dumps(status, ensure_ascii=False, indent=1))
     if status and all(v.startswith(("błąd", "0 ")) for v in status.values()):
         sys.exit("Żadne źródło nie odpowiedziało poprawnie")
