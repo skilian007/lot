@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-31T18:13+00:00",
+ "checked": "2026-12-31T18:17+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
-  "Rainbow Malezja – Penang penang": "błąd: The read operation timed out",
+  "Rainbow Malezja – Penang penang": "3 ofert",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
@@ -124,6 +124,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01",
+   "price": 2100,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-01",
+   "limit": 4000
+  },
+  {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
    "price": 2319,
    "hint": 0,
@@ -186,6 +196,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01",
+   "price": 3149,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
+   "source": "Rainbow",
+   "dest": "Malezja – Penang",
+   "id": "Rainbow:penang:2027-01",
+   "limit": 4000
+  },
+  {
    "key": "2027-03",
    "price": 3299,
    "when": "najtaniej w: mar 2027",
@@ -214,6 +234,26 @@
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Wrocław-2027-01-04-2027-01-11",
    "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-02",
+   "limit": 3500
+  },
+  {
+   "key": "2027-01",
+   "price": 3699,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 3500
   },
   {
    "key": "Katowice-2027-02-25-2027-03-04",
@@ -374,6 +414,16 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3949,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-03",
+   "limit": 3500
   },
   {
    "key": "2027-03",
@@ -1086,6 +1136,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-03",
+   "price": 4899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-03",
+   "limit": 4000
+  },
+  {
    "key": "2027-01-20-Gdańsk-518 opinii Temple Point Watamu Kenia",
    "price": 4899,
    "when": "20.01 – 28.01.2027 (7 nocy), Gdańsk · 518 opinii Temple Point Watamu Kenia",
@@ -1294,6 +1354,36 @@
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-06-Gdańsk-1525 opinii Leopard Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-02",
+   "limit": 4000
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
+   "source": "Rainbow",
+   "dest": "Malezja – Penang",
+   "id": "Rainbow:penang:2027-02",
+   "limit": 4000
+  },
+  {
+   "key": "2027-03",
+   "price": 5499,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
+   "source": "Rainbow",
+   "dest": "Malezja – Penang",
+   "id": "Rainbow:penang:2027-03",
+   "limit": 4000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
