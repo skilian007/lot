@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T15:42+00:00",
+ "checked": "2026-12-31T15:46+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -20,18 +20,22 @@
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Itaka wycieczka Wycieczka: Meksyk meksyk": "2 ofert",
   "TUI wycieczka Wycieczka: Meksyk oferty-last-minute": "19 ofert",
+  "Rainbow wycieczka Wycieczka: Meksyk meksyk": "10 ofert",
   "Itaka wycieczka Wycieczka: Dominikana dominikana": "12 ofert",
   "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "19 ofert",
+  "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
+  "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "10 ofert",
   "Itaka wycieczka Wycieczka: Wyspy Zielonego Przylądka wyspy-zielonego-przyladka": "7 ofert",
   "Itaka wycieczka Wycieczka: inne dalekie kierunki egzotyka-last-minute": "5 ofert",
+  "Rainbow wycieczka Wycieczka: inne dalekie kierunki kenia": "10 ofert",
   "Serwis fly4free.pl": "brak pasujących wpisów",
   "Serwis mlecznepodroze.pl": "3 pasujących",
   "Serwis wakacyjnipiraci.pl": "brak pasujących wpisów",
   "Serwis pepper.pl": "3 pasujących"
  },
  "diag": {
-  "Rainbow Emiraty – Dubaj dubaj": "html=267607 tekst=5276 | yjazd z Rainbow, możesz liczyć nie tylko na wygodne transfery, ale też wsparcie rezydentów w miejscu pobytu. Ty odpoczywasz, my dbamy o resztę! 5.3/6 (653 opinie) Bestseller Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi - Szardża - Fujairah - Adżman Przygoda z szejkiem 4 151 zł/os. 5.4/6 (357 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi Egzotyka Light – Emiraty Arabskie (ex. Dubaj Jest Naj) 4 287 zł/os. 5.3/6 (310 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie i Oman Złote wrota pustyni 4 823 zł/os. 5.3/6 (96 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi - Szardża - Fujairah - Adżman Przygoda"
+  "Rainbow Emiraty – Dubaj dubaj": "html=267593 tekst=5276 | yjazd z Rainbow, możesz liczyć nie tylko na wygodne transfery, ale też wsparcie rezydentów w miejscu pobytu. Ty odpoczywasz, my dbamy o resztę! 5.3/6 (653 opinie) Bestseller Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi - Szardża - Fujairah - Adżman Przygoda z szejkiem 4 151 zł/os. 5.4/6 (357 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi Egzotyka Light – Emiraty Arabskie (ex. Dubaj Jest Naj) 4 287 zł/os. 5.3/6 (310 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie i Oman Złote wrota pustyni 4 823 zł/os. 5.3/6 (96 opinii) Objazd + wypoczynek • Zjednoczone Emiraty Arabskie: Dubaj - Abu Dhabi - Szardża - Fujairah - Adżman Przygoda"
  },
  "offers": [
   {
@@ -387,6 +391,16 @@
    "limit": 4000
   },
   {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "price": 4980,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "limit": 3000
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
    "price": 4996,
    "when": "04.01.2027 – 12.01.2027, Warszawa-Okęcie",
@@ -444,6 +458,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-621 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "price": 5380,
+   "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "limit": 3000
   },
   {
@@ -537,6 +561,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
+   "price": 5628,
+   "when": "05.01.2027 (9 dni), Warszawa · ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
+   "limit": 3000
+  },
+  {
    "key": "Tajlandia!-2027-01-11-Warszawa-Okęcie",
    "price": 5699,
    "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia!",
@@ -544,6 +578,46 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia!-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "price": 5700,
+   "when": "05.01.2027 (9 dni), Warszawa · e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "price": 5763,
+   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa- Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
+   "price": 5771,
+   "when": "05.01.2027 (9 dni), Warszawa ·  Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa- Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "price": 5780,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
    "limit": 3000
   },
   {
@@ -577,6 +651,26 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "price": 5850,
+   "when": "05.01.2027 (9 dni), Warszawa ·  z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "price": 5852,
+   "when": "05.01.2027 (9 dni), Warszawa · e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "limit": 3000
+  },
+  {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
    "price": 5899,
    "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea",
@@ -584,6 +678,16 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
+   "price": 5929,
+   "when": "05.01.2027 (9 dni), Warszawa ·  Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
    "limit": 3000
   },
   {
@@ -1017,6 +1121,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "price": 6001,
+   "when": "05.01.2027 (9 dni), Warszawa · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: inne dalekie kierunki",
+   "id": "Rainbow wycieczka:w-egzotyka:2027-01-05-Warszawa-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6099,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -1227,6 +1341,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "price": 6894,
+   "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "limit": 3000
+  },
+  {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "price": 6899,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Krabi Chada Lanta Beach Resort",
@@ -1234,6 +1358,16 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "price": 6931,
+   "when": "04.01.2027 (9 dni), Warszawa ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
    "limit": 3000
   },
   {
@@ -1297,6 +1431,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Warszawa-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "price": 7229,
+   "when": "04.01.2027 (9 dni), Warszawa · nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Katowice-1470 opinii Whala!Bavaro Dominikana Punta Cana Punta Cana",
    "price": 7286,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · 1470 opinii Whala!Bavaro Dominikana Punta Cana Punta Cana",
@@ -1334,6 +1478,16 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal W sercu Cabo Verde-2027-03-5-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
+   "price": 7362,
+   "when": "07.01.2027 (9 dni), Katowice ·  Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
    "limit": 3000
   },
   {
@@ -1387,6 +1541,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "price": 7579,
+   "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Katowice- Bayahibe Dla dorosłych Dominikana Punta Cana Playa Bayahibe",
    "price": 7585,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Bayahibe Dla dorosłych Dominikana Punta Cana Playa Bayahibe",
@@ -1414,6 +1578,16 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "Itaka wycieczka:w-zanzibar:Zanzibar-2027-03-10-Poznań",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
+   "price": 7729,
+   "when": "07.01.2027 (9 dni), Katowice · rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
    "limit": 3000
   },
   {
@@ -1497,6 +1671,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7954,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-14-Gdańsk- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7994,
    "when": "14.01 – 22.01.2027 (7 nocy), Gdańsk ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -1544,6 +1728,16 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "price": 8001,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
    "limit": 3000
   },
   {
@@ -1624,6 +1818,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "price": 8482,
+   "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "limit": 3000
   },
   {
@@ -1737,6 +1941,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "price": 8853,
+   "when": "04.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-18-Gdańsk-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8910,
    "when": "18.01 – 26.01.2027 (7 nocy), Gdańsk · Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -1744,6 +1958,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "TUI wycieczka:w-meksyk:2027-01-18-Gdańsk-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "price": 8932,
+   "when": "04.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
    "limit": 3000
   },
   {
@@ -1804,6 +2028,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "price": 9230,
+   "when": "03.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
    "limit": 3000
   },
   {
@@ -1907,6 +2141,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "price": 9903,
+   "when": "04.01.2027 (9 dni), Warszawa · te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "limit": 3000
+  },
+  {
    "key": "2027-04",
    "price": 9999,
    "when": "najtaniej w: kwi 2027",
@@ -1914,6 +2158,16 @@
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-04",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "price": 10131,
+   "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
    "limit": 3000
   },
   {
@@ -1967,6 +2221,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 11231,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000
+  },
+  {
    "key": "Meksyk z Orlando (Port Canaveral) - MSC Grandiosa-2027-02-18-Warszawa-Okęcie",
    "price": 11399,
    "when": "18.02 – 28.02.2027 (10 dni), Warszawa-Okęcie · Meksyk z Orlando (Port Canaveral) - MSC Grandiosa",
@@ -1984,6 +2248,146 @@
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA-2027-02-13-Warszawa-Okęcie",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "price": 11747,
+   "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
+   "price": 11903,
+   "when": "04.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "price": 12285,
+   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "price": 13352,
+   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 13582,
+   "when": "03.01.2027 (16 dni), Warszawa · thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "price": 13731,
+   "when": "03.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "price": 13987,
+   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 14100,
+   "when": "03.01.2027 (16 dni), Warszawa · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "price": 14581,
+   "when": "03.01.2027 (9 dni), Warszawa · ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "price": 14857,
+   "when": "05.01.2027 (9 dni), Warszawa · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Dreams Sapphire Resort & Spa",
+   "price": 15031,
+   "when": "03.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Meksyk: Riviera Maya Dreams Sapphire Resort & Spa",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Dreams Sapphire Resort & Spa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "price": 16492,
+   "when": "03.01.2027 (16 dni), Warszawa ·  Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "price": 17032,
+   "when": "03.01.2027 (16 dni), Warszawa · aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
+   "price": 19807,
+   "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "limit": 3000
   }
  ]
