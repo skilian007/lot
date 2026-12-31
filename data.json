@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T16:42+00:00",
+ "checked": "2026-12-31T16:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1494,16 +1494,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "price": 5763,
-   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-05-Warszawa- Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
    "price": 5771,
    "when": "05.01.2027 (9 dni), Warszawa ·  Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
@@ -1511,6 +1501,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Kenia: Nyali Powitanie z Afryką, Voyager Beach 4 noce + objazd 3 noce",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "price": 5780,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
    "limit": 3000
   },
   {
@@ -1551,6 +1551,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-20-Gdańsk-1678 opinii Diani Sea Resort Kenia Diani Beach",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "price": 5828,
+   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
    "limit": 3000
   },
   {
@@ -1751,16 +1761,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "price": 5930,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
    "limit": 3000
   },
   {
@@ -3194,6 +3194,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "price": 8056,
+   "when": "07.01.2027 (12 dni), Poznań ·  Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "price": 8103,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3901,16 +3911,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Sri Lanka",
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-chodnia Sri Lanka Esencja Cejlonu Pandanus Beach (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Pandanus Beach (w cenie) zmień hotel",
-   "price": 10047,
-   "when": "07.01.2027 (12 dni), Poznań ·  Lanka - Smak Herbaty z Cynamonem Pandanus Beach (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Pandanus Beach (w cenie) zmień hotel",
    "limit": 3000
   },
   {
