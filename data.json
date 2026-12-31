@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:00+00:00",
+ "checked": "2026-12-31T17:02+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -44,7 +44,7 @@
   "Rainbow wycieczka Wycieczka: Malediwy malediwy": "10 ofert",
   "Rainbow wycieczka Wycieczka: Mauritius mauritius": "10 ofert",
   "Itaka wycieczka Wycieczka: inne dalekie kierunki egzotyka-last-minute": "5 ofert",
-  "Serwis fly4free.pl": "brak pasujących wpisów",
+  "Serwis fly4free.pl": "1 pasujących",
   "Serwis mlecznepodroze.pl": "3 pasujących",
   "Serwis wakacyjnipiraci.pl": "brak pasujących wpisów",
   "Serwis pepper.pl": "3 pasujących"
@@ -132,6 +132,18 @@
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-01",
    "limit": 4000
+  },
+  {
+   "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
+   "price": 2319,
+   "hint": 0,
+   "url": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
+   "when": "Prawdziwy raj na ziemi 😍🌴 Loty na SESZELE od 2319 PLN 😱",
+   "date": "2026-12-31T17:00+00:00",
+   "source": "Serwis",
+   "dest": "fly4free.pl",
+   "id": "Serwis:https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
+   "limit": 3000
   },
   {
    "key": "2027-01",
@@ -1491,6 +1503,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "price": 5763,
+   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
    "limit": 3000
   },
   {
@@ -3034,6 +3056,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "price": 7854,
+   "when": "07.01.2027 (12 dni), Poznań ·  Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-08-Poznań-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7867,
    "when": "08.01 – 16.01.2027 (7 nocy), Poznań · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3164,16 +3196,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "price": 8001,
-   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
    "price": 8002,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
@@ -3271,16 +3293,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "TUI wycieczka:w-tajlandia:2027-01-16-Warszawa-Chopina-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Poznań- - Smak Herbaty z Cynamonem Koggala Beach Resort (w cenie) zmień hotel",
-   "price": 8235,
-   "when": "07.01.2027 (12 dni), Poznań ·  - Smak Herbaty z Cynamonem Koggala Beach Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- - Smak Herbaty z Cynamonem Koggala Beach Resort (w cenie) zmień hotel",
    "limit": 3000
   },
   {
@@ -4574,13 +4586,13 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000
   },
   {
