@@ -186,6 +186,26 @@ def parse_feed(xml, limit, now=None):
     return offers, total
 
 
+def parse_rainbow_packages(text):
+    """Wycieczki Rainbow. Zwraca (oferty z polskich lotnisk, liczba wszystkich na stronie)."""
+    pattern = (r"(\d\d)\.(\d\d)\.(20\d\d)\s*\(\s*(\d+)\s*dni\s*/\s*\d+\s*nocleg\w*\s*\)"
+               r"(.{0,200}?)(?<![\d:.,])" + PRICE + r"\s*/\s*os")
+    found, end, seen_any = {}, 0, 0
+    for m in re.finditer(pattern, text):
+        seen_any += 1
+        before, end = text[max(end, m.start() - 160):m.start()], m.end()
+        airport = re.search(POLISH, m[5])
+        if not airport:
+            continue
+        name = re.split(r"zł(?:\s*/\s*os\.?)?|opini\w*\s*\)", before)[-1].strip(" .•-")[-70:]
+        key = f"{m[3]}-{m[2]}-{m[1]}-{airport[1]}-{name}"
+        offer = {"key": key, "price": num(m[6]),
+                 "when": f"{m[1]}.{m[2]}.{m[3]} ({m[4]} dni), {airport[1]} · {name}"}
+        if key not in found or offer["price"] < found[key]["price"]:
+            found[key] = offer
+    return list(found.values()), seen_any
+
+
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pl-PL,pl"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -308,8 +328,9 @@ def main():
         sources += [("Itaka", u, parse_itaka) for u in dest.get("itaka", [])]
         sources += [("Itaka wycieczka", u, parse_packages) for u in dest.get("pakiety", [])]
         sources += [("TUI wycieczka", u, parse_tui) for u in dest.get("tui", [])]
+        sources += [("Rainbow wycieczka", u, parse_rainbow_packages) for u in dest.get("rainbow_pakiety", [])]
         for name, url, parser in sources:
-            label = f"{name} {dest['name']} {urllib.parse.urlparse(url).path.rstrip('/').split('/')[-1]}"
+            label = f"{name} {dest['name']} {urllib.parse.urlparse(url).path.strip('/').replace('/last-minute', '').split('/')[-1]}"
             try:
                 parts = urllib.parse.urlparse(url)
                 if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
@@ -321,8 +342,8 @@ def main():
                     found, total = parse_packages(text, dest.get("targets", ()))
                     if total and not found:
                         empty = "brak ofert z Polski"
-                elif parser is parse_tui:
-                    found, total = parse_tui(text)
+                elif parser in (parse_tui, parse_rainbow_packages):
+                    found, total = parser(text)
                     if total and not found:
                         empty = "brak ofert z Polski"
                 elif parser is parse_itaka:
@@ -337,7 +358,7 @@ def main():
                     status[label] = empty
                 elif not found:
                     diagnose(label, page)
-                    i = max(text.find("dni)" if parser is parse_packages else "nocleg" if parser is parse_tui else "zł") - 300, 0)
+                    i = max(text.find("dni)" if parser is parse_packages else "nocleg" if parser in (parse_tui, parse_rainbow_packages) else "zł") - 300, 0)
                     diag[label] = f"html={len(page)} tekst={len(text)} | {text[i:i + 700]}"
                     raise ValueError("nie znaleziono cen")
                 state["fails"].pop(label, None)
