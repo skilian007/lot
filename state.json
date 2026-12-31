@@ -14,7 +14,11 @@
   "Rainbow wycieczka:w-kuba:2027-01-02-Warszawa- - Kapadocja - Riwiera Egejska - Riwiera Turecka Turcja - Smak Orientu": 2429,
   "Rainbow:phuquoc:2027-01": 2499
  },
- "fails": {},
+ "fails": {
+  "Rainbow Tajlandia – Bangkok bangkok": 1,
+  "Rainbow Tajlandia – Phuket phuket": 1,
+  "Rainbow Malezja – Penang penang": 1
+ },
  "google_day": "2026-12-31/7/4",
  "v": 2
 }
