@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-v="6"><head><meta charset="utf-8">
+<html lang="pl" data-v="7"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Okazje lotów">
@@ -20,7 +20,9 @@ button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-
 #tabs button{margin:0;padding:12px 4px;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
 [hidden]{display:none!important}
 summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}#refresh{width:auto;padding:6px 12px;margin-top:4px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
+#lock{position:fixed;inset:0;z-index:9;background:var(--bg);padding:25vh 24px 0;text-align:center}
 </style></head><body>
+<form id="lock"><h2>Podaj hasło</h2><input class="wide" id="pass" type="password" autocomplete="current-password"><button>Wejdź</button><small id="lockMsg">Sprawdzam dostęp…</small></form>
 <h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small> <button id="refresh">🔄 Odśwież</button>
 <div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button><button id="tabO" role="tab">🔥 Okazje</button></div>
 <details id="settings"><summary>⚙️ Kierunki i ceny</summary>
@@ -39,6 +41,10 @@ summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;c
 <h2>Połączenie z GitHubem</h2>
 <div class="card"><small>Token potrzebny tylko do zapisywania ustawień. Zostaje w tym telefonie.</small>
 <input class="wide" id="token" type="password" placeholder="github_pat_…"></div>
+<h2>Hasło dla znajomych</h2>
+<div class="card"><small>Znajomi muszą je wpisać, żeby zobaczyć aplikację. Zmienić je może tylko osoba z tokenem.</small>
+<input class="wide" id="newPass" type="text" autocomplete="off" autocapitalize="off" placeholder="nowe hasło (min. 8 znaków)">
+<button id="setPass">Ustaw hasło</button></div>
 <script>
 const $=id=>document.getElementById(id);
 const owner=location.hostname.split('.')[0], repo=location.pathname.split('/')[1];
@@ -59,7 +65,27 @@ async function file(name){
   }
   return (await fetch(raw(name),{cache:'no-store'})).json();
 }
+// Blokada ekranu: telefon właściciela (z tokenem) wchodzi od razu, inni podają hasło.
+let locked=true;
+async function hash(t){
+  const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('lot:'+t));
+  return [...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+const saved=()=>{try{return localStorage.getItem('h')}catch{return null}};
+function unlock(){locked=false;$('lock').hidden=true}
+function gate(){
+  if(!cfg.haslo||store.get()||saved()===cfg.haslo){unlock();return Promise.resolve()}
+  $('lockMsg').textContent='';
+  return new Promise(done=>{$('lock').onsubmit=async e=>{
+    e.preventDefault();
+    if(await hash($('pass').value)!==cfg.haslo){$('lockMsg').textContent='Złe hasło.';return}
+    try{localStorage.setItem('h',cfg.haslo)}catch{}
+    unlock();done();
+  }});
+}
+$('lock').onsubmit=e=>e.preventDefault();
 async function refresh(){
+  if(locked)return;
   $('refresh').textContent='Odświeżam…';
   try{renderData(await file('data.json'))}catch{}
   $('refresh').textContent='🔄 Odśwież';
@@ -124,9 +150,9 @@ async function load(){
     if(!r.ok)throw new Error(r.status);
     const j=await r.json(); sha=j.sha;
     cfg=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));
-    cfg.custom??=[]; renderDest();
+    cfg.custom??=[]; await gate(); renderDest();
     renderData(await file('data.json'));
-  }catch(e){$('info').textContent='Nie udało się wczytać danych ('+e.message+'). Spróbuj za chwilę.'}
+  }catch(e){$('lockMsg').textContent='Nie udało się połączyć. Zamknij aplikację i spróbuj za chwilę.';$('info').textContent='Nie udało się wczytać danych ('+e.message+'). Spróbuj za chwilę.'}
 }
 async function save(){
   if(!sha)return alert('Ustawienia nie są wczytane – odśwież stronę.');
@@ -138,6 +164,12 @@ async function save(){
   else alert('Błąd zapisu '+r.status+'. Sprawdź token.');
 }
 $('save').onclick=save;
+$('setPass').onclick=async()=>{
+  const p=$('newPass').value.trim();
+  if(!sha||!$('token').value)return alert('Do zmiany hasła potrzebny jest token.');
+  if(p.length<8)return alert('Hasło musi mieć co najmniej 8 znaków.');
+  cfg.haslo=await hash(p); $('newPass').value=''; await save();
+};
 $('add').onclick=()=>{
   const name=$('cName').value.trim(), r=$('cRain').value.trim(), i=$('cIta').value.trim(), iata=$('cIata').value.trim().toUpperCase();
   if(!name||!(r||i||iata))return alert('Podaj nazwę i przynajmniej jeden adres lub kod lotniska.');
