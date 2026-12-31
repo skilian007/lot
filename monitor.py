@@ -329,7 +329,8 @@ def main():
                     found = parse_itaka(text, targets=dest.get("targets", ()))
                 else:
                     found = parser(text)
-                    if not found and "BRAK LOTÓW" in text:
+                    # Strona bez lotów w sprzedaży pokazuje same wycieczki (brak słowa "Wylot").
+                    if not found and ("BRAK LOTÓW" in text or (dest.get("moze_brakowac") and "Wylot" not in text)):
                         empty = "brak lotów w sprzedaży"
                 status[label] = f"{len(found)} ofert" if found else "0 ofert"
                 if empty:
