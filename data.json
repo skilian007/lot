@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T21:42+00:00",
+ "checked": "2026-12-31T21:48+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -12,7 +12,7 @@
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
   "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
+  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
@@ -256,16 +256,6 @@
    "source": "Rainbow",
    "dest": "Meksyk – Puerto Vallarta",
    "id": "Rainbow:vallarta:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 2999,
-   "when": "06.01.2027 – 13.01.2027, Gdańsk",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-01",
    "limit": 3000
   },
   {
@@ -531,16 +521,6 @@
    "limit": 2600
   },
   {
-   "key": "2027-03",
-   "price": 3959,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-03",
-   "limit": 3000
-  },
-  {
    "key": "Gdańsk-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Gdańsk",
@@ -618,16 +598,6 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 4046,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -1171,36 +1141,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-06",
-   "price": 4621,
-   "when": "najtaniej w: cze 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-06",
-   "limit": 3000
-  },
-  {
-   "key": "2027-10",
-   "price": 4664,
-   "when": "najtaniej w: paź 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-10",
-   "limit": 3000
-  },
-  {
-   "key": "2027-09",
-   "price": 4685,
-   "when": "najtaniej w: wrz 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-09",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
    "price": 4760,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 97 opinii Shaba Boutique Hotel Zanzibar",
@@ -1218,26 +1158,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-12-Katowice-92 opinie Baobab Sea Lodge Kenia",
-   "limit": 3000
-  },
-  {
-   "key": "2027-07",
-   "price": 4793,
-   "when": "najtaniej w: lip 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-07",
-   "limit": 3000
-  },
-  {
-   "key": "2027-08",
-   "price": 4793,
-   "when": "najtaniej w: sie 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-08",
    "limit": 3000
   },
   {
@@ -1691,17 +1611,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "price": 5867,
-   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2026-12-31T20:27+00:00"
-  },
-  {
    "key": "Warszawa-Okęcie-2027-02-03-2027-02-10",
    "price": 5896,
    "when": "03.02.2027 – 10.02.2027, Warszawa-Okęcie",
@@ -1870,6 +1779,17 @@
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "price": 5932,
+   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2026-12-31T21:48+00:00"
   },
   {
    "key": "2027-01-12-Katowice-1021 opinii Papillon Lagoon Reef Kenia Diani Beach",
@@ -3117,17 +3037,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2026-12-31T20:17+00:00"
-  },
-  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3336,6 +3245,17 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-90 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
+   "price": 8090,
+   "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2026-12-31T21:48+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -4692,15 +4612,14 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
-   "limit": 3000,
-   "seen_at": "2026-12-31T20:17+00:00"
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "limit": 3000
   },
   {
    "key": "2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
