@@ -26,7 +26,6 @@
  {"id": "w-srilanka", "nowy": true, "name": "Wycieczka: Sri Lanka", "targets": ["Sri Lanka"], "tui": ["https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute"], "rainbow_pakiety": ["https://r.pl/sri-lanka/last-minute"]},
  {"id": "w-malediwy", "nowy": true, "name": "Wycieczka: Malediwy", "targets": ["Malediwy"], "tui": ["https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute"], "rainbow_pakiety": ["https://r.pl/malediwy/last-minute"]},
  {"id": "w-mauritius", "nowy": true, "name": "Wycieczka: Mauritius", "targets": ["Mauritius"], "rainbow_pakiety": ["https://r.pl/mauritius/last-minute"]},
- {"id": "w-kuba", "nowy": true, "name": "Wycieczka: Kuba (Cayo Largo)", "targets": ["Kuba"], "rainbow_pakiety": ["https://r.pl/kuba/cayo-largo/last-minute"]},
  {"id": "w-egzotyka", "name": "Wycieczka: inne dalekie kierunki", "targets": ["Kenia", "Wietnam", "Senegal", "Oman", "Sri Lanka", "Malediwy", "Mauritius", "Kuba", "Seszele", "Brazylia", "Malezja", "Indonezja", "Madagaskar"], "pakiety": ["https://www.itaka.pl/egzotyka-last-minute/?page=1"]},
  {"id": "serwisy", "name": "Serwisy z okazjami", "feeds": ["https://www.fly4free.pl/feed/atom/", "https://mlecznepodroze.pl/feed/", "https://www.wakacyjnipiraci.pl/feed", "https://www.pepper.pl/rss/grupa/podroze"]}
 ]

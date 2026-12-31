@@ -186,7 +186,7 @@ def parse_feed(xml, limit, now=None):
     return offers, total
 
 
-def parse_rainbow_packages(text):
+def parse_rainbow_packages(text, targets=()):
     """Wycieczki Rainbow. Zwraca (oferty z polskich lotnisk, liczba wszystkich na stronie)."""
     pattern = (r"(\d\d)\.(\d\d)\.(20\d\d)\s*\(\s*(\d+)\s*dni\s*/\s*\d+\s*nocleg\w*\s*\)"
                r"(.{0,200}?)(?<![\d:.,])" + PRICE + r"\s*/\s*os")
@@ -195,7 +195,8 @@ def parse_rainbow_packages(text):
         seen_any += 1
         before, end = text[max(end, m.start() - 160):m.start()], m.end()
         airport = re.search(POLISH, m[5])
-        if not airport:
+        # Strona bez ofert z danego kraju podsuwa inne (np. Turcję), więc oferta musi wymieniać cel.
+        if not airport or (targets and not any(t in before for t in targets)):
             continue
         name = re.split(r"zł(?:\s*/\s*os\.?)?|opini\w*\s*\)", before)[-1].strip(" .•-")[-70:]
         key = f"{m[3]}-{m[2]}-{m[1]}-{airport[1]}-{name}"
@@ -343,7 +344,8 @@ def main():
                     if total and not found:
                         empty = "brak ofert z Polski"
                 elif parser in (parse_tui, parse_rainbow_packages):
-                    found, total = parser(text)
+                    found, total = (parse_tui(text) if parser is parse_tui
+                                    else parse_rainbow_packages(text, dest.get("targets", ())))
                     if total and not found:
                         empty = "brak ofert z Polski"
                 elif parser is parse_itaka:
