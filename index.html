@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="utf-8">
+<html lang="pl" data-v="5"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Okazje lotów">
@@ -19,9 +19,9 @@ button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-
 #tabs{display:flex;gap:4px;position:sticky;top:env(safe-area-inset-top);background:var(--bg);padding:10px 0}
 #tabs button{margin:0;padding:12px 4px;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
 [hidden]{display:none!important}
-summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
+summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}#refresh{width:auto;padding:6px 12px;margin-top:4px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
 </style></head><body>
-<h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small>
+<h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small> <button id="refresh">🔄 Odśwież</button>
 <div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button><button id="tabO" role="tab">🔥 Okazje</button></div>
 <details id="settings"><summary>⚙️ Kierunki i ceny</summary>
 <small>Maks. cena w zł za osobę. Po zmianie kliknij „Zapisz ustawienia”.</small>
@@ -51,6 +51,30 @@ const headers=()=>Object.assign({Accept:'application/vnd.github+json'},$('token'
 
 const kindOf=d=>d.feeds?'O':d.pakiety?'W':'L';
 const kindOfOffer=o=>o.source==='Serwis'?'O':o.source.endsWith('wycieczka')?'W':'L';
+// Z tokenem czytamy przez API GitHuba (zawsze świeże); bez niego z kopii, która bywa opóźniona.
+async function file(name){
+  if($('token').value){
+    const r=await fetch(api.replace('config.json',name),{headers:Object.assign(headers(),{Accept:'application/vnd.github.raw+json'}),cache:'no-store'});
+    if(r.ok)return r.json();
+  }
+  return (await fetch(raw(name),{cache:'no-store'})).json();
+}
+async function refresh(){
+  $('refresh').textContent='Odświeżam…';
+  try{renderData(await file('data.json'))}catch{}
+  $('refresh').textContent='🔄 Odśwież';
+}
+// Gdy na serwerze jest nowsza wersja aplikacji, wczytaj ją (ikona na ekranie trzyma starą w pamięci).
+let page=null;
+async function update(){
+  try{
+    const r=await fetch(location.pathname,{cache:'reload'}); if(!r.ok)return;
+    const t=await r.text();
+    const seen=document.documentElement.dataset.v;
+    const v=(t.match(/data-v="(\d+)"/)||[])[1];
+    if(v&&v!==seen)location.reload();
+  }catch{}
+}
 function renderDest(){
   $('dest').replaceChildren(...catalog.concat(cfg.custom).filter(d=>kindOf(d)===tab).map(d=>{
     const r=cfg.destinations[d.id]||(d.feeds?{enabled:true,max:3000}:{enabled:false,max:4000});
@@ -89,13 +113,13 @@ $('tabL').onclick=()=>show('L'); $('tabW').onclick=()=>show('W'); $('tabO').oncl
 async function load(){
   $('token').value=store.get();
   try{
-    catalog=await (await fetch(raw('destinations.json'))).json();
+    catalog=await file('destinations.json');
     const r=await fetch(api,{headers:headers(),cache:'no-store'});
     if(!r.ok)throw new Error(r.status);
     const j=await r.json(); sha=j.sha;
     cfg=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));
     cfg.custom??=[]; renderDest();
-    renderData(await (await fetch(raw('data.json'))).json());
+    renderData(await file('data.json'));
   }catch(e){$('info').textContent='Nie udało się wczytać danych ('+e.message+'). Spróbuj za chwilę.'}
 }
 async function save(){
@@ -116,4 +140,8 @@ $('add').onclick=()=>{
 };
 show('L');
 load();
+$('refresh').onclick=()=>{update();refresh()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){update();refresh()}});
+setInterval(()=>{if(!document.hidden&&$('token').value)refresh()},60000);
+update();
 </script></body></html>
