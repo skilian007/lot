@@ -63,8 +63,8 @@ def guess_date(day, mon, today):
     return d if d >= today else d.replace(year=today.year + 1)
 
 
-def parse_itaka(text, today=None):
-    """Lista ofert w obie strony z datami."""
+def parse_itaka(text, today=None, targets=()):
+    """Lista ofert w obie strony z datami. targets: kody lotnisk / nazwy celu."""
     today = today or dt.date.today()
     mon = r"(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|paź|lis|gru)"
     found = {}
@@ -72,6 +72,9 @@ def parse_itaka(text, today=None):
         dates = re.match(r"\s*\w+\s*,\s*(\d{1,2})\s*" + mon + r".*?Powrót\s*:\s*\w+\s*,\s*(\d{1,2})\s*" + mon, block)
         price = re.search(PRICE + r"\s*/\s*os", block)
         if not dates or not price:
+            continue
+        # Zły adres w Itace pokazuje inne kierunki, więc oferta musi wymieniać cel.
+        if targets and not any(re.search(rf"\b{re.escape(t)}\b", block[:price.end()]) for t in targets):
             continue
         out = guess_date(dates[1], dates[2], today)
         back = guess_date(dates[3], dates[4], today)
@@ -157,6 +160,9 @@ def main():
     catalog = load("destinations.json", []) + config.get("custom", [])
     state = load("state.json", {"seen": {}, "fails": {}, "google_day": ""})
     old = load("data.json", {"offers": []})
+    if state.get("v") != 2:
+        # Jednorazowo: wcześniejsze alerty mogły trafić na zły temat ntfy lub mieć błędne ceny.
+        state["seen"], state["v"] = {}, 2
     today = dt.date.today()
     serp = os.environ.get("SERPAPI_KEY")
     google_due = bool(serp) and state.get("google_day") != today.isoformat()
@@ -175,7 +181,8 @@ def main():
                 if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
                     raise ValueError("niedozwolony adres")
                 page = get(url)
-                found = parser(to_text(page))
+                text = to_text(page)
+                found = parse_itaka(text, targets=dest.get("targets", ())) if parser is parse_itaka else parser(text)
                 status[label] = f"{len(found)} ofert" if found else "0 ofert"
                 if not found:
                     diagnose(label, page)

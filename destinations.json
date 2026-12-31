@@ -1,12 +1,11 @@
 [
- {"id":"bangkok","name":"Tajlandia – Bangkok","iata":"BKK",
+ {"id":"bangkok","name":"Tajlandia – Bangkok","iata":"BKK","targets":["BKK","DMK","Bangkok"],
   "rainbow":["https://r.pl/bilety-czarterowe/tajlandia/bangkok"],
   "itaka":["https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1"]},
- {"id":"phuket","name":"Tajlandia – Phuket",
+ {"id":"phuket","name":"Tajlandia – Phuket","targets":["HKT","Phuket"],
   "rainbow":["https://r.pl/bilety-czarterowe/tajlandia/phuket"],
-  "itaka":["https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
-           "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1"]},
- {"id":"krabi","name":"Tajlandia – Krabi",
+  "itaka":["https://www.itaka.pl/bilety-lotnicze/phuket/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1"]},
+ {"id":"krabi","name":"Tajlandia – Krabi","targets":["KBV","Krabi"],
   "itaka":["https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1"]},
  {"id":"penang","name":"Malezja – Penang","rainbow":["https://r.pl/bilety-czarterowe/malezja/penang"]},
  {"id":"dubaj","name":"Emiraty – Dubaj","rainbow":["https://r.pl/bilety-czarterowe/zjednoczone-emiraty-arabskie/dubaj"]}
