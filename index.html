@@ -17,12 +17,12 @@ input[type=number]{width:90px}input[type=checkbox]{width:22px;height:22px}
 input.wide{width:100%;box-sizing:border-box;margin:4px 0}
 button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-top:8px}
 #tabs{display:flex;gap:4px;position:sticky;top:env(safe-area-inset-top);background:var(--bg);padding:10px 0}
-#tabs button{margin:0;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
+#tabs button{margin:0;padding:12px 4px;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
 [hidden]{display:none!important}
 summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
 </style></head><body>
 <h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small>
-<div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button></div>
+<div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button><button id="tabO" role="tab">🔥 Okazje</button></div>
 <details id="settings"><summary>⚙️ Kierunki i ceny</summary>
 <small>Maks. cena w zł za osobę. Po zmianie kliknij „Zapisz ustawienia”.</small>
 <div id="dest"></div><button id="save">Zapisz ustawienia</button></details>
@@ -49,9 +49,11 @@ let cfg={destinations:{},custom:[]}, catalog=[], sha=null, tab='L', data=null;
 const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
 const headers=()=>Object.assign({Accept:'application/vnd.github+json'},$('token').value?{Authorization:'Bearer '+$('token').value.trim()}:{});
 
+const kindOf=d=>d.feeds?'O':d.pakiety?'W':'L';
+const kindOfOffer=o=>o.source==='Serwis'?'O':o.source.endsWith('wycieczka')?'W':'L';
 function renderDest(){
-  $('dest').replaceChildren(...catalog.concat(cfg.custom).filter(d=>!!d.pakiety===(tab==='W')).map(d=>{
-    const r=cfg.destinations[d.id]||{enabled:false,max:4000};
+  $('dest').replaceChildren(...catalog.concat(cfg.custom).filter(d=>kindOf(d)===tab).map(d=>{
+    const r=cfg.destinations[d.id]||(d.feeds?{enabled:true,max:3000}:{enabled:false,max:4000});
     const on=el('input',{type:'checkbox',checked:r.enabled}), max=el('input',{type:'number',value:r.max,step:100,inputMode:'numeric'});
     on.onchange=max.onchange=()=>cfg.destinations[d.id]={enabled:on.checked,max:+max.value};
     return el('div',{className:'card row'},el('label',{className:'row'},on,d.name.replace(/^Wycieczka: /,'')),max);
@@ -65,24 +67,25 @@ function renderData(d){
   renderOffers();
 }
 function renderOffers(){
-  const list=((data&&data.offers)||[]).filter(o=>o.source.endsWith('wycieczka')===(tab==='W'));
+  const list=((data&&data.offers)||[]).filter(o=>kindOfOffer(o)===tab);
+  if(tab==='O')list.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   $('offers').replaceChildren(...(list.length?list.slice(0,40).map(o=>{
     const limit=o.limit||0;
-    const a=el('a',{textContent:`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});
+    const a=el('a',{textContent:o.source==='Serwis'?'Czytaj wpis':`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});
     if(/^https:\/\//.test(o.url))a.href=o.url;
     return el('div',{className:'card'},
-      el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:`${o.price} zł`}),
+      el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:o.price?`${o.price} zł`:'cena we wpisie'}),
       el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},a));
   }):[el('div',{className:'card',textContent:'Brak ofert. Poczekaj na następne sprawdzenie.'})]));
 }
 function show(t){
   tab=t;
-  $('tabL').setAttribute('aria-selected',t==='L'); $('tabW').setAttribute('aria-selected',t==='W');
-  $('offersTitle').textContent=t==='L'?'Znalezione loty':'Znalezione wycieczki (lot + hotel)';
-  $('addBox').hidden=t==='W';
+  $('tabL').setAttribute('aria-selected',t==='L'); $('tabW').setAttribute('aria-selected',t==='W'); $('tabO').setAttribute('aria-selected',t==='O');
+  $('offersTitle').textContent=({L:'Znalezione loty',W:'Znalezione wycieczki (lot + hotel)',O:'Wpisy o dalekich kierunkach (3 dni)'})[t];
+  $('addBox').hidden=t!=='L';
   renderDest(); renderOffers();
 }
-$('tabL').onclick=()=>show('L'); $('tabW').onclick=()=>show('W');
+$('tabL').onclick=()=>show('L'); $('tabW').onclick=()=>show('W'); $('tabO').onclick=()=>show('O');
 async function load(){
   $('token').value=store.get();
   try{

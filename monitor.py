@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Sprawdza ceny lotów bezpośrednich/czarterów i wysyła powiadomienia przez ntfy."""
 import datetime as dt
+import email.utils
 import json
 import os
 import re
@@ -8,10 +9,12 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 MONTHS = {m: i + 1 for i, m in enumerate("sty lut mar kwi maj cze lip sie wrz paź lis gru".split())}
-ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl", "www.tui.pl"}
+ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl", "www.tui.pl",
+                 "www.fly4free.pl", "mlecznepodroze.pl", "www.wakacyjnipiraci.pl", "www.pepper.pl"}
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/605.1.15"
 
 
@@ -136,6 +139,47 @@ def parse_tui(text):
     return list(found.values()), seen_any
 
 
+# Dalekie kierunki szukane w tytułach wpisów.
+FAR = re.compile(r"Tajland|Bangkok|Phuket|Krabi|Meksyk|Cancun|Dominikan|Punta Cana|\bKub(a|y|ę|ie)\b|Keni[aięą]|Mombas|Zanzibar|"
+                 r"Malediw|Mauritius|Seszel|Sri Lan|Cejlon|Wietnam|Phu Quoc|\bBali\b|Indonez|Japoni|Tokio|Filipin|Brazyli|"
+                 r"Argentyn|Kolumbi|\bPeru\b|Kostaryk|\bUSA\b|Stan\w* Zjednoczon|Now\w+ Jork|Miami|Chicago|Los Angeles|Floryd|Hawaj", re.I)
+FOREIGN = re.compile(r"\bz (Berlina|Pragi|Wiednia|Wilna|Budapesztu|Londynu|Frankfurtu|Mediolanu|Rzymu|Paryża|Sztokholmu|Kopenhagi|Bratysławy)\b")
+
+
+def parse_feed(xml, limit, now=None):
+    """Wpisy z kanału RSS/Atom o dalekich kierunkach. Zwraca (oferty, liczba wszystkich wpisów)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    offers, total = [], 0
+    for item in ET.fromstring(xml.lstrip()).iter():
+        if item.tag.split("}")[-1] not in ("item", "entry"):
+            continue
+        total += 1
+        f = {}
+        for c in item:
+            tag = c.tag.split("}")[-1]
+            if tag == "link" and c.get("href") and c.get("rel", "alternate") == "alternate":
+                f["link"] = c.get("href")
+            elif c.text and c.text.strip():
+                f.setdefault(tag, c.text.strip())
+        title, link, when = f.get("title", ""), f.get("link", ""), f.get("published") or f.get("pubDate") or f.get("updated")
+        if not link.startswith("https://") or not FAR.search(title) or (FOREIGN.search(title) and not re.search(POLISH, title)):
+            continue
+        try:
+            date = (dt.datetime.fromisoformat(when.replace("Z", "+00:00")) if when[:4].isdigit()
+                    else email.utils.parsedate_to_datetime(when))
+            if now - date > dt.timedelta(days=3):
+                continue
+        except (TypeError, ValueError, AttributeError):
+            date = now
+        prices = [num(p) for p in re.findall(PRICE.replace("zł", "(?:zł|PLN)"), title)]
+        price = min(prices) if prices else 0
+        if price > limit:
+            continue
+        offers.append({"key": link, "price": price, "url": link, "when": title[:200],
+                       "date": date.astimezone(dt.timezone.utc).isoformat(timespec="minutes")})
+    return offers, total
+
+
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pl-PL,pl"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -230,9 +274,30 @@ def main():
     google_due = bool(serp) and state.get("google_day") != google_stamp
     diag = {}
     for dest in catalog:
-        rule = config.get("destinations", {}).get(dest["id"], {})
+        rule = config.get("destinations", {}).get(dest["id"]) or ({"enabled": True, "max": 3000} if dest.get("feeds") else {})
         if not rule.get("enabled"):
             continue
+        for url in dest.get("feeds", []):
+            host = urllib.parse.urlparse(url).hostname
+            label = f"Serwis {host.removeprefix('www.')}"
+            try:
+                if urllib.parse.urlparse(url).scheme != "https" or host not in ALLOWED_HOSTS:
+                    raise ValueError("niedozwolony adres")
+                page = get(url)
+                try:
+                    found, total = parse_feed(page, rule.get("max", 0))
+                    if not total:
+                        raise ValueError("brak wpisów")
+                except (ET.ParseError, ValueError):
+                    diag[label] = f"html={len(page)} | {page[:500]}"
+                    raise ValueError("to nie jest kanał z wpisami")
+                status[label] = f"{len(found)} pasujących" if found else "brak pasujących wpisów"
+                for o in found:
+                    offers.append({**o, "source": "Serwis", "dest": host.removeprefix("www."),
+                                   "id": "Serwis:" + o["key"], "limit": rule.get("max", 0)})
+            except Exception as e:
+                status[label] = f"błąd: {e}"
+            time.sleep(1)
         sources = [("Rainbow", u, parse_rainbow) for u in dest.get("rainbow", [])]
         sources += [("Itaka", u, parse_itaka) for u in dest.get("itaka", [])]
         sources += [("Itaka wycieczka", u, parse_packages) for u in dest.get("pakiety", [])]
@@ -297,7 +362,12 @@ def main():
     if google_due:
         state["google_day"] = google_stamp
 
+    # Wpisy szybko znikają z kanałów, więc w aplikacji trzymamy je przez 3 dni.
+    ids = {o["id"] for o in offers}
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat(timespec="minutes")
+    kept = [o for o in old["offers"] if o.get("source") == "Serwis" and o["id"] not in ids and o.get("date", "") > cutoff]
     new = select_new(offers, state["seen"])
+    offers += kept
     by_dest = {}
     for o in new:
         by_dest.setdefault(o["dest"], []).append(o)
@@ -305,7 +375,10 @@ def main():
         lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" for o in items[:5]]
         if len(items) > 5:
             lines.append(f"…i {len(items) - 5} więcej w aplikacji")
-        if push(f"Okazja: {dest} od {items[0]['price']} zł", "\n".join(lines), items[0]["url"]):
+        title = f"Okazja: {dest} od {items[0]['price']} zł"
+        if items[0]["source"] == "Serwis":
+            title, lines = f"Nowe okazje: {dest}", [o["when"] for o in items[:5]]
+        if push(title, "\n".join(lines), items[0]["url"]):
             for o in items:
                 state["seen"][o["id"]] = o["price"]
 
