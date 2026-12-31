@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:47+00:00",
+ "checked": "2026-12-31T17:53+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -433,6 +433,16 @@
    "source": "Rainbow",
    "dest": "Kenia – Mombasa",
    "id": "Rainbow:mombasa:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "Gdańsk-2027-01-06-2027-01-13",
+   "price": 3996,
+   "when": "06.01.2027 – 13.01.2027, Gdańsk",
+   "url": "https://www.itaka.pl/bilety-lotnicze/zanzibar/",
+   "source": "Itaka",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Itaka:zanzibar:Gdańsk-2027-01-06-2027-01-13",
    "limit": 3000
   },
   {
@@ -1016,16 +1026,6 @@
    "limit": 3000
   },
   {
-   "key": "Katowice-2027-02-28-2027-03-14",
-   "price": 4296,
-   "when": "28.02.2027 – 14.03.2027, Katowice",
-   "url": "https://www.itaka.pl/bilety-lotnicze/zanzibar/",
-   "source": "Itaka",
-   "dest": "Tanzania – Zanzibar",
-   "id": "Itaka:zanzibar:Katowice-2027-02-28-2027-03-14",
-   "limit": 3000
-  },
-  {
    "key": "2027-02",
    "price": 4399,
    "when": "najtaniej w: lut 2027",
@@ -1043,6 +1043,16 @@
    "source": "Rainbow",
    "dest": "Tanzania – Zanzibar",
    "id": "Rainbow:zanzibar:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
+   "price": 4599,
+   "when": "06.01 – 14.01.2027 (8 dni), Gdańsk · Zanzibar Blackstone Beach Resort",
+   "url": "https://www.itaka.pl/last-minute/zanzibar/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Itaka wycieczka:w-zanzibar:Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
    "limit": 3000
   },
   {
@@ -1113,16 +1123,6 @@
    "source": "Rainbow",
    "dest": "Kenia – Mombasa",
    "id": "Rainbow:mombasa:2027-08",
-   "limit": 3000
-  },
-  {
-   "key": "Zanzibar Blackstone Beach Resort-2027-01-6-Poznań",
-   "price": 4799,
-   "when": "06.01 – 14.01.2027 (8 dni), Poznań · Zanzibar Blackstone Beach Resort",
-   "url": "https://www.itaka.pl/last-minute/zanzibar/",
-   "source": "Itaka wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Itaka wycieczka:w-zanzibar:Zanzibar Blackstone Beach Resort-2027-01-6-Poznań",
    "limit": 3000
   },
   {
@@ -3406,6 +3406,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8534,
+   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
    "price": 8537,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
@@ -3823,16 +3833,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Cana Beach & Spa Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Warszawa-Chopina-s Doradas Dla dorosłych Dominikana Puerto Plata Playa Dorada",
-   "price": 9472,
-   "when": "07.01 – 15.01.2027 (7 nocy), Warszawa-Chopina · s Doradas Dla dorosłych Dominikana Puerto Plata Playa Dorada",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-07-Warszawa-Chopina-s Doradas Dla dorosłych Dominikana Puerto Plata Playa Dorada",
    "limit": 3000
   },
   {
@@ -4526,6 +4526,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "price": 13987,
+   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 13998,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4623,16 +4633,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Dreams Sapphire Resort & Spa",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "price": 15081,
-   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
    "limit": 3000
   },
   {
