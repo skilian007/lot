@@ -1,14 +1,354 @@
 {
- "checked": "2026-12-31T12:20+00:00",
+ "checked": "2026-12-31T12:25+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
-  "Itaka Tajlandia – Bangkok bangkok": "błąd: nie znaleziono cen",
+  "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
   "Rainbow Tajlandia – Phuket phuket": "3 ofert",
-  "Itaka Tajlandia – Phuket warszawa-do-pukhet": "błąd: nie znaleziono cen",
-  "Itaka Tajlandia – Phuket katowice-do-pukhet": "błąd: nie znaleziono cen",
-  "Itaka Tajlandia – Krabi krabi": "błąd: nie znaleziono cen"
+  "Itaka Tajlandia – Phuket warszawa-do-pukhet": "15 ofert",
+  "Itaka Tajlandia – Phuket katowice-do-pukhet": "19 ofert",
+  "Itaka Tajlandia – Krabi krabi": "10 ofert"
  },
  "offers": [
+  {
+   "key": "Katowice-2027-01-07-2027-01-14",
+   "price": 996,
+   "when": "07.01.2027 – 14.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-07-2027-01-14",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-07-2027-01-21",
+   "price": 996,
+   "when": "07.01.2027 – 21.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-07-2027-01-21",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-03-2027-01-10",
+   "price": 1090,
+   "when": "03.01.2027 – 10.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-03-2027-01-10",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-03-2027-01-10",
+   "price": 1190,
+   "when": "03.01.2027 – 10.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-03-2027-01-10",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-09-2027-01-16",
+   "price": 1190,
+   "when": "09.01.2027 – 16.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-09-2027-01-16",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-06-2027-01-13",
+   "price": 1250,
+   "when": "06.01.2027 – 13.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-06-2027-01-13",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-14-2027-01-21",
+   "price": 1396,
+   "when": "14.01.2027 – 21.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-14-2027-01-21",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-14-2027-01-28",
+   "price": 1396,
+   "when": "14.01.2027 – 28.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-14-2027-01-28",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-14-2027-01-21",
+   "price": 1396,
+   "when": "14.01.2027 – 21.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-14-2027-01-21",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-14-2027-01-28",
+   "price": 1396,
+   "when": "14.01.2027 – 28.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-14-2027-01-28",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
+   "price": 1449,
+   "when": "16.01.2027 – 23.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-16-2027-01-23",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-23-2027-01-30",
+   "price": 1449,
+   "when": "23.01.2027 – 30.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-23-2027-01-30",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-13-2027-02-20",
+   "price": 1449,
+   "when": "13.02.2027 – 20.02.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-13-2027-02-20",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-20-2027-02-27",
+   "price": 1449,
+   "when": "20.02.2027 – 27.02.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-20-2027-02-27",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-27-2027-03-06",
+   "price": 1449,
+   "when": "27.02.2027 – 06.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-27-2027-03-06",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-06-2027-03-13",
+   "price": 1490,
+   "when": "06.03.2027 – 13.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-06-2027-03-13",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-07-2027-03-14",
+   "price": 1490,
+   "when": "07.03.2027 – 14.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-07-2027-03-14",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-14-2027-03-21",
+   "price": 1490,
+   "when": "14.03.2027 – 21.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-14-2027-03-21",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-05-2027-01-12",
+   "price": 1546,
+   "when": "05.01.2027 – 12.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-05-2027-01-12",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-05-2027-01-19",
+   "price": 1546,
+   "when": "05.01.2027 – 19.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-05-2027-01-19",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-05-2027-01-12",
+   "price": 1546,
+   "when": "05.01.2027 – 12.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-05-2027-01-12",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-02-2027-01-09",
+   "price": 1550,
+   "when": "02.01.2027 – 09.01.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/warszawa-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-02-2027-01-09",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-02-2027-01-16",
+   "price": 1550,
+   "when": "02.01.2027 – 16.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-02-2027-01-16",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-09-2027-01-16",
+   "price": 1550,
+   "when": "09.01.2027 – 16.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-09-2027-01-16",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-16-2027-01-23",
+   "price": 1550,
+   "when": "16.01.2027 – 23.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-16-2027-01-23",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-16-2027-01-30",
+   "price": 1550,
+   "when": "16.01.2027 – 30.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-16-2027-01-30",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-23-2027-01-30",
+   "price": 1550,
+   "when": "23.01.2027 – 30.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-23-2027-01-30",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-23-2027-02-06",
+   "price": 1550,
+   "when": "23.01.2027 – 06.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-23-2027-02-06",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-30-2027-02-06",
+   "price": 1550,
+   "when": "30.01.2027 – 06.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-30-2027-02-06",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-30-2027-02-13",
+   "price": 1550,
+   "when": "30.01.2027 – 13.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-30-2027-02-13",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-10-2027-01-17",
+   "price": 1590,
+   "when": "10.01.2027 – 17.01.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-10-2027-01-17",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-01-31-2027-02-07",
+   "price": 1590,
+   "when": "31.01.2027 – 07.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-01-31-2027-02-07",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-02-07-2027-02-14",
+   "price": 1590,
+   "when": "07.02.2027 – 14.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-02-07-2027-02-14",
+   "limit": 4000
+  },
+  {
+   "key": "Katowice-2027-02-14-2027-02-21",
+   "price": 1590,
+   "when": "14.02.2027 – 21.02.2027, Katowice",
+   "url": "https://itaka.pl/bilety-lotnicze/katowice-do-pukhet/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Phuket",
+   "id": "Itaka:phuket:Katowice-2027-02-14-2027-02-21",
+   "limit": 4000
+  },
   {
    "key": "2027-01",
    "price": 2100,
@@ -60,6 +400,26 @@
    "limit": 4000
   },
   {
+   "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
+   "price": 4996,
+   "when": "04.01.2027 – 12.01.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-04-2027-01-12",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-11-2027-01-19",
+   "price": 4996,
+   "when": "11.01.2027 – 19.01.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-11-2027-01-19",
+   "limit": 3500
+  },
+  {
    "key": "2027-02",
    "price": 5499,
    "when": "najtaniej w: lut 2027",
@@ -67,6 +427,276 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-02",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-18-2027-01-26",
+   "price": 5996,
+   "when": "18.01.2027 – 26.01.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-18-2027-01-26",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-18-2027-02-02",
+   "price": 5996,
+   "when": "18.01.2027 – 02.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-18-2027-02-02",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-25-2027-02-02",
+   "price": 5996,
+   "when": "25.01.2027 – 02.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-25-2027-02-02",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-01-25-2027-02-09",
+   "price": 5996,
+   "when": "25.01.2027 – 09.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-25-2027-02-09",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-01-2027-02-09",
+   "price": 5996,
+   "when": "01.02.2027 – 09.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-01-2027-02-09",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-01-2027-02-16",
+   "price": 5996,
+   "when": "01.02.2027 – 16.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-01-2027-02-16",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-08-2027-02-16",
+   "price": 5996,
+   "when": "08.02.2027 – 16.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-08-2027-02-16",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-08-2027-02-23",
+   "price": 5996,
+   "when": "08.02.2027 – 23.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-08-2027-02-23",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-15-2027-02-23",
+   "price": 5996,
+   "when": "15.02.2027 – 23.02.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-15-2027-02-23",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-15-2027-03-02",
+   "price": 5996,
+   "when": "15.02.2027 – 02.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-15-2027-03-02",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-22-2027-03-02",
+   "price": 5996,
+   "when": "22.02.2027 – 02.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-22-2027-03-02",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-22-2027-03-09",
+   "price": 5996,
+   "when": "22.02.2027 – 09.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-22-2027-03-09",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-01-2027-03-09",
+   "price": 5996,
+   "when": "01.03.2027 – 09.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-01-2027-03-09",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-01-2027-03-16",
+   "price": 5996,
+   "when": "01.03.2027 – 16.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-01-2027-03-16",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-08-2027-03-16",
+   "price": 5996,
+   "when": "08.03.2027 – 16.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-08-2027-03-16",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-08-2027-03-23",
+   "price": 5996,
+   "when": "08.03.2027 – 23.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-08-2027-03-23",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-15-2027-03-23",
+   "price": 5996,
+   "when": "15.03.2027 – 23.03.2027, Warszawa-Okęcie",
+   "url": "https://www.itaka.pl/bilety-lotnicze/bangkok/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-15-2027-03-23",
+   "limit": 3500
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-07-2027-02-15",
+   "price": 5996,
+   "when": "07.02.2027 – 15.02.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-07-2027-02-15",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-07-2027-02-22",
+   "price": 5996,
+   "when": "07.02.2027 – 22.02.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-07-2027-02-22",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-14-2027-02-22",
+   "price": 5996,
+   "when": "14.02.2027 – 22.02.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-14-2027-02-22",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-14-2027-03-01",
+   "price": 5996,
+   "when": "14.02.2027 – 01.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-14-2027-03-01",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-21-2027-03-01",
+   "price": 5996,
+   "when": "21.02.2027 – 01.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-21-2027-03-01",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-21-2027-03-08",
+   "price": 5996,
+   "when": "21.02.2027 – 08.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-21-2027-03-08",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-28-2027-03-08",
+   "price": 5996,
+   "when": "28.02.2027 – 08.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-28-2027-03-08",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-02-28-2027-03-15",
+   "price": 5996,
+   "when": "28.02.2027 – 15.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-28-2027-03-15",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-07-2027-03-15",
+   "price": 5996,
+   "when": "07.03.2027 – 15.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-03-07-2027-03-15",
+   "limit": 4000
+  },
+  {
+   "key": "Warszawa-Okęcie-2027-03-07-2027-03-22",
+   "price": 5996,
+   "when": "07.03.2027 – 22.03.2027, Warszawa-Okęcie",
+   "url": "https://itaka.pl/bilety-lotnicze/krabi/?flightType=returnTicket&participants%5B0%5D%5Badults%5D=1",
+   "source": "Itaka",
+   "dest": "Tajlandia – Krabi",
+   "id": "Itaka:krabi:Warszawa-Okęcie-2027-03-07-2027-03-22",
    "limit": 4000
   }
  ]
