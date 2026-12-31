@@ -300,7 +300,7 @@ def main():
     google_due = bool(serp) and state.get("google_day") != google_stamp
     diag = {}
     for dest in catalog:
-        rule = config.get("destinations", {}).get(dest["id"]) or ({"enabled": True, "max": 3000} if dest.get("feeds") else {})
+        rule = config.get("destinations", {}).get(dest["id"]) or ({"enabled": True, "max": 3000} if dest.get("feeds") or dest.get("nowy") else {})
         if not rule.get("enabled"):
             continue
         for url in dest.get("feeds", []):
@@ -418,7 +418,7 @@ def main():
     offers.sort(key=lambda o: o["price"])
     save("state.json", state)
     save("data.json", {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-                       "status": status, "diag": diag, "offers": offers[:400]})
+                       "status": status, "diag": diag, "offers": offers[:1500]})
     print(json.dumps(status, ensure_ascii=False, indent=1))
     if status and all(v.startswith(("błąd", "0 ")) for v in status.values()):
         sys.exit("Żadne źródło nie odpowiedziało poprawnie")
