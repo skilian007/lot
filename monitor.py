@@ -68,9 +68,9 @@ def parse_itaka(text, today=None):
     today = today or dt.date.today()
     mon = r"(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|paź|lis|gru)"
     found = {}
-    for block in text.split("Wylot:")[1:]:
-        dates = re.match(r"\s*\w+,\s*(\d{1,2}) " + mon + r".*?Powrót:\s*\w+,\s*(\d{1,2}) " + mon, block)
-        price = re.search(PRICE + r"\s*/os", block)
+    for block in re.split(r"Wylot\s*:", text)[1:]:
+        dates = re.match(r"\s*\w+\s*,\s*(\d{1,2})\s*" + mon + r".*?Powrót\s*:\s*\w+\s*,\s*(\d{1,2})\s*" + mon, block)
+        price = re.search(PRICE + r"\s*/\s*os", block)
         if not dates or not price:
             continue
         out = guess_date(dates[1], dates[2], today)
@@ -89,6 +89,15 @@ def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pl-PL,pl"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "replace")
+
+
+def diagnose(label, html):
+    """Wypisuje do logu fragment strony, żeby dało się poprawić odczyt."""
+    text = to_text(html)
+    i = max(text.find("Wylot"), 0)
+    print(f"DIAGNOZA {label}: html={len(html)} tekst={len(text)} "
+          f"wylot={text.count('Wylot')} zl={text.count('zł')} zl_w_html={html.count('zł')}")
+    print("FRAGMENT:", text[i:i + 500])
 
 
 def google_flights(dest, key, today):
@@ -165,9 +174,11 @@ def main():
                 parts = urllib.parse.urlparse(url)
                 if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
                     raise ValueError("niedozwolony adres")
-                found = parser(to_text(get(url)))
+                page = get(url)
+                found = parser(to_text(page))
                 status[label] = f"{len(found)} ofert" if found else "0 ofert"
                 if not found:
+                    diagnose(label, page)
                     raise ValueError("nie znaleziono cen")
                 state["fails"].pop(label, None)
                 for o in found:
