@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 
 MONTHS = {m: i + 1 for i, m in enumerate("sty lut mar kwi maj cze lip sie wrz paź lis gru".split())}
 ALLOWED_HOSTS = {"r.pl", "www.itaka.pl", "itaka.pl", "www.tui.pl",
-                 "www.fly4free.pl", "mlecznepodroze.pl", "www.wakacyjnipiraci.pl", "www.pepper.pl"}
+                 "www.fly4free.pl", "mlecznepodroze.pl", "www.wakacyjnipiraci.pl", "www.pepper.pl", "www.lastminuter.pl"}
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/605.1.15"
 
 
