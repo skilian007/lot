@@ -16,12 +16,16 @@ input,button{font:inherit;color:inherit;border-radius:8px;border:1px solid #8884
 input[type=number]{width:90px}input[type=checkbox]{width:22px;height:22px}
 input.wide{width:100%;box-sizing:border-box;margin:4px 0}
 button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-top:8px}
-.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
+#tabs{display:flex;gap:4px;position:sticky;top:env(safe-area-inset-top);background:var(--bg);padding:10px 0}
+#tabs button{margin:0;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
+[hidden]{display:none!important}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
 </style></head><body>
 <h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small>
-<h2>Kierunki i maks. cena (zł/os., w obie strony)</h2>
+<div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button></div>
+<h2 id="offersTitle">Znalezione loty</h2><div id="offers"></div>
+<h2>Kierunki i maks. cena (zł/os.)</h2>
 <div id="dest"></div><button id="save">Zapisz ustawienia</button>
-<h2>Znalezione loty</h2><div id="offers"></div>
+<div id="addBox">
 <h2>Dodaj kierunek</h2>
 <div class="card">
 <input class="wide" id="cName" placeholder="Nazwa, np. Wietnam – Phu Quoc">
@@ -29,6 +33,7 @@ button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-
 <input class="wide" id="cIta" placeholder="Adres z itaka.pl/bilety-lotnicze/…">
 <input class="wide" id="cIata" placeholder="Kod lotniska (opcjonalnie), np. PQC">
 <button id="add">Dodaj i zapisz</button></div>
+</div>
 <h2>Połączenie z GitHubem</h2>
 <div class="card"><small>Token potrzebny tylko do zapisywania ustawień. Zostaje w tym telefonie.</small>
 <input class="wide" id="token" type="password" placeholder="github_pat_…"></div>
@@ -38,31 +43,44 @@ const owner=location.hostname.split('.')[0], repo=location.pathname.split('/')[1
 const api=`https://api.github.com/repos/${owner}/${repo}/contents/config.json`;
 const raw=f=>`https://raw.githubusercontent.com/${owner}/${repo}/main/${f}?t=${Date.now()}`;
 const store={get(){try{return localStorage.getItem('t')||''}catch{return''}},set(v){try{localStorage.setItem('t',v)}catch{}}};
-let cfg={destinations:{},custom:[]}, catalog=[], sha=null;
+let cfg={destinations:{},custom:[]}, catalog=[], sha=null, tab='L', data=null;
 const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
 const headers=()=>Object.assign({Accept:'application/vnd.github+json'},$('token').value?{Authorization:'Bearer '+$('token').value.trim()}:{});
 
 function renderDest(){
-  $('dest').replaceChildren(...catalog.concat(cfg.custom).map(d=>{
+  $('dest').replaceChildren(...catalog.concat(cfg.custom).filter(d=>!!d.pakiety===(tab==='W')).map(d=>{
     const r=cfg.destinations[d.id]||{enabled:false,max:4000};
     const on=el('input',{type:'checkbox',checked:r.enabled}), max=el('input',{type:'number',value:r.max,step:100,inputMode:'numeric'});
     on.onchange=max.onchange=()=>cfg.destinations[d.id]={enabled:on.checked,max:+max.value};
-    return el('div',{className:'card row'},el('label',{className:'row'},on,d.name),max);
+    return el('div',{className:'card row'},el('label',{className:'row'},on,d.name.replace(/^Wycieczka: /,'')),max);
   }));
 }
 function renderData(d){
+  data=d;
   const when=d.checked?new Date(d.checked).toLocaleString('pl-PL'):'jeszcze nie';
   const bad=Object.entries(d.status||{}).filter(([,v])=>/^(błąd|0 )/.test(v));
   $('info').textContent=`Ostatnie sprawdzenie: ${when}`+(bad.length?` · nie działa: ${bad.map(b=>b[0]).join(', ')}`:'');
-  $('offers').replaceChildren(...(d.offers.length?d.offers.slice(0,60).map(o=>{
+  renderOffers();
+}
+function renderOffers(){
+  const list=((data&&data.offers)||[]).filter(o=>(o.source==='Itaka wycieczka')===(tab==='W'));
+  $('offers').replaceChildren(...(list.length?list.slice(0,40).map(o=>{
     const limit=o.limit||0;
-    const a=el('a',{textContent:`Otwórz w ${o.source}`,target:'_blank',rel:'noopener'});
+    const a=el('a',{textContent:`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});
     if(/^https:\/\//.test(o.url))a.href=o.url;
     return el('div',{className:'card'},
       el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:`${o.price} zł`}),
-      el('div',{textContent:o.dest}),el('small',{textContent:o.when}),el('div',{},a));
-  }):[el('div',{className:'card',textContent:'Brak danych. Poczekaj na pierwsze sprawdzenie.'})]));
+      el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},a));
+  }):[el('div',{className:'card',textContent:'Brak ofert. Poczekaj na następne sprawdzenie.'})]));
 }
+function show(t){
+  tab=t;
+  $('tabL').setAttribute('aria-selected',t==='L'); $('tabW').setAttribute('aria-selected',t==='W');
+  $('offersTitle').textContent=t==='L'?'Znalezione loty':'Znalezione wycieczki (lot + hotel)';
+  $('addBox').hidden=t==='W';
+  renderDest(); renderOffers();
+}
+$('tabL').onclick=()=>show('L'); $('tabW').onclick=()=>show('W');
 async function load(){
   $('token').value=store.get();
   try{
@@ -91,5 +109,6 @@ $('add').onclick=()=>{
   const d={id:'c'+Date.now(),name,rainbow:r?[r]:[],itaka:i?[i]:[]}; if(iata)d.iata=iata;
   cfg.custom.push(d); cfg.destinations[d.id]={enabled:true,max:4000}; renderDest(); save();
 };
+show('L');
 load();
 </script></body></html>

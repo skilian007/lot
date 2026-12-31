@@ -11,6 +11,74 @@
   "krabi": {
    "enabled": true,
    "max": 4000
+  },
+  "cancun": {
+   "enabled": true,
+   "max": 3000
+  },
+  "vallarta": {
+   "enabled": true,
+   "max": 3000
+  },
+  "varadero": {
+   "enabled": true,
+   "max": 3000
+  },
+  "mombasa": {
+   "enabled": true,
+   "max": 3000
+  },
+  "zanzibar": {
+   "enabled": true,
+   "max": 3000
+  },
+  "male": {
+   "enabled": true,
+   "max": 3000
+  },
+  "colombo": {
+   "enabled": true,
+   "max": 3000
+  },
+  "phuquoc": {
+   "enabled": true,
+   "max": 3000
+  },
+  "nyc": {
+   "enabled": true,
+   "max": 3000
+  },
+  "chicago": {
+   "enabled": true,
+   "max": 3000
+  },
+  "miami": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-zanzibar": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-meksyk": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-dominikana": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-tajlandia": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-wzp": {
+   "enabled": true,
+   "max": 3000
+  },
+  "w-egzotyka": {
+   "enabled": true,
+   "max": 3000
   }
  },
  "custom": []

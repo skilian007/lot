@@ -88,6 +88,31 @@ def parse_itaka(text, today=None, targets=()):
     return list(found.values())
 
 
+POLISH = r"(Warszawa[\w-]*|Katowice|Poznań|Gdańsk|Wrocław|Kraków|Łódź|Rzeszów|Szczecin|Bydgoszcz|Lublin|Olsztyn[\w-]*|Zielona Góra|Radom)"
+
+
+def parse_packages(text, targets=()):
+    """Wycieczki (lot + hotel) z Itaki. Zwraca (oferty z polskich lotnisk, liczba wszystkich na stronie)."""
+    pattern = (r"(\d{1,2})\.(\d\d)\s*-\s*(\d{1,2})\.(\d\d)\.(20\d\d)\s*\(\s*(\d+)\s*dni\s*\)"
+               r"(.{0,160}?)(?<![\d:.])" + PRICE + r"\s*/\s*os")
+    found, end, seen_any = {}, 0, 0
+    for m in re.finditer(pattern, text):
+        seen_any += 1
+        before, end = text[max(end, m.start() - 250):m.start()], m.end()
+        airport = re.search(POLISH, m[7])
+        if not airport or (targets and not any(t in before for t in targets)):
+            continue
+        head = re.split(r"\d\.\d\s*/\s*6", before)[0]
+        name = re.split(r"zł(?:\s*/\s*os\.?)?", head)[-1].strip(" .")[-70:]
+        year = int(m[5]) - (int(m[2]) > int(m[4]))
+        key = f"{name}-{year}-{m[2]}-{m[1]}-{airport[1]}"
+        offer = {"key": key, "price": num(m[8]),
+                 "when": f"{int(m[1]):02d}.{m[2]} – {int(m[3]):02d}.{m[4]}.{m[5]} ({m[6]} dni), {airport[1]} · {name}"}
+        if key not in found or offer["price"] < found[key]["price"]:
+            found[key] = offer
+    return list(found.values()), seen_any
+
+
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pl-PL,pl"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -107,10 +132,10 @@ def diagnose(label, html):
 GOOGLE_DATES = [(14, 14), (29, 10), (44, 14), (59, 7), (74, 14), (96, 10), (118, 14)]
 
 
-def google_flights(dest, key, today, count=len(GOOGLE_DATES)):
+def google_flights(dest, key, today, count=len(GOOGLE_DATES), start=0):
     """Rejsowe loty bez przesiadek (np. LOT WAW-BKK) przez SerpApi."""
     offers, errors = [], []
-    for days, stay in GOOGLE_DATES[:count]:
+    for days, stay in [GOOGLE_DATES[(start + i) % len(GOOGLE_DATES)] for i in range(count)]:
         out = today + dt.timedelta(days=days)
         back = out + dt.timedelta(days=stay)
         q = {"engine": "google_flights", "departure_id": "WAW", "arrival_id": dest["iata"],
@@ -175,19 +200,19 @@ def main():
         state["seen"], state["v"] = {}, 2
     today = dt.date.today()
     serp = os.environ.get("SERPAPI_KEY")
-    google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}"
-    google_due = bool(serp) and state.get("google_day") != google_stamp
     offers, status = [], {}
-    # Darmowy limit SerpApi: 7 zapytań dziennie dzielone na włączone kierunki z kodem lotniska.
-    google_dests = sum(1 for d in catalog if d.get("iata") and config.get("destinations", {}).get(d["id"], {}).get("enabled"))
-    per_dest = max(1, len(GOOGLE_DATES) // max(1, google_dests))
-
+    # Darmowy limit SerpApi: 7 zapytań dziennie. Pierwszy kierunek (Bangkok) dostaje resztę po 1 dla pozostałych.
+    google_ids = [d["id"] for d in catalog if d.get("iata") and config.get("destinations", {}).get(d["id"], {}).get("enabled")]
+    google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}/{len(google_ids)}"
+    google_due = bool(serp) and state.get("google_day") != google_stamp
+    diag = {}
     for dest in catalog:
         rule = config.get("destinations", {}).get(dest["id"], {})
         if not rule.get("enabled"):
             continue
         sources = [("Rainbow", u, parse_rainbow) for u in dest.get("rainbow", [])]
         sources += [("Itaka", u, parse_itaka) for u in dest.get("itaka", [])]
+        sources += [("Itaka wycieczka", u, parse_packages) for u in dest.get("pakiety", [])]
         for name, url, parser in sources:
             label = f"{name} {dest['name']} {urllib.parse.urlparse(url).path.rstrip('/').split('/')[-1]}"
             try:
@@ -196,10 +221,24 @@ def main():
                     raise ValueError("niedozwolony adres")
                 page = get(url)
                 text = to_text(page)
-                found = parse_itaka(text, targets=dest.get("targets", ())) if parser is parse_itaka else parser(text)
+                empty = None
+                if parser is parse_packages:
+                    found, total = parse_packages(text, dest.get("targets", ()))
+                    if total and not found:
+                        empty = "brak ofert z Polski"
+                elif parser is parse_itaka:
+                    found = parse_itaka(text, targets=dest.get("targets", ()))
+                else:
+                    found = parser(text)
+                    if not found and "BRAK LOTÓW" in text:
+                        empty = "brak lotów w sprzedaży"
                 status[label] = f"{len(found)} ofert" if found else "0 ofert"
-                if not found:
+                if empty:
+                    status[label] = empty
+                elif not found:
                     diagnose(label, page)
+                    i = max(text.find("dni)" if parser is parse_packages else "zł") - 300, 0)
+                    diag[label] = f"html={len(page)} tekst={len(text)} | {text[i:i + 700]}"
                     raise ValueError("nie znaleziono cen")
                 state["fails"].pop(label, None)
                 for o in found:
@@ -210,13 +249,15 @@ def main():
                 state["fails"][label] = state["fails"].get(label, 0) + 1
                 if state["fails"][label] == 6:
                     push("Źródło nie działa", f"{label}: {e}. Sprawdzaj tę stronę ręcznie.", url)
-            time.sleep(2)
+            time.sleep(1)
 
         if dest.get("iata") and serp:
             prefix = f"Google:{dest['id']}:"
             if google_due:
                 try:
-                    found = google_flights(dest, serp, today, per_dest)
+                    found = google_flights(dest, serp, today,
+                                           max(1, len(GOOGLE_DATES) - len(google_ids) + 1) if dest["id"] == google_ids[0] else 1,
+                                           0 if dest["id"] == google_ids[0] else today.toordinal())
                     status[f"Google Flights {dest['name']}"] = f"{len(found)} ofert"
                     for o in found:
                         offers.append({**o, "source": "Google Flights", "dest": dest["name"],
@@ -248,7 +289,7 @@ def main():
     offers.sort(key=lambda o: o["price"])
     save("state.json", state)
     save("data.json", {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-                       "status": status, "offers": offers[:200]})
+                       "status": status, "diag": diag, "offers": offers[:200]})
     print(json.dumps(status, ensure_ascii=False, indent=1))
     if status and all(v.startswith(("błąd", "0 ")) for v in status.values()):
         sys.exit("Żadne źródło nie odpowiedziało poprawnie")
