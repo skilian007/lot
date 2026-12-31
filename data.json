@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:52+00:00",
+ "checked": "2026-12-31T19:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1848,16 +1848,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "price": 5932,
-   "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-12-Katowice-1021 opinii Papillon Lagoon Reef Kenia Diani Beach",
    "price": 5939,
    "when": "12.01 – 20.01.2027 (7 nocy), Katowice · 1021 opinii Papillon Lagoon Reef Kenia Diani Beach",
@@ -3228,6 +3218,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7954,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-16-Gdańsk- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7994,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3325,16 +3325,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-90 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "price": 8090,
-   "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
    "limit": 3000
   },
   {
@@ -4835,6 +4825,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Sri Lanka",
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
+   "price": 19807,
+   "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "limit": 3000
   },
   {
