@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T18:02+00:00",
+ "checked": "2026-12-31T18:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -147,7 +147,7 @@
   },
   {
    "key": "2027-01",
-   "price": 2649,
+   "price": 2599,
    "when": "najtaniej w: sty 2027",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
    "source": "Rainbow",
@@ -756,6 +756,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-02",
+   "price": 4249,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-02",
+   "limit": 3000
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-07-2027-01-15",
    "price": 4290,
    "when": "07.01.2027 – 15.01.2027, Warszawa-Okęcie",
@@ -1023,16 +1033,6 @@
    "source": "Itaka",
    "dest": "Tanzania – Zanzibar",
    "id": "Itaka:zanzibar:Katowice-2027-02-28-2027-03-10",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 4399,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar",
-   "source": "Rainbow",
-   "dest": "Tanzania – Zanzibar",
-   "id": "Rainbow:zanzibar:2027-02",
    "limit": 3000
   },
   {
@@ -4596,13 +4596,13 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000
   },
   {
