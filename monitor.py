@@ -319,8 +319,8 @@ def save(path, obj):
 
 
 def select_new(offers, seen):
-    """Oferty w progu, których jeszcze nie zgłoszono albo które staniały (od najtańszej)."""
-    hits = [o for o in offers if o["price"] <= o["limit"] and o["price"] < seen.get(o["id"], 10**9)]
+    """Oferty w progu, których jeszcze nie zgłoszono albo których cena się zmieniła (od najtańszej)."""
+    hits = [o for o in offers if o["price"] <= o["limit"] and o["price"] != seen.get(o["id"])]
     return sorted(hits, key=lambda o: o["price"])
 
 
@@ -434,8 +434,14 @@ def main():
     if google_due:
         state["google_day"] = google_stamp
 
+    # Ta sama oferta z dwóch stron nie może mieć dwóch cen, bo alert wracałby przy każdym sprawdzeniu.
+    best = {}
+    for o in offers:
+        if o["id"] not in best or o["price"] < best[o["id"]]["price"]:
+            best[o["id"]] = o
+    offers = list(best.values())
+    ids = set(best)
     # Wpisy szybko znikają z kanałów, więc w aplikacji trzymamy je przez 3 dni.
-    ids = {o["id"] for o in offers}
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat(timespec="minutes")
     kept = [o for o in old["offers"] if o.get("source") == "Serwis" and o["id"] not in ids and o.get("date", "") > cutoff]
     new = select_new(offers, state["seen"])
