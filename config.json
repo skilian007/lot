@@ -2,15 +2,15 @@
  "destinations": {
   "bangkok": {
    "enabled": true,
-   "max": 3500
+   "max": 2600
   },
   "phuket": {
    "enabled": true,
-   "max": 4000
+   "max": 2600
   },
   "krabi": {
    "enabled": true,
-   "max": 4000
+   "max": 2600
   },
   "cancun": {
    "enabled": true,
