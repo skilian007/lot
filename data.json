@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:44+00:00",
+ "checked": "2026-12-31T17:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4526,16 +4526,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "price": 13987,
-   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 13998,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4633,6 +4623,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Dreams Sapphire Resort & Spa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "price": 15081,
+   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
    "limit": 3000
   },
   {
