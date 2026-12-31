@@ -74,7 +74,7 @@ function renderOffers(){
     const a=el('a',{textContent:o.source==='Serwis'?'Czytaj wpis':`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});
     if(/^https:\/\//.test(o.url))a.href=o.url;
     return el('div',{className:'card'},
-      el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:o.price?`${o.price} zł`:'cena we wpisie'}),
+      el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:o.price?`${o.price} zł`:o.hint?`od ok. ${o.hint} zł`:'cena we wpisie'}),
       el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},a));
   }):[el('div',{className:'card',textContent:'Brak ofert. Poczekaj na następne sprawdzenie.'})]));
 }

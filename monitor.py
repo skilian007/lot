@@ -175,7 +175,13 @@ def parse_feed(xml, limit, now=None):
         price = min(prices) if prices else 0
         if price > limit:
             continue
-        offers.append({"key": link, "price": price, "url": link, "when": title[:200],
+        hint = 0
+        if not price:
+            # Cena z treści to tylko podpowiedź (może być dopłatą lub innym terminem) – nie filtruje ofert.
+            body = re.sub(r"<[^>]+>|&nbsp;", " ", " ".join(f.get(k, "") for k in ("encoded", "content", "description", "summary")))
+            found = [num(p) for p in re.findall(r"(?<![\d.,])" + PRICE.replace("zł", "(?:zł|PLN)"), body)]
+            hint = next((p for p in found if p >= 500), 0)
+        offers.append({"key": link, "price": price, "hint": hint, "url": link, "when": title[:200],
                        "date": date.astimezone(dt.timezone.utc).isoformat(timespec="minutes")})
     return offers, total
 
@@ -377,7 +383,7 @@ def main():
             lines.append(f"…i {len(items) - 5} więcej w aplikacji")
         title = f"Okazja: {dest} od {items[0]['price']} zł"
         if items[0]["source"] == "Serwis":
-            title, lines = f"Nowe okazje: {dest}", [o["when"] for o in items[:5]]
+            title, lines = f"Nowe okazje: {dest}", [o["when"] + (f" (od ok. {o['hint']} zł)" if o.get("hint") else "") for o in items[:5]]
         if push(title, "\n".join(lines), items[0]["url"]):
             for o in items:
                 state["seen"][o["id"]] = o["price"]
