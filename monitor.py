@@ -49,12 +49,54 @@ def num(s):
 PRICE = r"(\d{1,3}(?:\s?\d{3})*)\s*zł"
 
 
-def parse_rainbow(text):
+def rainbow_cheapest(html):
+    """Wybrana na stronie (domyślnie najtańsza) para lotów: daty, miasto i cena za osobę.
+    Dane siedzą w JSON-ie __NUXT_DATA__, gdzie liczby wskazują na inne pozycje listy."""
+    script = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not script:
+        return None
+    try:
+        raw = json.loads(script[1])
+
+        def get_(i):
+            v = raw[i]
+            while isinstance(v, list) and v and v[0] in ("Reactive", "ShallowReactive", "Ref", "ShallowRef"):
+                v = raw[v[1]]
+            return v
+
+        def field(obj, name):
+            return get_(obj[name])
+
+        data = field(get_(raw[0][1]), "data")
+        legs = []
+        for kind in ("wyloty", "przyloty"):
+            day = next(d for d in map(get_, field(data, kind)) if field(d, "Wybrana"))
+            tickets = [get_(i) for i in field(day, "Bilety")]
+            ticket = next((t for t in tickets if "Wybrany" in t and field(t, "Wybrany")), tickets[0])
+            legs.append((dt.date.fromisoformat(field(day, "Data")[:10]), field(day, "Cena"), ticket))
+        (out, price_out, _), (back, price_back, ret) = legs
+        city = field(field(ret, "Przylot"), "Przystanek")
+        return {"out": out, "back": back, "price": int(price_out + price_back), "city": city}
+    except (ValueError, KeyError, IndexError, TypeError, StopIteration):
+        return None
+
+
+def parse_rainbow(text, html=""):
     """Ceny w obie strony: najtańsza w każdym miesiącu + najtańsza oferta z datami."""
     offers = []
     for price, mon, year in re.findall(PRICE + r"\s+(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|paź|lis|gru)\s+(20\d\d)", text):
         offers.append({"key": f"{year}-{MONTHS[mon]:02d}", "price": num(price),
                        "when": f"najtaniej w: {mon} {year}"})
+    best = rainbow_cheapest(html)
+    if best:
+        when = f"{best['out']:%d.%m.%Y} – {best['back']:%d.%m.%Y}, {best['city']}"
+        month = f"{best['out']:%Y-%m}"
+        for o in offers:
+            if o["key"] == month and o["price"] == best["price"]:
+                o["when"] = when
+                return offers
+        offers.append({"key": f"{best['out']}-{best['back']}", "price": best["price"], "when": when})
+        return offers
     m = re.search(r"Wylot (\d\d\.\d\d\.20\d\d):\s*" + PRICE + r"/os\.\s*Powrót (\d\d\.\d\d\.20\d\d):\s*" + PRICE, text)
     if m:
         offers.append({"key": f"{m[1]}-{m[3]}", "price": num(m[2]) + num(m[4]), "when": f"{m[1]} – {m[3]}"})
@@ -351,7 +393,7 @@ def main():
                 elif parser is parse_itaka:
                     found = parse_itaka(text, targets=dest.get("targets", ()))
                 else:
-                    found = parser(text)
+                    found = parse_rainbow(text, page)
                     # Strona bez lotów w sprzedaży pokazuje same wycieczki (brak słowa "Wylot").
                     if not found and ("BRAK LOTÓW" in text or (dest.get("moze_brakowac") and "Wylot" not in text)):
                         empty = "brak lotów w sprzedaży"
