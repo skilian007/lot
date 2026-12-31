@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T18:22+00:00",
+ "checked": "2026-12-31T18:26+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -147,7 +147,7 @@
   },
   {
    "key": "2027-01",
-   "price": 2599,
+   "price": 2649,
    "when": "najtaniej w: sty 2027",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
    "source": "Rainbow",
@@ -4316,16 +4316,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 12386,
-   "when": "03.01.2027 (16 dni), Warszawa · omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
    "price": 12387,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 5618 opinii Bandos Maldives Malediwy Północny Atol Male",
@@ -4466,16 +4456,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 13582,
-   "when": "03.01.2027 (16 dni), Warszawa · thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-07-Poznań-oczynkiem na Malediwach Medhufushi Island Resort (w cenie) zmień hotel",
    "price": 13607,
    "when": "07.01.2027 (12 dni), Poznań · oczynkiem na Malediwach Medhufushi Island Resort (w cenie) zmień hotel",
@@ -4586,16 +4566,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 14704,
-   "when": "03.01.2027 (16 dni), Warszawa · wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
    "price": 14857,
    "when": "05.01.2027 (9 dni), Warszawa · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
@@ -4646,6 +4616,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
+   "price": 15884,
+   "when": "03.01.2027 (16 dni), Warszawa · kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
    "price": 16032,
    "when": "14.01.2027 (11 dni), Warszawa · e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -4676,6 +4656,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "price": 16492,
+   "when": "03.01.2027 (16 dni), Warszawa ·  Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-03-Poznań-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
    "price": 16631,
    "when": "03.01.2027 (16 dni), Poznań · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
@@ -4703,6 +4693,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Mauritius",
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Intercontinental Resort",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "price": 17032,
+   "when": "03.01.2027 (16 dni), Warszawa · aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
    "limit": 3000
   },
   {
