@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-31T18:07+00:00",
+ "checked": "2026-12-31T18:13+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
-  "Rainbow Malezja – Penang penang": "3 ofert",
+  "Rainbow Malezja – Penang penang": "błąd: The read operation timed out",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
@@ -124,16 +124,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 2100,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-01",
-   "limit": 4000
-  },
-  {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
    "price": 2319,
    "hint": 0,
@@ -196,16 +186,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 3149,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-01",
-   "limit": 4000
-  },
-  {
    "key": "2027-03",
    "price": 3299,
    "when": "najtaniej w: mar 2027",
@@ -234,26 +214,6 @@
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Wrocław-2027-01-04-2027-01-11",
    "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 3599,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-02",
-   "limit": 3500
-  },
-  {
-   "key": "2027-01",
-   "price": 3699,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 3500
   },
   {
    "key": "Katowice-2027-02-25-2027-03-04",
@@ -414,16 +374,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3949,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-03",
-   "limit": 3500
   },
   {
    "key": "2027-03",
@@ -1136,16 +1086,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-03",
-   "price": 4899,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-03",
-   "limit": 4000
-  },
-  {
    "key": "2027-01-20-Gdańsk-518 opinii Temple Point Watamu Kenia",
    "price": 4899,
    "when": "20.01 – 28.01.2027 (7 nocy), Gdańsk · 518 opinii Temple Point Watamu Kenia",
@@ -1354,36 +1294,6 @@
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-06-Gdańsk-1525 opinii Leopard Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-02",
-   "limit": 4000
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-02",
-   "limit": 4000
-  },
-  {
-   "key": "2027-03",
-   "price": 5499,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-03",
-   "limit": 4000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
@@ -2646,16 +2556,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "price": 6994,
-   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "limit": 3000
-  },
-  {
    "key": "Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
    "price": 6999,
    "when": "28.02 – 08.03.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Phuket Hotel Mida Grande Resort Phuket",
@@ -2703,6 +2603,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-16-Warszawa-Chopina- Resort Vana Nava Hua Hin Aquapark Tajlandia Bangkok Hua Hin",
+   "price": 7121,
+   "when": "16.01 – 23.01.2027 (6 nocy), Warszawa-Chopina ·  Resort Vana Nava Hua Hin Aquapark Tajlandia Bangkok Hua Hin",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-16-Warszawa-Chopina- Resort Vana Nava Hua Hin Aquapark Tajlandia Bangkok Hua Hin",
    "limit": 3000
   },
   {
@@ -3186,6 +3096,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "price": 8001,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
    "price": 8002,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
@@ -3213,16 +3133,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "price": 8067,
-   "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
    "limit": 3000
   },
   {
@@ -3396,16 +3306,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-16-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
-   "price": 8532,
-   "when": "16.01 – 23.01.2027 (6 nocy), Warszawa-Chopina · ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-16-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8534,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3423,6 +3323,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
+   "price": 8564,
+   "when": "05.01.2027 (9 dni), Warszawa · ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
    "limit": 3000
   },
   {
@@ -3976,16 +3886,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Poznań-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "price": 10138,
-   "when": "03.01.2027 (16 dni), Poznań · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "price": 10200,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -4526,16 +4426,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "price": 13987,
-   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 13998,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4636,6 +4526,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "price": 15081,
+   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-09-Warszawa-ute! Wypoczynek • Mauritius: Port Luis Radisson Blu Azuri Resort & SPA",
    "price": 15410,
    "when": "09.01.2027 (17 dni), Warszawa · ute! Wypoczynek • Mauritius: Port Luis Radisson Blu Azuri Resort & SPA",
@@ -4683,6 +4583,16 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-t Minute! Wypoczynek • Malediwy: Atol Dhaalu Hondaafushi Island Resort",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Poznań-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 16631,
+   "when": "03.01.2027 (16 dni), Poznań · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
    "limit": 3000
   },
   {
