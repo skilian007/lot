@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T16:22+00:00",
+ "checked": "2026-12-31T16:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -134,6 +134,16 @@
    "limit": 4000
   },
   {
+   "key": "2027-01",
+   "price": 2499,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "2027-03-15-2027-03-29",
    "price": 2773,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTAzLTE1KABqBwgBEgNXQVdyBwgBEgNKRksaIBIKMjAyNy0wMy0yOSgAagcIARIDSkZLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -211,16 +221,6 @@
    "source": "Itaka",
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Wrocław-2027-01-04-2027-01-11",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 3499,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
    "limit": 3000
   },
   {
@@ -1484,6 +1484,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "price": 5751,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
    "price": 5763,
    "when": "05.01.2027 (9 dni), Warszawa · ! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
@@ -2191,16 +2201,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "price": 6001,
-   "when": "05.01.2027 (9 dni), Warszawa · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
    "limit": 3000
   },
   {
@@ -3124,16 +3124,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "price": 7954,
-   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Gdańsk- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7994,
    "when": "14.01 – 22.01.2027 (7 nocy), Gdańsk ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3401,6 +3391,16 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
+   "price": 8564,
+   "when": "05.01.2027 (9 dni), Warszawa · ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ur Points by Sheraton Phuket Patong Beach Resort (w cenie) zmień hotel",
    "limit": 3000
   },
   {
