@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:06+00:00",
+ "checked": "2026-12-31T19:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -156,7 +156,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-01",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "2027-01",
@@ -166,7 +166,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-01",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
@@ -300,7 +300,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-02",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Katowice-2027-02-25-2027-03-04",
@@ -470,7 +470,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-03",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "2027-03",
@@ -1200,7 +1200,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-03",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "2027-01-20-Gdańsk-518 opinii Temple Point Watamu Kenia",
@@ -1230,7 +1230,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-04-2027-01-12",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-01-11-2027-01-19",
@@ -1240,7 +1240,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-11-2027-01-19",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
@@ -1330,7 +1330,7 @@
    "source": "Google Flights",
    "dest": "Tajlandia – Bangkok",
    "id": "Google:bangkok:2027-02-28-2027-03-07",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
@@ -1420,7 +1420,7 @@
    "source": "Rainbow",
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-02",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "2027-02",
@@ -1600,7 +1600,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-01-24-2027-02-08",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "2027-01",
@@ -1840,7 +1840,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-18-2027-01-26",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-01-18-2027-02-02",
@@ -1850,7 +1850,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-18-2027-02-02",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-01-25-2027-02-02",
@@ -1860,7 +1860,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-25-2027-02-02",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-01-25-2027-02-09",
@@ -1870,7 +1870,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-01-25-2027-02-09",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-01-2027-02-09",
@@ -1880,7 +1880,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-01-2027-02-09",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-01-2027-02-16",
@@ -1890,7 +1890,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-01-2027-02-16",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-08-2027-02-16",
@@ -1900,7 +1900,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-08-2027-02-16",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-08-2027-02-23",
@@ -1910,7 +1910,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-08-2027-02-23",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-15-2027-02-23",
@@ -1920,7 +1920,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-15-2027-02-23",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-15-2027-03-02",
@@ -1930,7 +1930,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-15-2027-03-02",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-22-2027-03-02",
@@ -1940,7 +1940,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-22-2027-03-02",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-22-2027-03-09",
@@ -1950,7 +1950,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-02-22-2027-03-09",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-01-2027-03-09",
@@ -1960,7 +1960,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-01-2027-03-09",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-01-2027-03-16",
@@ -1970,7 +1970,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-01-2027-03-16",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-08-2027-03-16",
@@ -1980,7 +1980,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-08-2027-03-16",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-08-2027-03-23",
@@ -1990,7 +1990,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-08-2027-03-23",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-15-2027-03-23",
@@ -2000,7 +2000,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Bangkok",
    "id": "Itaka:bangkok:Warszawa-Okęcie-2027-03-15-2027-03-23",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-14-2027-03-01",
@@ -2010,7 +2010,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-14-2027-03-01",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-21-2027-03-01",
@@ -2020,7 +2020,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-21-2027-03-01",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-21-2027-03-08",
@@ -2030,7 +2030,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-21-2027-03-08",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-28-2027-03-08",
@@ -2040,7 +2040,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-28-2027-03-08",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-28-2027-03-15",
@@ -2050,7 +2050,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-02-28-2027-03-15",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-07-2027-03-15",
@@ -2060,7 +2060,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-07-2027-03-15",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-07-2027-03-22",
@@ -2070,7 +2070,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-07-2027-03-22",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-14-2027-03-22",
@@ -2080,7 +2080,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-14-2027-03-22",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-14-2027-03-29",
@@ -2090,7 +2090,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-14-2027-03-29",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-21-2027-03-29",
@@ -2100,7 +2100,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-21-2027-03-29",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-21-2027-04-05",
@@ -2110,7 +2110,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Phuket",
    "id": "Itaka:phuket:Warszawa-Okęcie-2027-03-21-2027-04-05",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-07-2027-02-15",
@@ -2120,7 +2120,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-07-2027-02-15",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-07-2027-02-22",
@@ -2130,7 +2130,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-07-2027-02-22",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-14-2027-02-22",
@@ -2140,7 +2140,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-14-2027-02-22",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-14-2027-03-01",
@@ -2150,7 +2150,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-14-2027-03-01",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-21-2027-03-01",
@@ -2160,7 +2160,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-21-2027-03-01",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-21-2027-03-08",
@@ -2170,7 +2170,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-21-2027-03-08",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-28-2027-03-08",
@@ -2180,7 +2180,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-28-2027-03-08",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-02-28-2027-03-15",
@@ -2190,7 +2190,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-02-28-2027-03-15",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-07-2027-03-15",
@@ -2200,7 +2200,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-03-07-2027-03-15",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Warszawa-Okęcie-2027-03-07-2027-03-22",
@@ -2210,7 +2210,7 @@
    "source": "Itaka",
    "dest": "Tajlandia – Krabi",
    "id": "Itaka:krabi:Warszawa-Okęcie-2027-03-07-2027-03-22",
-   "limit": 4000
+   "limit": 2600
   },
   {
    "key": "Zanzibar Hotel SBH Kilindini Resort-2027-01-10-Katowice",
@@ -3140,7 +3140,7 @@
    "source": "Google Flights",
    "dest": "Tajlandia – Bangkok",
    "id": "Google:bangkok:2027-01-14-2027-01-28",
-   "limit": 3500
+   "limit": 2600
   },
   {
    "key": "Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
