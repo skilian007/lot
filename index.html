@@ -18,13 +18,15 @@ input.wide{width:100%;box-sizing:border-box;margin:4px 0}
 button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-top:8px}
 #tabs{display:flex;gap:4px;position:sticky;top:env(safe-area-inset-top);background:var(--bg);padding:10px 0}
 #tabs button{margin:0;background:var(--card);color:var(--fg);font-weight:600}#tabs button[aria-selected=true]{background:var(--acc);color:#fff}
-[hidden]{display:none!important}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
+[hidden]{display:none!important}
+summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
 </style></head><body>
 <h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small>
 <div id="tabs" role="tablist"><button id="tabL" role="tab">✈️ Loty</button><button id="tabW" role="tab">🏖️ Wycieczki</button></div>
+<details id="settings"><summary>⚙️ Kierunki i ceny</summary>
+<small>Maks. cena w zł za osobę. Po zmianie kliknij „Zapisz ustawienia”.</small>
+<div id="dest"></div><button id="save">Zapisz ustawienia</button></details>
 <h2 id="offersTitle">Znalezione loty</h2><div id="offers"></div>
-<h2>Kierunki i maks. cena (zł/os.)</h2>
-<div id="dest"></div><button id="save">Zapisz ustawienia</button>
 <div id="addBox">
 <h2>Dodaj kierunek</h2>
 <div class="card">
