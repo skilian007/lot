@@ -103,21 +103,31 @@ def diagnose(label, html):
     print("FRAGMENT:", text[i:i + 500])
 
 
-def google_flights(dest, key, today):
-    """Rejsowe loty bez przesiadek (np. LOT WAW-BKK) przez SerpApi. 3 terminy na wywołanie."""
-    offers = []
-    for i, weeks in enumerate((4, 8, 12)):
-        out = today + dt.timedelta(weeks=weeks)
-        back = out + dt.timedelta(days=14)
+# (dni do wylotu, długość pobytu). Różne dni tygodnia, a daty przesuwają się co dzień.
+GOOGLE_DATES = [(14, 14), (29, 10), (44, 14), (59, 7), (74, 14), (96, 10), (118, 14)]
+
+
+def google_flights(dest, key, today, count=len(GOOGLE_DATES)):
+    """Rejsowe loty bez przesiadek (np. LOT WAW-BKK) przez SerpApi."""
+    offers, errors = [], []
+    for days, stay in GOOGLE_DATES[:count]:
+        out = today + dt.timedelta(days=days)
+        back = out + dt.timedelta(days=stay)
         q = {"engine": "google_flights", "departure_id": "WAW", "arrival_id": dest["iata"],
              "outbound_date": out.isoformat(), "return_date": back.isoformat(),
              "stops": "1", "currency": "PLN", "hl": "pl", "api_key": key}
-        data = json.loads(get("https://serpapi.com/search.json?" + urllib.parse.urlencode(q)))
+        try:
+            data = json.loads(get("https://serpapi.com/search.json?" + urllib.parse.urlencode(q)))
+        except Exception as e:
+            errors.append(e)
+            continue
         prices = [f["price"] for k in ("best_flights", "other_flights") for f in data.get(k, []) if "price" in f]
         if prices:
             link = data.get("search_metadata", {}).get("google_flights_url", "https://www.google.com/travel/flights")
             offers.append({"key": f"{out}-{back}", "price": min(prices), "url": link,
                            "when": f"{out:%d.%m.%Y} – {back:%d.%m.%Y}, Warszawa"})
+    if errors and len(errors) == count:
+        raise errors[0]
     return offers
 
 
@@ -165,8 +175,12 @@ def main():
         state["seen"], state["v"] = {}, 2
     today = dt.date.today()
     serp = os.environ.get("SERPAPI_KEY")
-    google_due = bool(serp) and state.get("google_day") != today.isoformat()
+    google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}"
+    google_due = bool(serp) and state.get("google_day") != google_stamp
     offers, status = [], {}
+    # Darmowy limit SerpApi: 7 zapytań dziennie dzielone na włączone kierunki z kodem lotniska.
+    google_dests = sum(1 for d in catalog if d.get("iata") and config.get("destinations", {}).get(d["id"], {}).get("enabled"))
+    per_dest = max(1, len(GOOGLE_DATES) // max(1, google_dests))
 
     for dest in catalog:
         rule = config.get("destinations", {}).get(dest["id"], {})
@@ -202,7 +216,7 @@ def main():
             prefix = f"Google:{dest['id']}:"
             if google_due:
                 try:
-                    found = google_flights(dest, serp, today)
+                    found = google_flights(dest, serp, today, per_dest)
                     status[f"Google Flights {dest['name']}"] = f"{len(found)} ofert"
                     for o in found:
                         offers.append({**o, "source": "Google Flights", "dest": dest["name"],
@@ -212,7 +226,7 @@ def main():
             else:
                 offers += [{**o, "limit": rule.get("max", 0)} for o in old["offers"] if o["id"].startswith(prefix)]
     if google_due:
-        state["google_day"] = today.isoformat()
+        state["google_day"] = google_stamp
 
     new = select_new(offers, state["seen"])
     by_dest = {}
