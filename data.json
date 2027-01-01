@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T15:44+00:00",
+ "checked": "2027-01-01T15:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1495,6 +1495,17 @@
    "seen_at": "2027-01-01T15:17+00:00"
   },
   {
+   "key": "2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "price": 5431,
+   "when": "08.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
    "price": 5431,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
@@ -2620,15 +2631,15 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "price": 6438,
-   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "key": "2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "price": 6435,
+   "when": "04.01.2027 (8 dni), Katowice · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
    "limit": 3000,
-   "seen_at": "2027-01-01T15:27+00:00"
+   "seen_at": "2027-01-01T15:47+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-67 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
@@ -2801,6 +2812,17 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "price": 6888,
+   "when": "07.01.2027 (9 dni), Warszawa · Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T15:47+00:00"
+  },
+  {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "price": 6899,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Krabi Chada Lanta Beach Resort",
@@ -2918,6 +2940,28 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
    "limit": 3000,
    "seen_at": "2027-01-01T15:27+00:00"
+  },
+  {
+   "key": "2027-01-08-Katowice-Last Minute! Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
+   "price": 7186,
+   "when": "08.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-Last Minute! Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T15:47+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "price": 7188,
+   "when": "08.01.2027 (9 dni), Poznań · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T15:47+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
@@ -3174,17 +3218,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "price": 7635,
-   "when": "07.01.2027 (9 dni), Warszawa · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T15:32+00:00"
-  },
-  {
    "key": "Zanzibar-2027-03-10-Poznań",
    "price": 7699,
    "when": "10.03 – 18.03.2027 (8 dni), Poznań · Zanzibar",
@@ -3287,17 +3320,6 @@
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Hotel Cha-Da Thai Village Resort-2027-03-7-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2026-12-31T21:57+00:00"
-  },
-  {
-   "key": "2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 7919,
-   "when": "02.01.2027 (9 dni), Katowice · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:52+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3532,17 +3554,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
-   "key": "2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "price": 8234,
-   "when": "02.01.2027 (9 dni), Katowice · dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
@@ -4185,17 +4196,6 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-02-Katowice-Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "price": 9928,
-   "when": "02.01.2027 (9 dni), Katowice · Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:23+00:00"
-  },
-  {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
    "price": 9991,
    "when": "20.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4457,17 +4457,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:, Małe Antyle, Saint Kitts, Gwadelupa z Santo Domingo - Costa Favolosa-2027-01-16-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 11146,
-   "when": "02.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:37+00:00"
   },
   {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
@@ -4892,6 +4881,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
    "limit": 3000,
    "seen_at": "2027-01-01T15:07+00:00"
+  },
+  {
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "price": 14691,
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
