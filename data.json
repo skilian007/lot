@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T18:54+00:00",
+ "checked": "2027-01-01T18:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1342,6 +1342,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "price": 5030,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T18:22+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "price": 5080,
    "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -1536,17 +1547,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-06-Gdańsk-1527 opinii Leopard Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "price": 5480,
-   "when": "05.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:22+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
@@ -4282,17 +4282,6 @@
    "seen_at": "2027-01-01T18:12+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "price": 10219,
-   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:52+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
    "price": 10253,
    "when": "14.01.2027 (11 dni), Warszawa · Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
@@ -5066,6 +5055,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-anzania: Zanzibar Tanzania w pigułce Jaz Amaluna (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T15:27+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "price": 30810,
+   "when": "07.01.2027 (16 dni), Warszawa · Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T18:17+00:00"
   }
  ]
 }
