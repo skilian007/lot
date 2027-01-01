@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T23:42+00:00",
+ "checked": "2027-01-01T23:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1254,6 +1254,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
+   "price": 4760,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 97 opinii Shaba Boutique Hotel Zanzibar",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
    "price": 4790,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 239 opinii Kilifi Bay Beach Resort Kenia",
@@ -1294,17 +1305,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
-   "price": 4830,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 97 opinii Shaba Boutique Hotel Zanzibar",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
@@ -1467,6 +1467,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Wrocław-645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
+   "price": 5331,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
    "price": 5350,
    "when": "05.01.2027 (9 dni), Warszawa ·  z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
@@ -1500,17 +1511,6 @@
    "seen_at": "2027-01-01T15:27+00:00"
   },
   {
-   "key": "2027-01-13-Wrocław-645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
-   "price": 5401,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
    "price": 5429,
    "when": "05.01.2027 (9 dni), Warszawa ·  Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
@@ -1533,6 +1533,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
+   "price": 5453,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
    "price": 5453,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1678 opinii Diani Sea Resort Kenia Diani Beach",
@@ -1553,6 +1564,17 @@
    "id": "TUI wycieczka:w-kenia:2027-01-06-Gdańsk-1527 opinii Leopard Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
+  },
+  {
+   "key": "2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
+   "price": 5496,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 212 opinii Protels La Plage Zanzibar Bweju",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-02",
@@ -1585,17 +1607,6 @@
    "limit": 4000
   },
   {
-   "key": "2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
-   "price": 5523,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
-  },
-  {
    "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
    "price": 5536,
    "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
@@ -1605,17 +1616,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T17:12+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
-   "price": 5566,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 212 opinii Protels La Plage Zanzibar Bweju",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
@@ -1731,6 +1731,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
+   "price": 5791,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-24-2027-02-08",
    "price": 5796,
    "when": "24.01.2027 – 08.02.2027, Warszawa-Okęcie",
@@ -1749,17 +1760,6 @@
    "dest": "Meksyk – Cancun",
    "id": "Rainbow:cancun:2027-01",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-13-Wrocław-inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
-   "price": 5861,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
@@ -2365,6 +2365,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
+   "price": 6000,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-25-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
    "price": 6027,
    "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
@@ -2374,17 +2385,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
-   "price": 6070,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
@@ -2420,6 +2420,17 @@
    "seen_at": "2027-01-01T17:42+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
+   "price": 6099,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
    "price": 6103,
    "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
@@ -2451,17 +2462,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
    "limit": 3000,
    "seen_at": "2027-01-01T17:12+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
-   "price": 6169,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
@@ -2641,25 +2641,25 @@
   },
   {
    "key": "2027-01-13-Wrocław-67 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
-   "price": 6540,
+   "price": 6470,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 67 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
    "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-67 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
    "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-320 opinii Dream of Zanzibar Zanzibar Uroa",
-   "price": 6592,
+   "price": 6522,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 320 opinii Dream of Zanzibar Zanzibar Uroa",
    "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-320 opinii Dream of Zanzibar Zanzibar Uroa",
    "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
@@ -2779,6 +2779,17 @@
    "seen_at": "2027-01-01T17:07+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
+   "price": 6813,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-26-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 6826,
    "when": "26.01 – 03.02.2027 (7 nocy), Wrocław ·  Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -2845,17 +2856,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
-   "price": 6883,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
-  },
-  {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "price": 6899,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Krabi Chada Lanta Beach Resort",
@@ -2864,6 +2864,17 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
+   "price": 6965,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 132 opinie JAZ Elite Adonia Zanzibar Uroa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
@@ -2909,17 +2920,6 @@
    "seen_at": "2027-01-01T22:32+00:00"
   },
   {
-   "key": "2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
-   "price": 7035,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 132 opinie JAZ Elite Adonia Zanzibar Uroa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
-  },
-  {
    "key": "2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "price": 7075,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
@@ -2931,6 +2931,17 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
+   "price": 7085,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-07-Warszawa-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
    "price": 7100,
    "when": "07.01.2027 (9 dni), Warszawa · a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
@@ -2940,17 +2951,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T20:57+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
-   "price": 7155,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
@@ -3440,6 +3440,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
+   "price": 8002,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-16-Gdańsk- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8010,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk ·  Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3470,17 +3481,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T17:07+00:00"
-  },
-  {
-   "key": "2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
-   "price": 8072,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
@@ -3699,6 +3699,17 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
+   "key": "2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
+   "price": 8506,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 152 opinie Diamonds Bijoux Zanzibar Bweju",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
+  },
+  {
    "key": "2027-01-16-Gdańsk-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8523,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3762,15 +3773,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
-   "price": 8576,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 152 opinie Diamonds Bijoux Zanzibar Bweju",
+   "key": "2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
+   "price": 8585,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
    "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
    "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3803,17 +3814,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "price": 8655,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T22:47+00:00"
   },
   {
    "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
@@ -4855,17 +4855,6 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
-   "price": 13961,
-   "when": "03.01.2027 (16 dni), Warszawa · watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T23:26+00:00"
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
    "price": 13989,
    "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 5618 opinii Bandos Maldives Malediwy Północny Atol Male",
@@ -5036,6 +5025,17 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-l’s Reef Beruwala) Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T20:43+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
+   "price": 17688,
+   "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-01-07-Poznań-nka Pandanus Beach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
