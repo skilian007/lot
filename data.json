@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T14:17+00:00",
+ "checked": "2027-01-01T14:23+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -19,7 +19,7 @@
   "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
-  "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
+  "Rainbow Sri Lanka – Colombo colombo": "błąd: The read operation timed out",
   "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
@@ -280,26 +280,6 @@
    "id": "Google:indie:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
-  },
-  {
-   "key": "2027-03",
-   "price": 3299,
-   "when": "21.03.2027 – 02.04.2027, Poznań",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 3449,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-02",
-   "limit": 3000
   },
   {
    "key": "Wrocław-2027-01-04-2027-01-11",
@@ -592,16 +572,6 @@
    "id": "Google:kanada:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
-  },
-  {
-   "key": "2027-01",
-   "price": 3999,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-01",
-   "limit": 3000
   },
   {
    "key": "2027-02",
@@ -1766,6 +1736,17 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "price": 5880,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "price": 5885,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
@@ -1936,17 +1917,6 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
-   "price": 5929,
-   "when": "05.01.2027 (9 dni), Warszawa · skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:17+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
@@ -4130,17 +4100,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-02-Katowice-/Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
-   "price": 9771,
-   "when": "02.01.2027 (9 dni), Katowice · /Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-/Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:52+00:00"
-  },
-  {
    "key": "2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
    "price": 9802,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
@@ -4172,6 +4131,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-02-Katowice-Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "price": 9928,
+   "when": "02.01.2027 (9 dni), Katowice · Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-Jomtien Esencja Tajlandii Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:23+00:00"
   },
   {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4586,6 +4556,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Catalonia Yucatan Beach (w cenie) zmień hotel",
+   "price": 12428,
+   "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Catalonia Yucatan Beach (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Catalonia Yucatan Beach (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:23+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
@@ -5010,17 +4991,6 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań-czynkiem na Malediwach Royal Island Resort & Spa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T13:17+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
-   "price": 18286,
-   "when": "03.01.2027 (16 dni), Warszawa · yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
