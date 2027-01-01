@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T14:23+00:00",
+ "checked": "2027-01-01T14:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -19,7 +19,7 @@
   "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
-  "Rainbow Sri Lanka – Colombo colombo": "błąd: The read operation timed out",
+  "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
   "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
@@ -280,6 +280,26 @@
    "id": "Google:indie:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
+  },
+  {
+   "key": "2027-03",
+   "price": 3299,
+   "when": "21.03.2027 – 02.04.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3449,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-02",
+   "limit": 3000
   },
   {
    "key": "Wrocław-2027-01-04-2027-01-11",
@@ -572,6 +592,16 @@
    "id": "Google:kanada:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
+  },
+  {
+   "key": "2027-01",
+   "price": 3999,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
   },
   {
    "key": "2027-02",
@@ -3186,17 +3216,6 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3257,6 +3276,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T13:52+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7954,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:27+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
