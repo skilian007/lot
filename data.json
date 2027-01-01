@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T16:27+00:00",
+ "checked": "2027-01-01T16:33+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -11,8 +11,8 @@
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
   "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
-  "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
+  "Rainbow Kuba – Varadero varadero": "błąd: The read operation timed out",
+  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
@@ -32,7 +32,7 @@
   "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
   "TUI wycieczka Wycieczka: Tajlandia oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "10 ofert",
+  "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "9 ofert",
   "Itaka wycieczka Wycieczka: Wyspy Zielonego Przylądka wyspy-zielonego-przyladka": "7 ofert",
   "TUI wycieczka Wycieczka: Kenia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Kenia kenia": "10 ofert",
@@ -236,16 +236,6 @@
    "source": "Rainbow",
    "dest": "Meksyk – Puerto Vallarta",
    "id": "Rainbow:vallarta:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 2999,
-   "when": "06.01.2027 – 13.01.2027, Gdańsk",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-01",
    "limit": 3000
   },
   {
@@ -503,16 +493,6 @@
    "limit": 2600
   },
   {
-   "key": "2027-03",
-   "price": 3959,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-03",
-   "limit": 3000
-  },
-  {
    "key": "Gdańsk-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Gdańsk",
@@ -601,16 +581,6 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 4046,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -1187,26 +1157,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-06",
-   "price": 4621,
-   "when": "najtaniej w: cze 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-06",
-   "limit": 3000
-  },
-  {
-   "key": "2027-10",
-   "price": 4664,
-   "when": "najtaniej w: paź 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-10",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "price": 4680,
    "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
@@ -1216,16 +1166,6 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T15:07+00:00"
-  },
-  {
-   "key": "2027-09",
-   "price": 4685,
-   "when": "najtaniej w: wrz 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-09",
-   "limit": 3000
   },
   {
    "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
@@ -1247,26 +1187,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-07",
-   "price": 4793,
-   "when": "najtaniej w: lip 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-07",
-   "limit": 3000
-  },
-  {
-   "key": "2027-08",
-   "price": 4793,
-   "when": "najtaniej w: sie 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-08",
-   "limit": 3000
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
@@ -1493,17 +1413,6 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
    "limit": 3000,
    "seen_at": "2027-01-01T15:07+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "price": 5431,
-   "when": "08.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
@@ -2942,6 +2851,28 @@
    "seen_at": "2027-01-01T15:27+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "price": 7194,
+   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
+   "limit": 3000,
+   "seen_at": "2027-01-01T15:42+00:00"
+  },
+  {
+   "key": "2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "price": 7196,
+   "when": "24.01 – 02.02.2027 (7 nocy), Warszawa-Chopina · 455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "limit": 3000,
+   "seen_at": "2027-01-01T16:33+00:00"
+  },
+  {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
    "price": 7199,
    "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · Zanzibar Hotel Sultan Sands Island Resort",
@@ -3195,6 +3126,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "price": 7733,
+   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T16:33+00:00"
+  },
+  {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7753,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3225,17 +3167,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-01T05:47+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:27+00:00"
   },
   {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
@@ -3403,17 +3334,6 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "price": 8004,
-   "when": "24.01 – 04.02.2027 (9 nocy), Warszawa-Chopina · 455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:27+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
@@ -4407,6 +4327,17 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "price": 10843,
+   "when": "03.01.2027 (16 dni), Warszawa · mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T16:33+00:00"
+  },
+  {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
    "price": 10909,
    "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
@@ -4884,15 +4815,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T15:17+00:00"
+   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
@@ -4917,17 +4848,6 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "price": 14857,
-   "when": "05.01.2027 (9 dni), Warszawa · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
    "price": 15537,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
@@ -4948,17 +4868,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Luxury Boutique Hotel Hondaafushi Island Resort (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T13:17+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "price": 15819,
-   "when": "03.01.2027 (16 dni), Warszawa · temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:22+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
