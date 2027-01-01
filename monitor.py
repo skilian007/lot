@@ -338,6 +338,31 @@ def mark_seen_at(offers, state, now):
     state["first"] = first
 
 
+def is_thai_flight(o):
+    return o["dest"].startswith("Tajlandia")
+
+
+def send_reminders(offers, state, now):
+    """Drugi, jednorazowy alert o locie do Tajlandii, ok. 5 minut po pierwszym."""
+    pending = state.setdefault("remind", {})
+    current = {o["id"]: o for o in offers}
+    # 4 minuty, bo sprawdzenia nie startują co do sekundy.
+    due = [k for k, v in pending.items() if v[1] <= (now - dt.timedelta(minutes=4)).isoformat(timespec="seconds")]
+    by_dest = {}
+    for k in due:
+        o = current.get(k)
+        if o and o["price"] == pending[k][0] and o["price"] <= o["limit"]:
+            by_dest.setdefault(o["dest"], []).append(o)
+        elif pending[k][1] < (now - dt.timedelta(minutes=30)).isoformat(timespec="seconds"):
+            del pending[k]
+    for dest, items in by_dest.items():
+        items.sort(key=lambda o: o["price"])
+        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" for o in items[:5]]
+        if push(f"Przypomnienie: {dest} od {items[0]['price']} zł", "\n".join(lines), items[0]["url"]):
+            for o in items:
+                del pending[o["id"]]
+
+
 def select_new(offers, seen):
     """Oferty w progu, których jeszcze nie zgłoszono albo których cena się zmieniła (od najtańszej)."""
     hits = [o for o in offers if o["price"] <= o["limit"] and o["price"] != seen.get(o["id"])]
@@ -474,6 +499,8 @@ def main():
     mark_seen_at(offers, state, dt.datetime.now(dt.timezone.utc))
     new = select_new(offers, state["seen"])
     offers += kept
+    now = dt.datetime.now(dt.timezone.utc)
+    send_reminders(offers, state, now)  # przed nowymi alertami, żeby nie przypominać od razu
     by_dest = {}
     for o in new:
         by_dest.setdefault(o["dest"], []).append(o)
@@ -487,6 +514,8 @@ def main():
         if push(title, "\n".join(lines), items[0]["url"]):
             for o in items:
                 state["seen"][o["id"]] = o["price"]
+                if is_thai_flight(o):
+                    state["remind"][o["id"]] = [o["price"], now.isoformat(timespec="seconds")]
 
     # Gdy oferta wróci powyżej progu, zapomnij ją – kolejny spadek znów powiadomi.
     for o in offers:
