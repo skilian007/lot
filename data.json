@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:17+00:00",
+ "checked": "2027-01-01T06:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3075,16 +3075,6 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "price": 7569,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-07-Katowice-pinii Royal Palms Beach Hotel Tylko w TUI Sri Lanka Kalutara",
    "price": 7580,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · pinii Royal Palms Beach Hotel Tylko w TUI Sri Lanka Kalutara",
@@ -3567,6 +3557,17 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
+   "price": 8494,
+   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T06:22+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
@@ -4854,15 +4855,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
+   "seen_at": "2026-12-31T22:32+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
