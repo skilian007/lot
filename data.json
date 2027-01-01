@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T11:52+00:00",
+ "checked": "2027-01-01T11:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2653,17 +2653,6 @@
    "seen_at": "2027-01-01T03:22+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "price": 6531,
-   "when": "04.01.2027 (9 dni), Warszawa ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
-  },
-  {
    "key": "2027-01-10-Warszawa-Chopina-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
    "price": 6542,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
@@ -2790,6 +2779,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
    "limit": 3000,
    "seen_at": "2027-01-01T08:38+00:00"
+  },
+  {
+   "key": "2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "price": 6731,
+   "when": "04.01.2027 (9 dni), Warszawa ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
   },
   {
    "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
@@ -2921,17 +2921,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
-   "price": 7031,
-   "when": "07.01.2027 (9 dni), Katowice ·  Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:32+00:00"
-  },
-  {
    "key": "2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "price": 7075,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
@@ -2952,17 +2941,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-01T03:22+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "price": 7194,
-   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:17+00:00"
   },
   {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
@@ -3197,6 +3175,17 @@
    "seen_at": "2027-01-01T11:12+00:00"
   },
   {
+   "key": "2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
+   "price": 7631,
+   "when": "07.01.2027 (9 dni), Katowice ·  Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
+  },
+  {
    "key": "Zanzibar-2027-03-10-Poznań",
    "price": 7699,
    "when": "10.03 – 18.03.2027 (8 dni), Poznań · Zanzibar",
@@ -3258,6 +3247,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:Punta Cana-2027-01-9-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "price": 7801,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-01T10:13+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -3427,17 +3427,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "price": 8082,
-   "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
    "price": 8090,
    "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
@@ -3535,6 +3524,17 @@
    "seen_at": "2027-01-01T07:22+00:00"
   },
   {
+   "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "price": 8282,
+   "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
    "price": 8285,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
@@ -3610,17 +3610,6 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "price": 8452,
-   "when": "04.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
-  },
-  {
    "key": "2027-01-20-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 8454,
    "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3673,17 +3662,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
-   "price": 8532,
-   "when": "04.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
   },
   {
    "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3770,6 +3748,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "price": 8653,
+   "when": "04.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
+  },
+  {
    "key": "2027-01-19-Wrocław-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
    "price": 8679,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
@@ -3789,6 +3778,17 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "price": 8732,
+   "when": "04.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-Cancun Bay Resort Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -4088,17 +4088,6 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "price": 9503,
-   "when": "04.01.2027 (9 dni), Warszawa · te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "price": 9563,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4128,6 +4117,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "price": 9703,
+   "when": "04.01.2027 (9 dni), Warszawa · te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:57+00:00"
   },
   {
    "key": "2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
@@ -4528,14 +4528,14 @@
   },
   {
    "key": "2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
-   "price": 11503,
+   "price": 11703,
    "when": "04.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "url": "https://r.pl/dominikana/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Dominikana",
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "limit": 3000,
-   "seen_at": "2027-01-01T08:27+00:00"
+   "seen_at": "2027-01-01T11:57+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
