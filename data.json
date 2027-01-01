@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T09:52+00:00",
+ "checked": "2027-01-01T09:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4941,13 +4941,14 @@
   },
   {
    "key": "2027-01-03-Poznań-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 16348,
+   "price": 16045,
    "when": "03.01.2027 (16 dni), Poznań · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
    "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000
+   "limit": 3000,
+   "seen_at": "2027-01-01T09:57+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-t Minute! Wypoczynek • Malediwy: Atol Dhaalu Hondaafushi Island Resort",
