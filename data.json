@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01T08:52+00:00",
+ "checked": "2027-01-01T08:58+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
   "Rainbow Malezja – Penang penang": "3 ofert",
@@ -324,27 +324,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-02",
-   "price": 3599,
-   "when": "26.02.2027 – 06.03.2027, Poznań",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-02",
-   "limit": 2600
-  },
-  {
-   "key": "2027-01",
-   "price": 3699,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T00:03+00:00"
-  },
-  {
    "key": "Katowice-2027-02-25-2027-03-04",
    "price": 3790,
    "when": "25.02.2027 – 04.03.2027, Katowice",
@@ -503,16 +482,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3949,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-03",
-   "limit": 2600
   },
   {
    "key": "2027-03",
@@ -1292,16 +1261,6 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
-   "key": "2027-03",
-   "price": 4899,
-   "when": "12.03.2027 – 20.03.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-03",
-   "limit": 2600
-  },
-  {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "price": 4980,
    "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
@@ -1509,16 +1468,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
    "limit": 3000,
    "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-02",
-   "limit": 2600
   },
   {
    "key": "2027-02",
@@ -1914,17 +1863,6 @@
    "dest": "Dominikana – Punta Cana",
    "id": "Itaka:puntacana:Warszawa-Okęcie-2027-02-24-2027-03-06",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 5899,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
@@ -4553,17 +4491,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-09-Warszawa- wakacje, Jalsa Beach Hotel & SPA Zilwa Attitude (w cenie) zmień hotel",
-   "price": 12190,
-   "when": "09.01.2027 (17 dni), Warszawa ·  wakacje, Jalsa Beach Hotel & SPA Zilwa Attitude (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- wakacje, Jalsa Beach Hotel & SPA Zilwa Attitude (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:32+00:00"
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
    "price": 12222,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
@@ -4586,17 +4513,6 @@
    "seen_at": "2027-01-01T08:52+00:00"
   },
   {
-   "key": "2027-01-09-Warszawa-ort Luis Rajskie wakacje, Ocean V Zilwa Attitude (w cenie) zmień hotel",
-   "price": 12290,
-   "when": "09.01.2027 (17 dni), Warszawa · ort Luis Rajskie wakacje, Ocean V Zilwa Attitude (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-ort Luis Rajskie wakacje, Ocean V Zilwa Attitude (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:32+00:00"
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
    "price": 12421,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 558 opinii Safari Island Resort Malediwy Atol Ari",
@@ -4606,17 +4522,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
    "limit": 3000,
    "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-09-Warszawa-e wakacje, Casuarina Resort & Spa Zilwa Attitude (w cenie) zmień hotel",
-   "price": 12460,
-   "when": "09.01.2027 (17 dni), Warszawa · e wakacje, Casuarina Resort & Spa Zilwa Attitude (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-e wakacje, Casuarina Resort & Spa Zilwa Attitude (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:32+00:00"
   },
   {
    "key": "2027-01-19-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
@@ -4790,6 +4695,17 @@
    "seen_at": "2027-01-01T03:12+00:00"
   },
   {
+   "key": "2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Intercontinental Resort (w cenie) zmień hotel",
+   "price": 13590,
+   "when": "09.01.2027 (17 dni), Warszawa ·  Jalsa Beach Hotel & SPA Intercontinental Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Intercontinental Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T08:58+00:00"
+  },
+  {
    "key": "2027-01-11-Kraków-ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
    "price": 13643,
    "when": "11.01 – 19.01.2027 (6 nocy), Kraków · ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
@@ -4801,6 +4717,17 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
+   "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Intercontinental Resort (w cenie) zmień hotel",
+   "price": 13690,
+   "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Intercontinental Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Rajskie wakacje, Ocean V Intercontinental Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T08:58+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "price": 13731,
    "when": "03.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
@@ -4810,6 +4737,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "limit": 3000,
    "seen_at": "2027-01-01T03:12+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa-, Casuarina Resort & Spa Intercontinental Resort (w cenie) zmień hotel",
+   "price": 13860,
+   "when": "09.01.2027 (17 dni), Warszawa · , Casuarina Resort & Spa Intercontinental Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-, Casuarina Resort & Spa Intercontinental Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T08:58+00:00"
   },
   {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
