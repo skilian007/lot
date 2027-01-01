@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T13:22+00:00",
+ "checked": "2027-01-01T13:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4343,17 +4343,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "price": 10533,
-   "when": "03.01.2027 (16 dni), Poznań · ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:57+00:00"
-  },
-  {
    "key": "2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 10550,
    "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4415,6 +4404,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
    "limit": 3000,
    "seen_at": "2027-01-01T04:47+00:00"
+  },
+  {
+   "key": "2027-01-03-Poznań-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "price": 10833,
+   "when": "03.01.2027 (16 dni), Poznań · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:27+00:00"
   },
   {
    "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
