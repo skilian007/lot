@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T00:32+00:00",
+ "checked": "2027-01-01T00:37+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3125,16 +3125,6 @@
    "seen_at": "2026-12-31T22:07+00:00"
   },
   {
-   "key": "2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7751,
-   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-21-Kraków-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "price": 7760,
    "when": "21.01 – 28.01.2027 (6 nocy), Kraków · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
@@ -3382,6 +3372,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 8101,
+   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T00:37+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "price": 8105,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3473,16 +3474,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T00:27+00:00"
-  },
-  {
-   "key": "2027-01-21-Kraków-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "price": 8331,
-   "when": "21.01 – 31.01.2027 (7 nocy), Kraków · 5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-21-Kraków-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "limit": 3000
   },
   {
    "key": "2027-01-13-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3679,6 +3670,17 @@
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-12-Katowice-1003 opinie Chale Island Resort Luksusowy Kenia Chale Island",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-24-Warszawa-Chopina-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
+   "price": 8783,
+   "when": "24.01 – 03.02.2027 (8 nocy), Warszawa-Chopina · 5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-24-Warszawa-Chopina-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
+   "limit": 3000,
+   "seen_at": "2027-01-01T00:37+00:00"
   },
   {
    "key": "2027-01-14-Gdańsk-Cancun Bay Resort Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -4807,15 +4809,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2026-12-31T22:32+00:00"
+   "seen_at": "2026-12-31T20:17+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
