@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T07:36+00:00",
+ "checked": "2027-01-01T07:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1147,28 +1147,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
-   "price": 4429,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 92 opinie Baobab Sea Lodge Kenia",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-01-26-Warszawa-Chopina-519 opinii Temple Point Watamu Kenia",
-   "price": 4479,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 519 opinii Temple Point Watamu Kenia",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-519 opinii Temple Point Watamu Kenia",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "Warszawa-Okęcie-2027-01-02-2027-01-09",
    "price": 4496,
    "when": "02.01.2027 – 09.01.2027, Warszawa-Okęcie",
@@ -1177,6 +1155,28 @@
    "dest": "Dominikana – Punta Cana",
    "id": "Itaka:puntacana:Warszawa-Okęcie-2027-01-02-2027-01-09",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
+   "price": 4529,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 92 opinie Baobab Sea Lodge Kenia",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-519 opinii Temple Point Watamu Kenia",
+   "price": 4579,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 519 opinii Temple Point Watamu Kenia",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-519 opinii Temple Point Watamu Kenia",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-03",
@@ -1229,39 +1229,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
-   "price": 4690,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 239 opinii Kilifi Bay Beach Resort Kenia",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
-   "price": 4713,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 917 opinii Mnarani Beach Club Kenia",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-01-26-Warszawa-Chopina-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
-   "price": 4731,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 609 opinii Severin Sea Lodge Kenia Bamburi Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
    "price": 4760,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 97 opinii Shaba Boutique Hotel Zanzibar",
@@ -1270,6 +1237,17 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
+   "price": 4790,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 239 opinii Kilifi Bay Beach Resort Kenia",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-07",
@@ -1290,6 +1268,28 @@
    "dest": "Kenia – Mombasa",
    "id": "Rainbow:mombasa:2027-08",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
+   "price": 4813,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 917 opinii Mnarani Beach Club Kenia",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
+   "price": 4831,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 609 opinii Severin Sea Lodge Kenia Bamburi Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-03",
@@ -1342,28 +1342,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
-   "price": 5123,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 301 opinii Bahari Beach Hotel Kenia Nyali Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-01-26-Warszawa-Chopina-7982 opinie Voyager Beach Resort Kenia Nyali Beach",
-   "price": 5128,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 7982 opinie Voyager Beach Resort Kenia Nyali Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-7982 opinie Voyager Beach Resort Kenia Nyali Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-04-07-2027-04-17",
    "price": 5177,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhopEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wNC0xNygAagcIARIDTlJUagcIARIDSE5EcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -1373,6 +1351,28 @@
    "id": "Google:japonia:2027-04-07-2027-04-17",
    "limit": 2500,
    "seen_at": "2027-01-01T00:03+00:00"
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
+   "price": 5223,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 301 opinii Bahari Beach Hotel Kenia Nyali Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-7982 opinie Voyager Beach Resort Kenia Nyali Beach",
+   "price": 5228,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 7982 opinie Voyager Beach Resort Kenia Nyali Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-7982 opinie Voyager Beach Resort Kenia Nyali Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
@@ -1407,28 +1407,6 @@
    "seen_at": "2027-01-01T03:22+00:00"
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
-   "price": 5331,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
-   "price": 5353,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1678 opinii Diani Sea Resort Kenia Diani Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "price": 5380,
    "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -1459,6 +1437,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
+   "price": 5431,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
    "price": 5451,
    "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
@@ -1477,6 +1466,17 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
+   "price": 5453,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1678 opinii Diani Sea Resort Kenia Diani Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-03-Poznań-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
@@ -1601,17 +1601,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
-   "price": 5599,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
    "price": 5599,
    "when": "07.03 – 14.03.2027 (8 dni), Warszawa-Okęcie · Senegal Hotel Riu Baobab",
@@ -1642,17 +1631,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
-   "price": 5690,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1354 opinie Swahili Beach Resort Kenia Diani Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Poznań",
    "price": 5699,
    "when": "03.03 – 11.03.2027 (8 dni), Poznań · Zanzibar Hotel VOI Kiwengwa Resort",
@@ -1672,6 +1650,17 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia!-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
+   "price": 5699,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
@@ -1704,15 +1693,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
-   "price": 5785,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
+   "key": "2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
+   "price": 5790,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1354 opinie Swahili Beach Resort Kenia Diani Beach",
    "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-inii Zanzibar Pearl Boutique Hotel & Villas Zanzibar Matemwe",
@@ -1776,15 +1765,15 @@
    "seen_at": "2026-12-31T20:27+00:00"
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
-   "price": 5879,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
+   "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
+   "price": 5885,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-02-03-2027-02-10",
@@ -1967,6 +1956,17 @@
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
+   "price": 5979,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-01-18-2027-01-26",
@@ -2461,17 +2461,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
-   "price": 6242,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
    "price": 6287,
    "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
@@ -2500,6 +2489,17 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Phuket Khaolak Emerald Beach Resort & Spa-2027-02-28-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
+   "price": 6342,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "Zanzibar-2027-01-13-Gdańsk",
@@ -2666,17 +2666,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
-   "price": 6600,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina ·  opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-01-10-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
    "price": 6676,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
@@ -2706,6 +2695,17 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
+   "price": 6700,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina ·  opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc SOL by Melia Phu Quoc",
@@ -2991,17 +2991,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
-   "price": 7330,
-   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
-   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
    "key": "2027-02",
    "price": 7399,
    "when": "najtaniej w: lut 2027",
@@ -3020,6 +3009,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
+   "price": 7430,
+   "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
+   "url": "https://www.tui.pl/wypoczynek/kenia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
@@ -3146,6 +3146,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "price": 7733,
+   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T07:42+00:00"
   },
   {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3365,17 +3376,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "price": 8067,
-   "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:26+00:00"
   },
   {
    "key": "2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4866,15 +4866,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2026-12-31T22:32+00:00"
+   "seen_at": "2027-01-01T03:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
