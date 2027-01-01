@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T12:57+00:00",
+ "checked": "2027-01-01T12:59+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2445,6 +2445,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-25-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "price": 6027,
+   "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6099,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -2536,17 +2547,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-py Hours Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:02+00:00"
-  },
-  {
-   "key": "2027-01-24-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
-   "price": 6254,
-   "when": "24.01 – 03.02.2027 (8 nocy), Gdańsk · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-24-Gdańsk-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T12:02+00:00"
   },
@@ -2803,14 +2803,14 @@
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
-   "price": 6720,
+   "price": 6726,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-07-Poznań-nka Sri Lanka - Perły Północy Club Hotel Dolphin (w cenie) zmień hotel",
@@ -3007,15 +3007,15 @@
    "seen_at": "2027-01-01T12:02+00:00"
   },
   {
-   "key": "2027-01-20-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7266,
-   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "key": "2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7274,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
-   "seen_at": "2027-01-01T12:02+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-13-Katowice-1470 opinii Whala!Bavaro Dominikana Punta Cana Punta Cana",
@@ -3113,14 +3113,14 @@
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
-   "price": 7485,
+   "price": 7495,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "Zanzibar Hotel Bluebay Beach Resort & Spa-2027-03-7-Katowice",
@@ -3218,14 +3218,14 @@
   },
   {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7740,
+   "price": 7753,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-13-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
@@ -3278,17 +3278,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "price": 7857,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
   },
   {
    "key": "Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
@@ -3344,6 +3333,17 @@
    "seen_at": "2027-01-01T11:12+00:00"
   },
   {
+   "key": "2027-01-25-Gdańsk-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "price": 7983,
+   "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · 5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-19-Wrocław- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7992,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3353,17 +3353,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-01T11:12+00:00"
-  },
-  {
-   "key": "2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7997,
-   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
   },
   {
    "key": "Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-9-Warszawa-Okęcie",
@@ -3449,14 +3438,25 @@
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
-   "price": 8104,
+   "price": 8115,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 8140,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-25-Gdańsk-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
@@ -3512,6 +3512,17 @@
    "seen_at": "2027-01-01T07:22+00:00"
   },
   {
+   "key": "2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 8187,
+   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-25-Gdańsk-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
    "price": 8193,
    "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · 1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
@@ -3554,17 +3565,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-ppy Hours Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
    "limit": 3000,
    "seen_at": "2027-01-01T12:08+00:00"
-  },
-  {
-   "key": "2027-01-13-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "price": 8285,
-   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-13-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
@@ -3631,6 +3631,17 @@
    "seen_at": "2027-01-01T12:57+00:00"
   },
   {
+   "key": "2027-01-20-Warszawa-Chopina-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 8399,
+   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-20-Kraków-5411 opinii Palm Garden Resort Wietnam Da Nang Hoi An",
    "price": 8435,
    "when": "20.01 – 29.01.2027 (7 nocy), Kraków · 5411 opinii Palm Garden Resort Wietnam Da Nang Hoi An",
@@ -3638,17 +3649,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "TUI wycieczka:w-wietnam:2027-01-20-Kraków-5411 opinii Palm Garden Resort Wietnam Da Nang Hoi An",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-20-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 8454,
-   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-01T04:47+00:00"
   },
@@ -3662,6 +3662,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-18-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
    "limit": 3000,
    "seen_at": "2027-01-01T04:07+00:00"
+  },
+  {
+   "key": "2027-01-25-Gdańsk-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "price": 8486,
+   "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-19-Wrocław-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3685,17 +3696,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "price": 8522,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
    "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8534,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3704,6 +3704,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
+   "price": 8535,
+   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
@@ -3867,25 +3878,25 @@
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
-   "price": 8904,
+   "price": 8918,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
-   "price": 8929,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "key": "2027-01-25-Gdańsk-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "price": 8926,
+   "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk · onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:38+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-ylko w TUI Aquapark Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4110,17 +4121,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
-   "price": 9448,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina ·  opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
    "price": 9459,
    "when": "09.01.2027 (17 dni), Warszawa · Happy Hours Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
@@ -4185,17 +4185,6 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
-   "price": 9819,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "price": 9833,
    "when": "14.01.2027 (11 dni), Warszawa ·  Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4205,6 +4194,17 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T03:12+00:00"
+  },
+  {
+   "key": "2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
+   "price": 9837,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina ·  opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-04",
@@ -4238,17 +4238,6 @@
    "seen_at": "2027-01-01T12:08+00:00"
   },
   {
-   "key": "2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10145,
-   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
-  },
-  {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
    "price": 10210,
    "when": "09.01.2027 (17 dni), Warszawa · Happy Hours Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
@@ -4271,14 +4260,14 @@
   },
   {
    "key": "2027-01-19-Kraków-156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
-   "price": 10305,
+   "price": 10324,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
@@ -4301,15 +4290,26 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-25-Warszawa-Chopina-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 10390,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
-   "price": 10388,
+   "price": 10407,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
@@ -4332,17 +4332,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10528,
-   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:02+00:00"
-  },
-  {
    "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
    "price": 10531,
    "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
@@ -4363,6 +4352,17 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T12:57+00:00"
+  },
+  {
+   "key": "2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 10550,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-14-Warszawa- Minute! Wypoczynek • Malediwy: Atol Maafushi Triton Beach Hotel & Spa",
@@ -4448,28 +4448,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-13-Kraków-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 11007,
-   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
-   "price": 11024,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
    "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
    "price": 11123,
    "when": "06.01.2027 (17 dni), Warszawa · Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
@@ -4513,26 +4491,15 @@
    "seen_at": "2027-01-01T06:12+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
-   "price": 11253,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 13028 opinii Villa Park Sun Island Malediwy Atol Ari",
+   "key": "2027-01-17-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
+   "price": 11268,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
    "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "price": 11297,
-   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:02+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-04-Warszawa- Hours Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
@@ -4544,6 +4511,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa- Hours Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T12:08+00:00"
+  },
+  {
+   "key": "2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
+   "price": 11321,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-03-Warszawa- Hours Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
@@ -4588,6 +4566,28 @@
    "seen_at": "2027-01-01T12:47+00:00"
   },
   {
+   "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
+   "price": 11642,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 13028 opinii Villa Park Sun Island Malediwy Atol Ari",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "price": 11710,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-20-Poznań-czegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
    "price": 11712,
    "when": "20.01.2027 (9 dni), Poznań · czegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
@@ -4610,37 +4610,15 @@
    "seen_at": "2027-01-01T12:57+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
-   "price": 11847,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 1538 opinii Reethi Faru Resort Malediwy Atol Raa",
+   "key": "2027-01-13-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
+   "price": 12312,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 294 opinie Dreamland, Maldives Malediwy Atol Baa",
    "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
-   "price": 11923,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 294 opinie Dreamland, Maldives Malediwy Atol Baa",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
-   "price": 12222,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
@@ -4665,37 +4643,15 @@
    "seen_at": "2027-01-01T12:08+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
-   "price": 12421,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 558 opinii Safari Island Resort Malediwy Atol Ari",
+   "key": "2027-01-13-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
+   "price": 12611,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
    "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
-   "price": 12471,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
-   "price": 12540,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 5618 opinii Bandos Maldives Malediwy Północny Atol Male",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
@@ -4709,15 +4665,15 @@
    "seen_at": "2027-01-01T12:02+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
-   "price": 12767,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 4141 opinii NH Collection Maldives Havodda Resort Malediwy",
+   "key": "2027-01-13-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
+   "price": 12810,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 558 opinii Safari Island Resort Malediwy Atol Ari",
    "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-07-Poznań-la (ex.Earl’s Reef Beruwala) Arrival Beach & SPA (w cenie) zmień hotel",
@@ -4796,6 +4752,17 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
+   "key": "2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
+   "price": 13156,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 4141 opinii NH Collection Maldives Havodda Resort Malediwy",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Intercontinental Resort (w cenie) zmień hotel",
    "price": 13190,
    "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Intercontinental Resort (w cenie) zmień hotel",
@@ -4818,26 +4785,15 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
-   "price": 13250,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 1203 opinie Brennia Kottefaru Malediwy Atol Raa",
+   "key": "2027-01-17-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
+   "price": 13296,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
-   "price": 13288,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
@@ -4862,6 +4818,17 @@
    "seen_at": "2027-01-01T12:02+00:00"
   },
   {
+   "key": "2027-01-13-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
+   "price": 13639,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1203 opinie Brennia Kottefaru Malediwy Atol Raa",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-11-Kraków-ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
    "price": 13643,
    "when": "11.01 – 19.01.2027 (6 nocy), Kraków · ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
@@ -4884,6 +4851,28 @@
    "seen_at": "2027-01-01T12:57+00:00"
   },
   {
+   "key": "2027-01-13-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
+   "price": 13896,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
+   "price": 13989,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 5618 opinii Bandos Maldives Malediwy Północny Atol Male",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 13998,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4903,17 +4892,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ours Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
    "limit": 3000,
    "seen_at": "2027-01-01T12:28+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-719 opinii Angaga Island Resort & Spa Malediwy Atol Ari",
-   "price": 14192,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 719 opinii Angaga Island Resort & Spa Malediwy Atol Ari",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-19-Warszawa-Chopina-719 opinii Angaga Island Resort & Spa Malediwy Atol Ari",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
   },
   {
    "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
@@ -4971,6 +4949,17 @@
    "seen_at": "2027-01-01T12:28+00:00"
   },
   {
+   "key": "2027-01-17-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
+   "price": 14737,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
    "key": "2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
    "price": 15408,
    "when": "03.01.2027 (16 dni), Poznań · ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
@@ -4980,6 +4969,17 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T10:02+00:00"
+  },
+  {
+   "key": "2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
+   "price": 15537,
+   "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:59+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
