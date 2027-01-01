@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:57+00:00",
+ "checked": "2027-01-01T07:03+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -9,7 +9,7 @@
   "Rainbow Malezja – Penang penang": "3 ofert",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
-  "Rainbow Meksyk – Cancun cancun": "3 ofert",
+  "Rainbow Meksyk – Cancun cancun": "błąd: The read operation timed out",
   "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
   "Rainbow Kenia – Mombasa mombasa": "8 ofert",
@@ -1735,16 +1735,6 @@
    "limit": 2600
   },
   {
-   "key": "2027-01",
-   "price": 5799,
-   "when": "03.01.2027 – 17.01.2027, Warszawa Chopin",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Cancun",
-   "id": "Rainbow:cancun:2027-01",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
    "price": 5821,
    "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
@@ -2971,16 +2961,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-03",
-   "price": 7299,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Cancun",
-   "id": "Rainbow:cancun:2027-03",
-   "limit": 3000
-  },
-  {
    "key": "Zielonego Przylądka , Sal W sercu Cabo Verde-2027-03-5-Warszawa-Okęcie",
    "price": 7299,
    "when": "05.03 – 13.03.2027 (8 dni), Warszawa-Okęcie · Zielonego Przylądka , Sal W sercu Cabo Verde",
@@ -3000,16 +2980,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T05:43+00:00"
-  },
-  {
-   "key": "2027-02",
-   "price": 7399,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Cancun",
-   "id": "Rainbow:cancun:2027-02",
-   "limit": 3000
   },
   {
    "key": "Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
