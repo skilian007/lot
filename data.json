@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T19:22+00:00",
+ "checked": "2027-01-01T19:28+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -19,8 +19,8 @@
   "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
-  "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
+  "Rainbow Sri Lanka – Colombo colombo": "błąd: The read operation timed out",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "błąd: The read operation timed out",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -186,17 +186,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 2699,
-   "when": "04.01.2027 – 18.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:12+00:00"
-  },
-  {
    "key": "2027-04-07-2027-04-17",
    "price": 2788,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNKRksaIBIKMjAyNy0wNC0xNygAagcIARIDSkZLcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -291,26 +280,6 @@
    "id": "Google:indie:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
-  },
-  {
-   "key": "2027-03",
-   "price": 3299,
-   "when": "21.03.2027 – 02.04.2027, Poznań",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 3449,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-02",
-   "limit": 3000
   },
   {
    "key": "Wrocław-2027-01-04-2027-01-11",
@@ -473,26 +442,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-02",
-   "price": 3899,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-02",
-   "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3899,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-03",
-   "limit": 3000
-  },
-  {
    "key": "2027-03",
    "price": 3949,
    "when": "najtaniej w: mar 2027",
@@ -592,16 +541,6 @@
    "id": "Google:kanada:2027-04-07-2027-04-17",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
-  },
-  {
-   "key": "2027-01",
-   "price": 3999,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-01",
-   "limit": 3000
   },
   {
    "key": "2027-02",
@@ -1462,6 +1401,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "price": 5324,
+   "when": "03.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
    "price": 5331,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 645 opinii Zanzibar Bay Resort Tylko w TUI Zanzibar Uroa",
@@ -1482,6 +1432,17 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
    "limit": 3000,
    "seen_at": "2027-01-01T15:07+00:00"
+  },
+  {
+   "key": "2027-01-03-Poznań-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "price": 5361,
+   "when": "03.01.2027 (9 dni), Poznań · st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
@@ -1599,6 +1560,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T17:12+00:00"
+  },
+  {
+   "key": "2027-01-03-Poznań-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "price": 5579,
+   "when": "03.01.2027 (9 dni), Poznań · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
@@ -2390,17 +2362,6 @@
    "seen_at": "2027-01-01T17:12+00:00"
   },
   {
-   "key": "2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "price": 6078,
-   "when": "10.01.2027 (9 dni), Katowice ·  Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
-  },
-  {
    "key": "2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
    "price": 6079,
    "when": "07.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
@@ -2464,17 +2425,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T19:12+00:00"
-  },
-  {
-   "key": "2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "price": 6192,
-   "when": "04.01.2027 (8 dni), Katowice · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
@@ -2547,17 +2497,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1109 opinii Pinewood Beach Resort & Spa Kenia Galu Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-01-10-Katowice-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "price": 6364,
-   "when": "10.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "Zanzibar-2027-01-13-Gdańsk",
@@ -2652,6 +2591,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "price": 6474,
+   "when": "03.01.2027 (9 dni), Poznań · Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-320 opinii Dream of Zanzibar Zanzibar Uroa",
    "price": 6522,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 320 opinii Dream of Zanzibar Zanzibar Uroa",
@@ -2714,15 +2664,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
-   "price": 6609,
-   "when": "10.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
+   "key": "2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc SOL by Melia Phu Quoc",
+   "price": 6601,
+   "when": "03.01.2027 (9 dni), Poznań · Last Minute! Wypoczynek • Wietnam: Phu Quoc SOL by Melia Phu Quoc",
    "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc SOL by Melia Phu Quoc",
    "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
+   "seen_at": "2027-01-01T19:28+00:00"
   },
   {
    "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
@@ -2888,6 +2838,17 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-03-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
+   "price": 6984,
+   "when": "03.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
+  },
+  {
    "key": "Zanzibar Hotel My Blue-2027-03-10-Katowice",
    "price": 6999,
    "when": "10.03 – 18.03.2027 (8 dni), Katowice · Zanzibar Hotel My Blue",
@@ -2907,17 +2868,6 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Phuket Hotel Mida Grande Resort Phuket-2027-02-28-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
-   "price": 7003,
-   "when": "10.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "2027-01-07-Poznań-ri Lanka - Smak Herbaty z Cynamonem Club Kurumba (w cenie) zmień hotel",
@@ -3141,17 +3091,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-378 opinii ROBINSON NAM HOI AN Wietnam Da Nang Hoi An",
    "limit": 3000,
    "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
-   "price": 7577,
-   "when": "07.01.2027 (9 dni), Warszawa ·  Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "2027-01-07-Katowice-pinii Royal Palms Beach Hotel Tylko w TUI Sri Lanka Kalutara",
@@ -3457,17 +3396,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T17:07+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
-   "price": 8087,
-   "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -4240,16 +4168,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-04",
-   "price": 9999,
-   "when": "najtaniej w: kwi 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-04",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Warszawa-te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
    "price": 10104,
    "when": "14.01.2027 (11 dni), Warszawa · te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
@@ -4333,6 +4251,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 10432,
+   "when": "03.01.2027 (16 dni), Poznań · ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
   },
   {
    "key": "2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
@@ -4895,15 +4824,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T17:22+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
@@ -4939,6 +4868,17 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
+   "key": "2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
+   "price": 15408,
+   "when": "03.01.2027 (16 dni), Poznań · ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
    "price": 15537,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
@@ -4971,6 +4911,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Poznań-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "price": 16045,
+   "when": "03.01.2027 (16 dni), Poznań · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:28+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa-Meksyk, Gwatemala i Belize) Family Club Princess (w cenie) zmień hotel",
    "price": 16370,
    "when": "03.01.2027 (16 dni), Warszawa · Meksyk, Gwatemala i Belize) Family Club Princess (w cenie) zmień hotel",
@@ -4980,17 +4931,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Meksyk, Gwatemala i Belize) Family Club Princess (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T19:22+00:00"
-  },
-  {
-   "key": "2027-01-04-Katowice-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 16393,
-   "when": "04.01.2027 (15 dni), Katowice · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-t Minute! Wypoczynek • Malediwy: Atol Dhaalu Hondaafushi Island Resort",
@@ -5024,17 +4964,6 @@
    "limit": 2500
   },
   {
-   "key": "2027-01-04-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "price": 18795,
-   "when": "04.01.2027 (8 dni), Katowice · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:27+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "price": 19807,
    "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
@@ -5057,15 +4986,15 @@
    "seen_at": "2027-01-01T15:27+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 30810,
-   "when": "07.01.2027 (16 dni), Warszawa · Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "key": "2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "price": 23787,
+   "when": "03.01.2027 (9 dni), Poznań · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
-   "seen_at": "2027-01-01T18:17+00:00"
+   "seen_at": "2027-01-01T19:28+00:00"
   }
  ]
 }
