@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T13:37+00:00",
+ "checked": "2027-01-01T13:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1726,15 +1726,15 @@
    "seen_at": "2027-01-01T12:47+00:00"
   },
   {
-   "key": "Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Poznań",
+   "key": "Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Gdańsk",
    "price": 5699,
-   "when": "03.03 – 11.03.2027 (8 dni), Poznań · Zanzibar Hotel VOI Kiwengwa Resort",
+   "when": "03.03 – 11.03.2027 (8 dni), Gdańsk · Zanzibar Hotel VOI Kiwengwa Resort",
    "url": "https://www.itaka.pl/last-minute/zanzibar/",
    "source": "Itaka wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Itaka wycieczka:w-zanzibar:Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Poznań",
+   "id": "Itaka wycieczka:w-zanzibar:Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Gdańsk",
    "limit": 3000,
-   "seen_at": "2026-12-31T21:52+00:00"
+   "seen_at": "2027-01-01T13:42+00:00"
   },
   {
    "key": "Tajlandia!-2027-01-11-Warszawa-Okęcie",
@@ -4850,15 +4850,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14291,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T12:08+00:00"
+   "seen_at": "2027-01-01T12:12+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-óły Happy Hours Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
@@ -4914,17 +4914,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
-   "price": 15352,
-   "when": "03.01.2027 (16 dni), Warszawa · ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:22+00:00"
   },
   {
    "key": "2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
@@ -5032,6 +5021,17 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań-czynkiem na Malediwach Royal Island Resort & Spa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T13:17+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
+   "price": 18286,
+   "when": "03.01.2027 (16 dni), Warszawa · yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-yk, Gwatemala i Belize) Hyatt Vivid Grand Island (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Happy Hours Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
