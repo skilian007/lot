@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T11:07+00:00",
+ "checked": "2027-01-01T11:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2413,6 +2413,17 @@
    "seen_at": "2027-01-01T10:13+00:00"
   },
   {
+   "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "price": 6087,
+   "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6099,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -2473,16 +2484,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "price": 6287,
-   "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "limit": 3000
   },
   {
    "key": "Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
@@ -2778,6 +2779,17 @@
    "seen_at": "2027-01-01T08:38+00:00"
   },
   {
+   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "price": 6738,
+   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
    "price": 6813,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
@@ -2788,15 +2800,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-26-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "key": "2027-01-19-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 6826,
-   "when": "26.01 – 03.02.2027 (7 nocy), Wrocław ·  Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
-   "seen_at": "2027-01-01T06:06+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-06-Gdańsk-2665 opinii Southern Palms Beach Resort Kenia Diani Beach",
@@ -2829,16 +2841,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
    "limit": 3000,
    "seen_at": "2027-01-01T08:39+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "price": 6938,
-   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "limit": 3000
   },
   {
    "key": "2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
@@ -3023,6 +3025,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 7391,
+   "when": "09.01 – 17.01.2027 (7 nocy), Wrocław · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-02",
    "price": 7399,
    "when": "najtaniej w: lut 2027",
@@ -3149,15 +3162,15 @@
    "seen_at": "2027-01-01T06:06+00:00"
   },
   {
-   "key": "2027-01-26-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
+   "key": "2027-01-19-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
    "price": 7631,
-   "when": "26.01 – 03.02.2027 (7 nocy), Wrocław · a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
-   "seen_at": "2027-01-01T06:06+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "Zanzibar-2027-03-10-Poznań",
@@ -3179,6 +3192,17 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-Sri Lanka Esencja Cejlonu Avenra Beach Hikkaduwa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T03:26+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 7738,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3319,25 +3343,26 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 7938,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-26-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7974,
-   "when": "26.01 – 03.02.2027 (7 nocy), Wrocław ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
-   "seen_at": "2027-01-01T06:06+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
+   "key": "2027-01-19-Wrocław- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 7992,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Amari Pattaya (w cenie) zmień hotel",
@@ -3412,17 +3437,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-16-Gdańsk- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 8010,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk ·  Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
    "price": 8045,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
@@ -3442,17 +3456,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "limit": 3000,
    "seen_at": "2027-01-01T08:27+00:00"
-  },
-  {
-   "key": "2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 8089,
-   "when": "09.01 – 17.01.2027 (7 nocy), Wrocław · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "limit": 3000,
-   "seen_at": "2027-01-01T06:06+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3626,6 +3629,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-19-Wrocław-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 8505,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
    "price": 8506,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 152 opinie Diamonds Bijoux Zanzibar Bweju",
@@ -3645,17 +3659,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-16-Gdańsk-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 8523,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
@@ -3721,26 +3724,26 @@
    "seen_at": "2027-01-01T07:22+00:00"
   },
   {
-   "key": "2027-01-26-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
+   "key": "2027-01-19-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8596,
-   "when": "26.01 – 03.02.2027 (7 nocy), Wrocław · HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
-   "seen_at": "2027-01-01T06:06+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
-   "key": "2027-01-16-Gdańsk-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
-   "price": 8643,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
+   "key": "2027-01-19-Wrocław-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
+   "price": 8625,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-13-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3753,6 +3756,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-19-Wrocław-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
+   "price": 8679,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
    "price": 8686,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
@@ -3761,17 +3775,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-16-Gdańsk-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
-   "price": 8697,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-Cancun Bay Resort Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -3923,15 +3926,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-16-Gdańsk-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
-   "price": 9126,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
+   "key": "2027-01-19-Wrocław-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
+   "price": 9108,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3965,6 +3968,17 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-19-Wrocław-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
+   "price": 9276,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
    "price": 9277,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
@@ -3976,15 +3990,15 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-16-Gdańsk-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
-   "price": 9294,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
+   "key": "2027-01-19-Wrocław-layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 9284,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "Punta Cana Beach Resort & Spa-2027-03-3-Warszawa-Okęcie",
@@ -3997,15 +4011,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-16-Gdańsk-layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 9302,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "key": "2027-01-19-Wrocław-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
+   "price": 9314,
+   "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-layacar Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
+   "seen_at": "2027-01-01T11:12+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
@@ -4027,17 +4041,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ubionych Last minute Amari Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-16-Gdańsk-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "price": 9332,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:08+00:00"
   },
   {
    "key": "Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
@@ -4092,6 +4095,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "price": 9637,
+   "when": "06.01.2027 (9 dni), Poznań · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
    "key": "2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Pandanus Beach (w cenie) zmień hotel",
    "price": 9643,
    "when": "07.01.2027 (12 dni), Poznań ·  Lanka - Smak Herbaty z Cynamonem Pandanus Beach (w cenie) zmień hotel",
@@ -4144,16 +4158,6 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T03:12+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "price": 9837,
-   "when": "06.01.2027 (9 dni), Poznań · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "limit": 3000
   },
   {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
@@ -4886,15 +4890,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
+   "seen_at": "2026-12-31T22:32+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
