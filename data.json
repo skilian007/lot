@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T02:56+00:00",
+ "checked": "2027-01-01T03:02+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4493,17 +4493,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Poznań-s Luxury Boutique Hotel Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "price": 11894,
-   "when": "07.01.2027 (12 dni), Poznań · s Luxury Boutique Hotel Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-s Luxury Boutique Hotel Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:22+00:00"
-  },
-  {
    "key": "2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "price": 11903,
    "when": "04.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
@@ -4783,6 +4772,17 @@
    "key": "2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
    "price": 14394,
    "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:02+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
+   "price": 14394,
+   "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
    "url": "https://r.pl/malediwy/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Malediwy",
@@ -4811,15 +4811,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T01:32+00:00"
+   "seen_at": "2026-12-31T22:32+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
