@@ -46,15 +46,15 @@
   },
   "nyc": {
    "enabled": true,
-   "max": 3000
+   "max": 2200
   },
   "chicago": {
    "enabled": true,
-   "max": 3000
+   "max": 2200
   },
   "miami": {
    "enabled": true,
-   "max": 3000
+   "max": 2200
   },
   "w-zanzibar": {
    "enabled": true,
@@ -87,6 +87,18 @@
   "dubaj": {
    "enabled": true,
    "max": 4000
+  },
+  "chiny": {
+   "enabled": true,
+   "max": 2500
+  },
+  "japonia": {
+   "enabled": true,
+   "max": 2500
+  },
+  "korea": {
+   "enabled": true,
+   "max": 2500
   }
  },
  "custom": [],
