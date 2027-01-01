@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:09+00:00",
+ "checked": "2027-01-01T03:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3116,17 +3116,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "price": 7733,
-   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2026-12-31T22:07+00:00"
-  },
-  {
    "key": "2027-01-07-Poznań- Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
    "price": 7748,
    "when": "07.01.2027 (12 dni), Poznań ·  Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
@@ -3270,6 +3259,17 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7954,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:12+00:00"
   },
   {
    "key": "2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4065,15 +4065,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-14-Warszawa-Szczegóły Last Minute! Wypoczynek • Malediwy Kaani Village & Spa",
+   "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "price": 9833,
-   "when": "14.01.2027 (11 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Malediwy Kaani Village & Spa",
+   "when": "14.01.2027 (11 dni), Warszawa ·  Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "url": "https://r.pl/malediwy/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Malediwy",
-   "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-Szczegóły Last Minute! Wypoczynek • Malediwy Kaani Village & Spa",
+   "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "limit": 3000,
-   "seen_at": "2027-01-01T00:17+00:00"
+   "seen_at": "2027-01-01T03:12+00:00"
   },
   {
    "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
@@ -4154,17 +4154,6 @@
    "dest": "Wycieczka: Wietnam",
    "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Poznań-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "price": 10138,
-   "when": "03.01.2027 (16 dni), Poznań · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -4316,6 +4305,17 @@
    "dest": "Wycieczka: Mauritius",
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Poznań-encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "price": 10726,
+   "when": "03.01.2027 (16 dni), Poznań · encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:12+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-, Jalsa Beach Hotel & SPA Casuarina Resort & Spa (w cenie) zmień hotel",
@@ -4564,6 +4564,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 12386,
+   "when": "03.01.2027 (16 dni), Warszawa · omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:12+00:00"
+  },
+  {
    "key": "2027-01-19-Warszawa-Chopina-5618 opinii Bandos Maldives Malediwy Północny Atol Male",
    "price": 12387,
    "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · 5618 opinii Bandos Maldives Malediwy Północny Atol Male",
@@ -4707,6 +4718,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 13582,
+   "when": "03.01.2027 (16 dni), Warszawa · thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:12+00:00"
+  },
+  {
    "key": "2027-01-11-Kraków-ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
    "price": 13628,
    "when": "11.01 – 19.01.2027 (6 nocy), Kraków · ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
@@ -4717,15 +4739,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk Iberostar Waves Quetzal",
+   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "price": 13731,
-   "when": "03.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk Iberostar Waves Quetzal",
+   "when": "03.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "url": "https://r.pl/meksyk/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk Iberostar Waves Quetzal",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "limit": 3000,
-   "seen_at": "2027-01-01T00:12+00:00"
+   "seen_at": "2027-01-01T03:12+00:00"
   },
   {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4830,16 +4852,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
-   "price": 15884,
-   "when": "03.01.2027 (16 dni), Warszawa · kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-kok - Ayutthaya Baśniowa Tajlandia Amari Pattaya (w cenie) zmień hotel",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
    "price": 16032,
    "when": "14.01.2027 (11 dni), Warszawa · e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -4880,17 +4892,6 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-Szczegóły Last Minute! Wypoczynek • Malediwy Hondaafushi Island Resort",
    "limit": 3000,
    "seen_at": "2027-01-01T00:17+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
-   "price": 16492,
-   "when": "03.01.2027 (16 dni), Warszawa ·  Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa- Pattaya/Jomtien Esencja Tajlandii Amari Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-st Minute! Wypoczynek • Malediwy: Meemu Atoll Medhufushi Island Resort",
