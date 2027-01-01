@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T11:17+00:00",
+ "checked": "2027-01-01T11:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1418,17 +1418,6 @@
    "seen_at": "2027-01-01T03:22+00:00"
   },
   {
-   "key": "2027-01-03-Poznań-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "price": 5361,
-   "when": "03.01.2027 (9 dni), Poznań · st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:02+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "price": 5380,
    "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -2653,6 +2642,28 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-07-Poznań-anka - Perły Północy The Coastal Village Cabanas (w cenie) zmień hotel",
+   "price": 6553,
+   "when": "07.01.2027 (12 dni), Poznań · anka - Perły Północy The Coastal Village Cabanas (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-anka - Perły Północy The Coastal Village Cabanas (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:22+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "price": 6580,
+   "when": "07.01.2027 (12 dni), Poznań · ! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:22+00:00"
+  },
+  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2715,16 +2726,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
-   "price": 6681,
-   "when": "07.01.2027 (12 dni), Poznań · ! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-07-Poznań-te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
    "price": 6684,
    "when": "07.01.2027 (12 dni), Poznań · te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
@@ -2733,17 +2734,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Poznań-i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
-   "price": 6693,
-   "when": "07.01.2027 (12 dni), Poznań · i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:17+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
@@ -3237,17 +3227,6 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:02+00:00"
-  },
-  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3352,6 +3331,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7954,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:22+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3467,6 +3457,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "limit": 3000,
    "seen_at": "2027-01-01T08:27+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
+   "price": 8087,
+   "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:22+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
