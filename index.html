@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-v="8"><head><meta charset="utf-8">
+<html lang="pl" data-v="9"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Okazje lotów">
@@ -21,6 +21,7 @@ button{background:var(--acc);color:#fff;border:0;width:100%;padding:12px;margin-
 [hidden]{display:none!important}
 summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;cursor:pointer}details[open] summary{margin-bottom:8px}#dest{margin-top:8px}#refresh{width:auto;padding:6px 12px;margin-top:4px}.price{font-size:20px;font-weight:700}.hit{color:var(--ok)}small{color:var(--mut)}a{color:var(--acc)}
 #lock{position:fixed;inset:0;z-index:9;background:var(--bg);padding:25vh 24px 0;text-align:center}
+#sort{display:flex;gap:4px}#sort button{margin:0 0 10px;padding:8px 4px;background:var(--card);color:var(--fg)}#sort button[aria-pressed=true]{outline:2px solid var(--acc);font-weight:600}
 </style></head><body>
 <form id="lock"><h2>Podaj hasło</h2><input class="wide" id="pass" type="password" autocomplete="current-password"><button>Wejdź</button><small id="lockMsg">Sprawdzam dostęp…</small></form>
 <h1>✈️ Okazje lotów</h1><small id="info">Ładowanie…</small> <button id="refresh">🔄 Odśwież</button>
@@ -28,7 +29,8 @@ summary{background:var(--card);border-radius:12px;padding:14px;font-weight:600;c
 <details id="settings"><summary>⚙️ Kierunki i ceny</summary>
 <small>Maks. cena w zł za osobę. Po zmianie kliknij „Zapisz ustawienia”.</small>
 <div id="dest"></div><button id="save">Zapisz ustawienia</button></details>
-<h2 id="offersTitle">Znalezione loty</h2><div id="offers"></div>
+<h2 id="offersTitle">Znalezione loty</h2><div id="sort"><button id="sortCena">💰 Najtańsze</button><button id="sortCzas">🕒 Najnowsze</button></div>
+<div id="offers"></div>
 <div id="addBox">
 <h2>Dodaj kierunek</h2>
 <div class="card">
@@ -128,10 +130,16 @@ function since(o){
   const txt=new Date(t).toLocaleString('pl-PL',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
   return (o.source==='Serwis'?'Opublikowano: ':'🕒 Pojawiła się: ')+txt;
 }
+let order='cena'; try{order=localStorage.getItem('order')||'cena'}catch{}
+function setOrder(v){order=v;try{localStorage.setItem('order',v)}catch{} renderOffers()}
+$('sortCena').onclick=()=>setOrder('cena'); $('sortCzas').onclick=()=>setOrder('czas');
 function renderOffers(){
   const list=((data&&data.offers)||[]).filter(o=>kindOfOffer(o)===tab);
-  if(tab==='O')list.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-  $('offers').replaceChildren(...(list.length?pick(list).map(o=>{
+  const newest=order==='czas', when=o=>(o.source==='Serwis'?o.date:o.seen_at)||'';
+  $('sortCena').setAttribute('aria-pressed',!newest); $('sortCzas').setAttribute('aria-pressed',newest);
+  if(newest)list.sort((a,b)=>when(b).localeCompare(when(a))||a.price-b.price);
+  else list.sort((a,b)=>tab==='O'?when(b).localeCompare(when(a)):a.price-b.price);
+  $('offers').replaceChildren(...(list.length?(newest?list.slice(0,40):pick(list)).map(o=>{
     const limit=o.limit||0;
     const a=el('a',{textContent:o.source==='Serwis'?'Czytaj wpis':`Otwórz w ${o.source.replace(' wycieczka','')}`,target:'_blank',rel:'noopener'});
     if(/^https:\/\//.test(o.url))a.href=o.url;
