@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T23:47+00:00",
+ "checked": "2027-01-01T23:52+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4767,6 +4767,17 @@
    "seen_at": "2027-01-01T17:12+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "price": 13286,
+   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T23:52+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "price": 13296,
    "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 1538 opinii Reethi Faru Resort Malediwy Atol Raa",
@@ -4909,15 +4920,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T17:22+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
@@ -5025,17 +5036,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-l’s Reef Beruwala) Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T20:43+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "price": 17688,
-   "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T23:47+00:00"
   },
   {
    "key": "2027-01-07-Poznań-nka Pandanus Beach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
