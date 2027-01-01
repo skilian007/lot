@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T20:17+00:00",
+ "checked": "2027-01-01T20:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2935,6 +2935,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Poznań-ri Lanka - Smak Herbaty z Cynamonem Club Kurumba (w cenie) zmień hotel",
+   "price": 7024,
+   "when": "07.01.2027 (12 dni), Poznań · ri Lanka - Smak Herbaty z Cynamonem Club Kurumba (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-ri Lanka - Smak Herbaty z Cynamonem Club Kurumba (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T20:22+00:00"
+  },
+  {
    "key": "2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "price": 7075,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
@@ -3030,17 +3041,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-1470 opinii Whala!Bavaro Dominikana Punta Cana Punta Cana",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
-   "price": 7298,
-   "when": "07.01.2027 (12 dni), Poznań ·  Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Lanka - Smak Herbaty z Cynamonem Club Waskaduwa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:17+00:00"
   },
   {
    "key": "2027-03",
@@ -4148,17 +4148,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Poznań-Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
-   "price": 9523,
-   "when": "03.01.2027 (16 dni), Poznań · Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T19:49+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "price": 9563,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4537,6 +4526,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T15:52+00:00"
+  },
+  {
+   "key": "2027-01-03-Poznań-ncja Wietnamu z Phu Quoc Salinda Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 11411,
+   "when": "03.01.2027 (16 dni), Poznań · ncja Wietnamu z Phu Quoc Salinda Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ncja Wietnamu z Phu Quoc Salinda Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T20:22+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
@@ -4944,17 +4944,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-07-Poznań-s Luxury Boutique Hotel Medhufushi Island Resort (w cenie) zmień hotel",
-   "price": 14911,
-   "when": "07.01.2027 (12 dni), Poznań · s Luxury Boutique Hotel Medhufushi Island Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-s Luxury Boutique Hotel Medhufushi Island Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:17+00:00"
-  },
-  {
    "key": "2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
    "price": 15408,
    "when": "03.01.2027 (16 dni), Poznań · ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
@@ -4975,17 +4964,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-x.Earl’s Reef Beruwala) Medhufushi Island Resort (w cenie) zmień hotel",
-   "price": 16012,
-   "when": "07.01.2027 (12 dni), Poznań · x.Earl’s Reef Beruwala) Medhufushi Island Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-x.Earl’s Reef Beruwala) Medhufushi Island Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:17+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -5049,6 +5027,28 @@
    "dest": "Chiny – Pekin / Szanghaj",
    "id": "Google:chiny:2027-03-15-2027-03-29",
    "limit": 2500
+  },
+  {
+   "key": "2027-01-07-Poznań- Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
+   "price": 18335,
+   "when": "07.01.2027 (12 dni), Poznań ·  Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T20:22+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-.Earl’s Reef Beruwala) Royal Island Resort & Spa (w cenie) zmień hotel",
+   "price": 19435,
+   "when": "07.01.2027 (12 dni), Poznań · .Earl’s Reef Beruwala) Royal Island Resort & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-.Earl’s Reef Beruwala) Royal Island Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T20:22+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
