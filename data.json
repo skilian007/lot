@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T04:02+00:00",
+ "checked": "2027-01-01T04:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3198,13 +3198,14 @@
   },
   {
    "key": "2027-01-08-Poznań-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 7867,
+   "price": 7870,
    "when": "08.01 – 16.01.2027 (7 nocy), Poznań · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "TUI wycieczka:w-meksyk:2027-01-08-Poznań-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "limit": 3000
+   "limit": 3000,
+   "seen_at": "2027-01-01T04:07+00:00"
   },
   {
    "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
@@ -3446,16 +3447,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
-   "price": 8270,
-   "when": "07.01 – 15.01.2027 (7 nocy), Warszawa-Chopina · 531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
    "price": 8285,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
@@ -3465,6 +3456,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-13-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
+   "price": 8290,
+   "when": "07.01 – 15.01.2027 (7 nocy), Warszawa-Chopina · 531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
+   "limit": 3000,
+   "seen_at": "2027-01-01T04:07+00:00"
   },
   {
    "key": "Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
@@ -3517,6 +3519,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2026-12-31T22:27+00:00"
+  },
+  {
+   "key": "2027-01-18-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
+   "price": 8466,
+   "when": "18.01 – 26.01.2027 (7 nocy), Warszawa-Chopina · 13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-18-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
+   "limit": 3000,
+   "seen_at": "2027-01-01T04:07+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
@@ -3590,6 +3603,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-18-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
+   "price": 8570,
+   "when": "18.01 – 26.01.2027 (7 nocy), Warszawa-Chopina · ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-18-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
+   "limit": 3000,
+   "seen_at": "2027-01-01T04:07+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice-3905 opinii Club Palm Bay Sri Lanka Marawila",
    "price": 8571,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3905 opinii Club Palm Bay Sri Lanka Marawila",
@@ -3653,16 +3677,6 @@
    "seen_at": "2026-12-31T23:57+00:00"
   },
   {
-   "key": "2027-01-15-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
-   "price": 8725,
-   "when": "15.01 – 23.01.2027 (7 nocy), Warszawa-Chopina · 13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-15-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-12-Katowice-1003 opinie Chale Island Resort Luksusowy Kenia Chale Island",
    "price": 8772,
    "when": "12.01 – 20.01.2027 (7 nocy), Katowice · 1003 opinie Chale Island Resort Luksusowy Kenia Chale Island",
@@ -3682,16 +3696,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-14-Gdańsk-Cancun Bay Resort Tylko w TUI Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2026-12-31T23:57+00:00"
-  },
-  {
-   "key": "2027-01-15-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
-   "price": 8829,
-   "when": "15.01 – 23.01.2027 (7 nocy), Warszawa-Chopina · ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-15-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
-   "limit": 3000
   },
   {
    "key": "2027-01-19-Kraków-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
@@ -4829,15 +4833,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2026-12-31T22:32+00:00"
+   "seen_at": "2027-01-01T03:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-wa Tajlandia - samolotem Cholchan Pattaya Resort (w cenie) zmień hotel",
