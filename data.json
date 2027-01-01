@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T01:10+00:00",
+ "checked": "2027-01-01T01:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -12,7 +12,7 @@
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
   "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
+  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
@@ -259,6 +259,16 @@
    "source": "Rainbow",
    "dest": "Meksyk – Puerto Vallarta",
    "id": "Rainbow:vallarta:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2999,
+   "when": "06.01.2027 – 13.01.2027, Gdańsk",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-01",
    "limit": 3000
   },
   {
@@ -516,6 +526,16 @@
    "limit": 2600
   },
   {
+   "key": "2027-03",
+   "price": 3959,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-03",
+   "limit": 3000
+  },
+  {
    "key": "Gdańsk-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Gdańsk",
@@ -604,6 +624,16 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4046,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -1158,6 +1188,36 @@
    "limit": 3000
   },
   {
+   "key": "2027-06",
+   "price": 4621,
+   "when": "najtaniej w: cze 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-06",
+   "limit": 3000
+  },
+  {
+   "key": "2027-10",
+   "price": 4664,
+   "when": "najtaniej w: paź 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-10",
+   "limit": 3000
+  },
+  {
+   "key": "2027-09",
+   "price": 4685,
+   "when": "najtaniej w: wrz 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-09",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
    "price": 4760,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 97 opinii Shaba Boutique Hotel Zanzibar",
@@ -1175,6 +1235,26 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "TUI wycieczka:w-kenia:2027-01-12-Katowice-92 opinie Baobab Sea Lodge Kenia",
+   "limit": 3000
+  },
+  {
+   "key": "2027-07",
+   "price": 4793,
+   "when": "najtaniej w: lip 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-07",
+   "limit": 3000
+  },
+  {
+   "key": "2027-08",
+   "price": 4793,
+   "when": "najtaniej w: sie 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-08",
    "limit": 3000
   },
   {
