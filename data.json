@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T13:47+00:00",
+ "checked": "2027-01-01T13:52+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2707,17 +2707,6 @@
    "seen_at": "2027-01-01T12:08+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
-   "price": 6588,
-   "when": "07.01.2027 (9 dni), Warszawa · Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:32+00:00"
-  },
-  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2876,17 +2865,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-Happy Hours Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T12:22+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 6888,
-   "when": "08.01.2027 (9 dni), Poznań · appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:32+00:00"
   },
   {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
@@ -3333,6 +3311,17 @@
    "seen_at": "2026-12-31T21:57+00:00"
   },
   {
+   "key": "2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 7919,
+   "when": "02.01.2027 (9 dni), Katowice · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:52+00:00"
+  },
+  {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7974,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3435,17 +3424,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-08-Katowice-zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "price": 8087,
-   "when": "08.01.2027 (9 dni), Katowice · zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:32+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -4174,6 +4152,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-02-Katowice-/Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
+   "price": 9771,
+   "when": "02.01.2027 (9 dni), Katowice · /Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-/Jomtien Esencja Tajlandii D Varee Jomtien Beach (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:52+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
    "price": 9802,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · Nang-Mikazuki Japanese Resorts & Spa Wietnam Da Nang Da Nang",
@@ -4448,6 +4437,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "price": 11146,
+   "when": "02.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:37+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa- Hours Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
    "price": 11147,
    "when": "03.01.2027 (9 dni), Warszawa ·  Hours Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
@@ -4708,6 +4708,17 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "price": 13131,
+   "when": "03.01.2027 (9 dni), Warszawa · Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:12+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
    "price": 13156,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 4141 opinii NH Collection Maldives Havodda Resort Malediwy",
@@ -4785,17 +4796,6 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "price": 13730,
-   "when": "03.01.2027 (9 dni), Warszawa · Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:32+00:00"
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
    "price": 13896,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
@@ -4839,15 +4839,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14291,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T12:12+00:00"
+   "seen_at": "2027-01-01T12:08+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-óły Happy Hours Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
