@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T12:32+00:00",
+ "checked": "2027-01-01T12:37+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -37,7 +37,7 @@
   "TUI wycieczka Wycieczka: Kenia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Kenia kenia": "10 ofert",
   "TUI wycieczka Wycieczka: Wietnam oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Wietnam wietnam": "6 ofert",
+  "Rainbow wycieczka Wycieczka: Wietnam wietnam": "10 ofert",
   "TUI wycieczka Wycieczka: Sri Lanka oferty-last-minute": "10 ofert",
   "Rainbow wycieczka Wycieczka: Sri Lanka sri-lanka": "10 ofert",
   "TUI wycieczka Wycieczka: Malediwy oferty-last-minute": "20 ofert",
@@ -1714,6 +1714,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-10-Katowice-py Hours Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "price": 5778,
+   "when": "10.01.2027 (9 dni), Katowice · py Hours Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-py Hours Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
    "price": 5790,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1354 opinie Swahili Beach Resort Kenia Diani Beach",
@@ -2560,6 +2571,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "price": 6380,
+   "when": "04.01.2027 (8 dni), Katowice · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
    "price": 6394,
    "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
@@ -2663,17 +2685,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-04-Warszawa-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "price": 6479,
-   "when": "04.01.2027 (9 dni), Warszawa · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:02+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-320 opinii Dream of Zanzibar Zanzibar Uroa",
    "price": 6522,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 320 opinii Dream of Zanzibar Zanzibar Uroa",
@@ -2736,6 +2747,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Warszawa-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "price": 6600,
+   "when": "04.01.2027 (9 dni), Warszawa · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
+  },
+  {
    "key": "2027-01-10-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
    "price": 6676,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
@@ -2756,6 +2778,17 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-10-Katowice-Happy Hours Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "price": 6703,
+   "when": "10.01.2027 (9 dni), Katowice · Happy Hours Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-Happy Hours Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
@@ -4216,6 +4249,17 @@
    "seen_at": "2027-01-01T12:08+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 10123,
+   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
+  },
+  {
    "key": "2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 10145,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4321,17 +4365,6 @@
    "seen_at": "2027-01-01T12:02+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 10531,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:28+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa- Minute! Wypoczynek • Malediwy: Atol Maafushi Triton Beach Hotel & Spa",
    "price": 10564,
    "when": "14.01.2027 (11 dni), Warszawa ·  Minute! Wypoczynek • Malediwy: Atol Maafushi Triton Beach Hotel & Spa",
@@ -4371,6 +4404,17 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 10728,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis Ocean V",
@@ -4840,6 +4884,17 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "price": 13687,
+   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T12:37+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 13998,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -4872,15 +4927,15 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14291,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Happy Hours Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T12:12+00:00"
+   "seen_at": "2027-01-01T12:08+00:00"
   },
   {
    "key": "2027-01-21-Kraków-1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
@@ -4925,17 +4980,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ppy Hours Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
    "limit": 3000,
    "seen_at": "2027-01-01T12:28+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "price": 14857,
-   "when": "03.01.2027 (16 dni), Warszawa · yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:57+00:00"
   },
   {
    "key": "2027-01-07-Poznań-rees Luxury Boutique Hotel Adaaran Club Rannalhi (w cenie) zmień hotel",
