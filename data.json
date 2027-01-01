@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01T19:03+00:00",
+ "checked": "2027-01-01T19:09+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
   "Rainbow Malezja – Penang penang": "3 ofert",
@@ -149,17 +149,6 @@
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174991,okazyjne-ceny-lotow-do-egzotycznej-sri-lanki-od-1195-zl",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 1999,
-   "when": "02.01.2027 – 10.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
@@ -323,16 +312,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-02",
-   "price": 3599,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-02",
-   "limit": 2600
-  },
-  {
    "key": "Katowice-2027-02-25-2027-03-04",
    "price": 3790,
    "when": "25.02.2027 – 04.03.2027, Katowice",
@@ -491,16 +470,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3949,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-03",
-   "limit": 2600
   },
   {
    "key": "2027-03",
@@ -1313,16 +1282,6 @@
    "seen_at": "2027-01-01T16:57+00:00"
   },
   {
-   "key": "2027-03",
-   "price": 4899,
-   "when": "12.03.2027 – 20.03.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-03",
-   "limit": 2600
-  },
-  {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
    "price": 4996,
    "when": "04.01.2027 – 12.01.2027, Warszawa-Okęcie",
@@ -1558,16 +1517,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
    "limit": 3000,
    "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-02",
-   "limit": 2600
   },
   {
    "key": "2027-02",
@@ -1893,17 +1842,6 @@
    "dest": "Dominikana – Punta Cana",
    "id": "Itaka:puntacana:Warszawa-Okęcie-2027-02-24-2027-03-06",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 5899,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
@@ -2401,6 +2339,17 @@
    "seen_at": "2027-01-01T17:27+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "price": 6079,
+   "when": "07.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:42+00:00"
+  },
+  {
    "key": "2027-01-07-Poznań-te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
    "price": 6079,
    "when": "07.01.2027 (12 dni), Poznań · te! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Goldi Sands",
@@ -2834,6 +2783,17 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "price": 6888,
+   "when": "07.01.2027 (9 dni), Warszawa · Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:09+00:00"
+  },
+  {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "price": 6899,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Krabi Chada Lanta Beach Resort",
@@ -2929,17 +2889,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-Last Minute! Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T18:42+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 7188,
-   "when": "08.01.2027 (9 dni), Poznań · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
   },
   {
    "key": "2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
@@ -3259,6 +3208,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "price": 7801,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Melia Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:42+00:00"
+  },
+  {
    "key": "2027-01-13-Katowice- Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
    "price": 7821,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -3290,6 +3250,17 @@
    "seen_at": "2027-01-01T15:12+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "price": 7897,
+   "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:42+00:00"
+  },
+  {
    "key": "Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
    "price": 7899,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Karaibskie inspiracje",
@@ -3309,17 +3280,6 @@
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Hotel Cha-Da Thai Village Resort-2027-03-7-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2026-12-31T21:57+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "price": 7966,
-   "when": "08.01.2027 (9 dni), Poznań · a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3414,17 +3374,6 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-1057 opinii Reef & Beach Resort + Safari Zanzibar Jambiani",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-08-Poznań-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 8031,
-   "when": "08.01.2027 (9 dni), Poznań · omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-omtien Esencja Tajlandii Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
@@ -3631,17 +3580,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-08-Katowice-czegóły Last Minute! Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "price": 8387,
-   "when": "08.01.2027 (9 dni), Katowice · czegóły Last Minute! Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-czegóły Last Minute! Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
-  },
-  {
    "key": "2027-01-04-Warszawa-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
    "price": 8432,
    "when": "04.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
@@ -3716,17 +3654,6 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-152 opinie Diamonds Bijoux Zanzibar Bweju",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-08-Poznań-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
-   "price": 8515,
-   "when": "08.01.2027 (9 dni), Poznań · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
   },
   {
    "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4067,6 +3994,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
+   "price": 9314,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Last Minute! Wypoczynek • Tajlandia: Pattaya/Jomtien Amari Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:42+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
