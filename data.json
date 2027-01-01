@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T18:57+00:00",
+ "checked": "2027-01-01T19:03+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1167,6 +1167,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "price": 4580,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:03+00:00"
+  },
+  {
    "key": "2027-03",
    "price": 4599,
    "when": "najtaniej w: mar 2027",
@@ -1340,17 +1351,6 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "price": 5030,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:22+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -4250,17 +4250,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa- Gwatemala i Belize) Bahia Principe Explore Coba (w cenie) zmień hotel",
-   "price": 10086,
-   "when": "03.01.2027 (16 dni), Warszawa ·  Gwatemala i Belize) Bahia Principe Explore Coba (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa- Gwatemala i Belize) Bahia Principe Explore Coba (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:17+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa-te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
    "price": 10104,
    "when": "14.01.2027 (11 dni), Warszawa · te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
@@ -4598,6 +4587,17 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 12219,
+   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:03+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
@@ -4960,6 +4960,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-Gwatemala i Belize) Dreams Sapphire Resort & Spa (w cenie) zmień hotel",
+   "price": 16340,
+   "when": "03.01.2027 (16 dni), Warszawa · Gwatemala i Belize) Dreams Sapphire Resort & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Gwatemala i Belize) Dreams Sapphire Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T19:03+00:00"
+  },
+  {
    "key": "2027-01-04-Katowice-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
    "price": 16393,
    "when": "04.01.2027 (15 dni), Katowice · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
@@ -5055,17 +5066,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-anzania: Zanzibar Tanzania w pigułce Jaz Amaluna (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T15:27+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 30810,
-   "when": "07.01.2027 (16 dni), Warszawa · Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:17+00:00"
   }
  ]
 }
