@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T13:27+00:00",
+ "checked": "2027-01-01T13:32+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1441,15 +1441,15 @@
    "seen_at": "2027-01-01T13:17+00:00"
   },
   {
-   "key": "2027-01-13-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
-   "price": 5261,
-   "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "key": "2027-01-20-Poznań-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "price": 5298,
+   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
    "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
    "limit": 3000,
-   "seen_at": "2027-01-01T07:22+00:00"
+   "seen_at": "2027-01-01T13:32+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-01-4-Katowice",
@@ -1971,17 +1971,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
-   "price": 5921,
-   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
-   "limit": 3000,
-   "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
    "price": 5979,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
@@ -2445,6 +2434,17 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
+   "key": "2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
+   "price": 6033,
+   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-3 opinie Reef and Beach Resort Tylko w TUI Zanzibar Jambiani",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:32+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6099,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -2707,6 +2707,17 @@
    "seen_at": "2027-01-01T12:08+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "price": 6588,
+   "when": "07.01.2027 (9 dni), Warszawa · Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-Bangkok Egzotyka Light - Tajlandia Melia Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:32+00:00"
+  },
+  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2865,6 +2876,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-Happy Hours Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T12:22+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "price": 6888,
+   "when": "08.01.2027 (9 dni), Poznań · appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-appy Hours Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:32+00:00"
   },
   {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
@@ -3415,6 +3437,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-08-Katowice-zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
+   "price": 8087,
+   "when": "08.01.2027 (9 dni), Katowice · zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-zczegóły Happy Hours Wypoczynek • Tajlandia: Phuket Pearl Hotel Phuket",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:32+00:00"
+  },
+  {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "price": 8115,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3510,17 +3543,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-25-Gdańsk-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-01T12:02+00:00"
-  },
-  {
-   "key": "2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "price": 8208,
-   "when": "02.01.2027 (9 dni), Katowice · dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:37+00:00"
   },
   {
    "key": "2027-01-20-Poznań-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
@@ -4079,17 +4101,6 @@
    "seen_at": "2027-01-01T12:02+00:00"
   },
   {
-   "key": "2027-01-02-Katowice-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "price": 9352,
-   "when": "02.01.2027 (9 dni), Katowice · a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:37+00:00"
-  },
-  {
    "key": "2027-01-25-Gdańsk- opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
    "price": 9361,
    "when": "25.01 – 03.02.2027 (7 nocy), Gdańsk ·  opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
@@ -4448,17 +4459,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 11146,
-   "when": "02.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T11:37+00:00"
-  },
-  {
    "key": "2027-01-03-Warszawa- Hours Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
    "price": 11147,
    "when": "03.01.2027 (9 dni), Warszawa ·  Hours Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
@@ -4719,17 +4719,6 @@
    "seen_at": "2027-01-01T03:42+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "price": 13131,
-   "when": "03.01.2027 (9 dni), Warszawa · Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "limit": 3000,
-   "seen_at": "2027-01-01T13:12+00:00"
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
    "price": 13156,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 4141 opinii NH Collection Maldives Havodda Resort Malediwy",
@@ -4805,6 +4794,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-11-Kraków-ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
    "limit": 3000,
    "seen_at": "2027-01-01T03:42+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "price": 13730,
+   "when": "03.01.2027 (9 dni), Warszawa · Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Happy Hours Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "limit": 3000,
+   "seen_at": "2027-01-01T13:32+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
