@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T10:27+00:00",
+ "checked": "2027-01-01T10:30+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "błąd: The read operation timed out",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -185,17 +185,6 @@
    "dest": "pepper.pl",
    "id": "Serwis:https://www.pepper.pl/promocje/chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 2749,
-   "when": "04.01.2027 – 11.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:27+00:00"
   },
   {
    "key": "2027-04-07-2027-04-17",
@@ -482,26 +471,6 @@
    "source": "Itaka",
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Warszawa-Okęcie-2027-03-18-2027-03-26",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 3899,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-02",
-   "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3899,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
   },
   {
@@ -4176,16 +4145,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-04",
-   "price": 9999,
-   "when": "najtaniej w: kwi 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-04",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-14-Warszawa-te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
    "price": 10104,
    "when": "14.01.2027 (11 dni), Warszawa · te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
@@ -4468,17 +4427,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 11231,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2026-12-31T21:07+00:00"
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "price": 11237,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -4531,15 +4479,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-k, Gwatemala i Belize) Barcelo Maya Grand Resort (w cenie) zmień hotel",
-   "price": 11456,
-   "when": "03.01.2027 (16 dni), Warszawa · k, Gwatemala i Belize) Barcelo Maya Grand Resort (w cenie) zmień hotel",
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 11434,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
    "url": "https://r.pl/meksyk/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-k, Gwatemala i Belize) Barcelo Maya Grand Resort (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
    "limit": 3000,
-   "seen_at": "2027-01-01T09:27+00:00"
+   "seen_at": "2027-01-01T10:30+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
@@ -4897,15 +4845,26 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-03-Warszawa-watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
+   "price": 14661,
+   "when": "03.01.2027 (16 dni), Warszawa · watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-watemala i Belize) Dreams Aventuras Riviera Maya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T10:30+00:00"
+  },
+  {
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
+   "seen_at": "2026-12-31T22:32+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
