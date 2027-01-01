@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T21:12+00:00",
+ "checked": "2027-01-01T21:17+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4329,17 +4329,6 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "price": 10432,
-   "when": "03.01.2027 (16 dni), Poznań · ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-ja Wietnamu z Phu Quoc Seashells Resort Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:47+00:00"
-  },
-  {
    "key": "2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
    "price": 10436,
    "when": "14.03.2027 (17 dni), Warszawa · azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
@@ -4421,6 +4410,17 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Poznań-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "price": 10732,
+   "when": "03.01.2027 (16 dni), Poznań · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T21:17+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
