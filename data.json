@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:02+00:00",
+ "checked": "2027-01-01T03:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4473,6 +4473,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-watemala i Belize) Bahia Principe Escape Tequila (w cenie) zmień hotel",
+   "price": 11737,
+   "when": "03.01.2027 (16 dni), Warszawa · watemala i Belize) Bahia Principe Escape Tequila (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-watemala i Belize) Bahia Principe Escape Tequila (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:07+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
    "price": 11747,
    "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
@@ -4574,17 +4585,6 @@
    "seen_at": "2027-01-01T00:27+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
-   "price": 12432,
-   "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:06+00:00"
-  },
-  {
    "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
    "price": 12473,
    "when": "06.01.2027 (17 dni), Warszawa · Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
@@ -4645,17 +4645,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-2244 opinie Filitheyo Island Resort Malediwy Filitheyo",
    "limit": 3000,
    "seen_at": "2026-12-31T23:32+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-x.Earl’s Reef Beruwala) Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "price": 12994,
-   "when": "07.01.2027 (12 dni), Poznań · x.Earl’s Reef Beruwala) Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-x.Earl’s Reef Beruwala) Triton Beach Hotel & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:22+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-zegóły Last Minute! Wypoczynek • Malediwy: Atol Male Stone Beach Hotel",
@@ -4769,28 +4758,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "price": 14394,
-   "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:02+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "price": 14394,
-   "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "url": "https://r.pl/malediwy/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań-kiem na Malediwach Adaaran Select Hudhuran Fushi (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T00:22+00:00"
-  },
-  {
    "key": "2027-01-21-Kraków-1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
    "price": 14483,
    "when": "21.01 – 29.01.2027 (6 nocy), Kraków · 1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
@@ -4832,6 +4799,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Poznań-rees Luxury Boutique Hotel Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "price": 14935,
+   "when": "07.01.2027 (12 dni), Poznań · rees Luxury Boutique Hotel Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-rees Luxury Boutique Hotel Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:07+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
    "price": 15081,
    "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
@@ -4870,6 +4848,17 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Poznań- (ex.Earl’s Reef Beruwala) Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "price": 16035,
+   "when": "07.01.2027 (12 dni), Poznań ·  (ex.Earl’s Reef Beruwala) Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- (ex.Earl’s Reef Beruwala) Adaaran Club Rannalhi (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:07+00:00"
   },
   {
    "key": "2027-01-03-Poznań-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
@@ -4933,6 +4922,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-03-Warszawa-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T00:03+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-oczynkiem na Malediwach Maldives Resort Kuda Rah (w cenie) zmień hotel",
+   "price": 18094,
+   "when": "07.01.2027 (12 dni), Poznań · oczynkiem na Malediwach Maldives Resort Kuda Rah (w cenie) zmień hotel",
+   "url": "https://r.pl/malediwy/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań-oczynkiem na Malediwach Maldives Resort Kuda Rah (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T03:07+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
