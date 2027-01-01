@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01T05:43+00:00",
+ "checked": "2027-01-01T05:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
   "Rainbow Malezja – Penang penang": "3 ofert",
@@ -1292,6 +1292,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-03",
+   "price": 4899,
+   "when": "12.03.2027 – 20.03.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-03",
+   "limit": 2600
+  },
+  {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "price": 4980,
    "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
@@ -1499,6 +1509,16 @@
    "id": "TUI wycieczka:w-kenia:2027-01-06-Gdańsk-1527 opinii Leopard Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
+  },
+  {
+   "key": "2027-02",
+   "price": 5499,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-02",
+   "limit": 2600
   },
   {
    "key": "2027-02",
@@ -1916,6 +1936,17 @@
    "dest": "Dominikana – Punta Cana",
    "id": "Itaka:puntacana:Warszawa-Okęcie-2027-02-24-2027-03-06",
    "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 5899,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Phuket",
+   "id": "Rainbow:phuket:2027-01",
+   "limit": 2600,
+   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
@@ -2845,6 +2876,17 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
+   "key": "2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
+   "price": 7075,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
+   "limit": 3000,
+   "seen_at": "2027-01-01T05:47+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
    "price": 7085,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
@@ -3126,15 +3168,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-21-Kraków-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
-   "price": 7772,
-   "when": "21.01 – 28.01.2027 (6 nocy), Kraków · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
+   "key": "2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7771,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-21-Kraków-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
+   "seen_at": "2027-01-01T05:47+00:00"
   },
   {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
@@ -3398,17 +3440,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-5341 opinii Heritance Ahungalla Sri Lanka Ahungalla",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 8118,
-   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
   },
   {
    "key": "2027-01-13-Katowice-Faro Tylko w TUI Dla rodzin Dominikana Punta Cana Uvero Alto",
@@ -3715,17 +3746,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-24-Warszawa-Chopina-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "price": 8845,
-   "when": "24.01 – 03.02.2027 (8 nocy), Warszawa-Chopina · 5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-24-Warszawa-Chopina-5 opinii Almanity Hoi An Resort & Spa Wietnam Da Nang Hoi An",
-   "limit": 3000,
-   "seen_at": "2027-01-01T03:42+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
@@ -4302,6 +4322,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
+   "price": 10612,
+   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
+   "limit": 3000,
+   "seen_at": "2027-01-01T05:47+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
    "price": 10663,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
@@ -4375,6 +4406,17 @@
    "seen_at": "2027-01-01T04:47+00:00"
   },
   {
+   "key": "2027-01-20-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 11143,
+   "when": "20.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-20-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-01T05:47+00:00"
+  },
+  {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
    "price": 11199,
    "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie · Meksyk W samo południe",
@@ -4415,17 +4457,6 @@
    "dest": "Wycieczka: Mauritius",
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "price": 11297,
-   "when": "19.01 – 27.01.2027 (6 nocy), Kraków · opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-opinie Grandvrio Ocean Resort Danang Wietnam Da Nang Da Nang",
-   "limit": 3000,
-   "seen_at": "2027-01-01T04:47+00:00"
   },
   {
    "key": "Meksyk z Orlando (Port Canaveral) - MSC Grandiosa-2027-02-18-Warszawa-Okęcie",
