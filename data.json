@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01T18:02+00:00",
+ "checked": "2027-01-01T18:08+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "błąd: The read operation timed out",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
   "Rainbow Malezja – Penang penang": "3 ofert",
@@ -149,17 +149,6 @@
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174991,okazyjne-ceny-lotow-do-egzotycznej-sri-lanki-od-1195-zl",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 1999,
-   "when": "02.01.2027 – 10.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
@@ -323,16 +312,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-02",
-   "price": 3599,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-02",
-   "limit": 2600
-  },
-  {
    "key": "Katowice-2027-02-25-2027-03-04",
    "price": 3790,
    "when": "25.02.2027 – 04.03.2027, Katowice",
@@ -491,16 +470,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3949,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-03",
-   "limit": 2600
   },
   {
    "key": "2027-03",
@@ -1302,16 +1271,6 @@
    "seen_at": "2027-01-01T16:57+00:00"
   },
   {
-   "key": "2027-03",
-   "price": 4899,
-   "when": "12.03.2027 – 20.03.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-03",
-   "limit": 2600
-  },
-  {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
    "price": 4996,
    "when": "04.01.2027 – 12.01.2027, Warszawa-Okęcie",
@@ -1558,16 +1517,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-212 opinii Protels La Plage Zanzibar Bweju",
    "limit": 3000,
    "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-02",
-   "limit": 2600
   },
   {
    "key": "2027-02",
@@ -1893,17 +1842,6 @@
    "dest": "Dominikana – Punta Cana",
    "id": "Itaka:puntacana:Warszawa-Okęcie-2027-02-24-2027-03-06",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 5899,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
@@ -4259,6 +4197,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Warszawa-encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "price": 10259,
+   "when": "07.01.2027 (16 dni), Warszawa · encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-encja Wietnamu z Phu Quoc Aquasun Hotel Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T18:08+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
    "price": 10324,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
@@ -4532,17 +4481,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-inute! Wypoczynek • Dominikana: Puerto Plata Casa Colonial Beach & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T15:52+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "price": 11618,
-   "when": "07.01.2027 (16 dni), Warszawa · etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
@@ -4895,15 +4833,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T17:22+00:00"
+   "seen_at": "2027-01-01T15:17+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
