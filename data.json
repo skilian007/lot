@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T21:42+00:00",
+ "checked": "2027-01-01T21:44+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3211,17 +3211,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "price": 7734,
-   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "limit": 3000,
-   "seen_at": "2027-01-01T21:27+00:00"
-  },
-  {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7753,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4157,6 +4146,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Cana Beach & Spa Dla rodzin Dominikana Punta Cana Punta Cana",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "price": 9531,
+   "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "limit": 3000,
+   "seen_at": "2027-01-01T21:44+00:00"
   },
   {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
