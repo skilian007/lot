@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T16:22+00:00",
+ "checked": "2027-01-01T16:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1495,6 +1495,17 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
+   "key": "2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "price": 5431,
+   "when": "08.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
    "price": 5431,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
@@ -2931,17 +2942,6 @@
    "seen_at": "2027-01-01T15:27+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "price": 7194,
-   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "limit": 3000,
-   "seen_at": "2027-01-01T15:42+00:00"
-  },
-  {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
    "price": 7199,
    "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · Zanzibar Hotel Sultan Sands Island Resort",
@@ -3227,6 +3227,17 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 7794,
+   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T16:27+00:00"
+  },
+  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3298,17 +3309,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T13:52+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "price": 7954,
-   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:27+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4884,15 +4884,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
+   "seen_at": "2027-01-01T15:17+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
