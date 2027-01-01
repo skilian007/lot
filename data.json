@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T14:12+00:00",
+ "checked": "2027-01-01T14:17+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1766,17 +1766,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "price": 5880,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "price": 5885,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
@@ -1947,6 +1936,17 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "price": 5929,
+   "when": "05.01.2027 (9 dni), Warszawa · skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "limit": 3000,
+   "seen_at": "2027-01-01T14:17+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-! Bestseller Wypoczynek • Tajlandia: Phuket Phuket Orchid Resort & Spa",
@@ -4850,15 +4850,15 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
+   "seen_at": "2027-01-01T14:17+00:00"
   },
   {
    "key": "2027-01-17-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
