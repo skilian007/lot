@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T10:57+00:00",
+ "checked": "2027-01-01T11:02+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3213,6 +3213,17 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 7794,
+   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T11:02+00:00"
+  },
+  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3442,17 +3453,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-01T06:06+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "price": 8090,
-   "when": "05.01.2027 (9 dni), Warszawa · licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-licze Tajlandii light Phuket Orchid Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:57+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -4270,6 +4270,16 @@
    "seen_at": "2027-01-01T03:26+00:00"
   },
   {
+   "key": "2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
+   "price": 10356,
+   "when": "14.03.2027 (17 dni), Warszawa · azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
+   "url": "https://r.pl/chiny/hainan/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Chiny",
+   "id": "Rainbow wycieczka:w-chiny:2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "price": 10388,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
@@ -4279,17 +4289,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "limit": 3000,
    "seen_at": "2027-01-01T04:47+00:00"
-  },
-  {
-   "key": "2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
-   "price": 10436,
-   "when": "14.03.2027 (17 dni), Warszawa · azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
-   "url": "https://r.pl/chiny/hainan/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Chiny",
-   "id": "Rainbow wycieczka:w-chiny:2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
-   "limit": 3000,
-   "seen_at": "2027-01-01T10:47+00:00"
   },
   {
    "key": "Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
@@ -4887,15 +4886,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2026-12-31T22:32+00:00"
+   "seen_at": "2027-01-01T03:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
