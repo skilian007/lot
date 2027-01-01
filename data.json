@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T17:12+00:00",
+ "checked": "2027-01-01T17:17+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -149,6 +149,17 @@
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174991,okazyjne-ceny-lotow-do-egzotycznej-sri-lanki-od-1195-zl",
    "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 1999,
+   "when": "02.01.2027 – 10.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 2600,
+   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
@@ -314,23 +325,12 @@
   {
    "key": "2027-02",
    "price": 3599,
-   "when": "26.02.2027 – 06.03.2027, Poznań",
+   "when": "najtaniej w: lut 2027",
    "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-02",
    "limit": 2600
-  },
-  {
-   "key": "2027-01",
-   "price": 3699,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-01T00:03+00:00"
   },
   {
    "key": "Katowice-2027-02-25-2027-03-04",
@@ -1528,17 +1528,6 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "price": 5431,
-   "when": "08.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
    "price": 5431,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
@@ -2685,17 +2674,6 @@
    "seen_at": "2027-01-01T03:22+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "price": 6531,
-   "when": "04.01.2027 (9 dni), Warszawa ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:22+00:00"
-  },
-  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2767,17 +2745,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
    "limit": 3000,
    "seen_at": "2027-01-01T03:38+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
-   "price": 6694,
-   "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
@@ -2854,6 +2821,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
    "limit": 3000,
    "seen_at": "2027-01-01T16:36+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "price": 6882,
+   "when": "07.01.2027 (9 dni), Katowice ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "2027-01-06-Gdańsk-2665 opinii Southern Palms Beach Resort Kenia Diani Beach",
@@ -3238,17 +3216,6 @@
    "seen_at": "2027-01-01T05:47+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:27+00:00"
-  },
-  {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
    "price": 7799,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana",
@@ -3532,17 +3499,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-01T07:22+00:00"
-  },
-  {
-   "key": "2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "price": 8271,
-   "when": "02.01.2027 (9 dni), Katowice · dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-dia Poszukiwacze Zaginionych Świątyń Przedłuż wakacje o pobyt w hotelu",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:17+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
@@ -3855,6 +3811,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-02-Katowice-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 8884,
+   "when": "02.01.2027 (16 dni), Katowice · thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-thaya Baśniowa Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
+  },
+  {
    "key": "2027-01-07-Poznań-nia Sri Lanka Esencja Cejlonu Club Hotel Dolphin (w cenie) zmień hotel",
    "price": 8887,
    "when": "07.01.2027 (12 dni), Poznań · nia Sri Lanka Esencja Cejlonu Club Hotel Dolphin (w cenie) zmień hotel",
@@ -3910,6 +3877,17 @@
    "seen_at": "2027-01-01T06:06+00:00"
   },
   {
+   "key": "2027-01-02-Katowice-acze Zaginionych Świątyń Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 9001,
+   "when": "02.01.2027 (16 dni), Katowice · acze Zaginionych Świątyń Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-acze Zaginionych Świątyń Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
+  },
+  {
    "key": "2027-01-13-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 9020,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3918,17 +3896,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 9030,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:02+00:00"
   },
   {
    "key": "2027-01-13-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -3981,6 +3948,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 9194,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4567,6 +4545,17 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
+   "key": "2027-01-02-Katowice-k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 11946,
+   "when": "02.01.2027 (16 dni), Katowice · k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
+  },
+  {
    "key": "2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
    "price": 12112,
    "when": "20.01.2027 (9 dni), Poznań · zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
@@ -4620,6 +4609,28 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-02-Katowice-uket Sekretne plaże Tajlandii Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 12613,
+   "when": "02.01.2027 (16 dni), Katowice · uket Sekretne plaże Tajlandii Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-uket Sekretne plaże Tajlandii Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
+  },
+  {
+   "key": "2027-01-02-Katowice-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "price": 12713,
+   "when": "02.01.2027 (16 dni), Katowice · aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice-aya Baśniowa Tajlandia - samolotem Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-558 opinii Safari Island Resort Malediwy Atol Ari",
@@ -4906,17 +4917,6 @@
    "seen_at": "2027-01-01T12:59+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "price": 14857,
-   "when": "05.01.2027 (9 dni), Warszawa · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "2027-01-03-Poznań-ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
    "price": 15408,
    "when": "03.01.2027 (16 dni), Poznań · ning, Vietnam z Phu Quoc Premium Regent Phu Quoc (w cenie) zmień hotel",
@@ -4937,6 +4937,28 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-pinii Cinnamon Hakuraa Huraa Maldives Dla dorosłych Malediwy",
    "limit": 3000,
    "seen_at": "2027-01-01T12:59+00:00"
+  },
+  {
+   "key": "2027-01-02-Katowice- Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "price": 15638,
+   "when": "02.01.2027 (16 dni), Katowice ·  Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-02-Katowice- Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
+  },
+  {
+   "key": "2027-01-02-Katowice- Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "price": 15638,
+   "when": "02.01.2027 (16 dni), Katowice ·  Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-02-Katowice- Wietnam Wielka azjatycka przygoda Amari Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:17+00:00"
   },
   {
    "key": "2027-01-07-Poznań- Luxury Boutique Hotel Hondaafushi Island Resort (w cenie) zmień hotel",
@@ -5024,17 +5046,6 @@
    "seen_at": "2027-01-01T13:17+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "price": 19807,
-   "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
    "key": "2027-01-06-Poznań-anzania: Zanzibar Tanzania w pigułce Jaz Amaluna (w cenie) zmień hotel",
    "price": 20390,
    "when": "06.01.2027 (16 dni), Poznań · anzania: Zanzibar Tanzania w pigułce Jaz Amaluna (w cenie) zmień hotel",
@@ -5055,17 +5066,6 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-01T10:02+00:00"
-  },
-  {
-   "key": "2027-01-03-Poznań-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 27377,
-   "when": "03.01.2027 (16 dni), Poznań · Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:12+00:00"
   }
  ]
 }
