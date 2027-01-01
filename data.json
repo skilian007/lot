@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T10:17+00:00",
+ "checked": "2027-01-01T10:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -188,14 +188,14 @@
   },
   {
    "key": "2027-01",
-   "price": 2599,
+   "price": 2699,
    "when": "04.01.2027 – 11.01.2027, Katowice",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-01",
    "limit": 3000,
-   "seen_at": "2027-01-01T10:07+00:00"
+   "seen_at": "2027-01-01T10:22+00:00"
   },
   {
    "key": "2027-04-07-2027-04-17",
