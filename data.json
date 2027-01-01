@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T21:23+00:00",
+ "checked": "2027-01-01T21:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "błąd: The read operation timed out",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -197,6 +197,17 @@
    "dest": "pepper.pl",
    "id": "Serwis:https://www.pepper.pl/promocje/chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152",
    "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2699,
+   "when": "04.01.2027 – 18.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01",
+   "limit": 3000,
+   "seen_at": "2027-01-01T17:12+00:00"
   },
   {
    "key": "2027-04-07-2027-04-17",
@@ -472,6 +483,26 @@
    "source": "Itaka",
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Warszawa-Okęcie-2027-03-18-2027-03-26",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3899,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-02",
+   "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3899,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
   },
   {
@@ -3191,6 +3222,17 @@
    "seen_at": "2027-01-01T21:07+00:00"
   },
   {
+   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "price": 7734,
+   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "limit": 3000,
+   "seen_at": "2027-01-01T21:27+00:00"
+  },
+  {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7753,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4042,17 +4084,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "price": 9330,
-   "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:02+00:00"
-  },
-  {
    "key": "2027-01-16-Gdańsk-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
    "price": 9332,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
@@ -4212,6 +4243,16 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-04",
+   "price": 9999,
+   "when": "najtaniej w: kwi 2027",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-04",
+   "limit": 3000
   },
   {
    "key": "2027-01-14-Warszawa-te! Wypoczynek • Malediwy: Atol Maafushi Triton Prestige Seaview & Spa",
@@ -4837,15 +4878,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-01T18:42+00:00"
+   "seen_at": "2027-01-01T17:22+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
