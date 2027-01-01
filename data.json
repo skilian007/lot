@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T18:48+00:00",
+ "checked": "2027-01-01T18:52+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -9,8 +9,8 @@
   "Rainbow Malezja – Penang penang": "3 ofert",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
-  "Rainbow Meksyk – Cancun cancun": "błąd: The read operation timed out",
-  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "błąd: The read operation timed out",
+  "Rainbow Meksyk – Cancun cancun": "3 ofert",
+  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
   "Rainbow Kenia – Mombasa mombasa": "8 ofert",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
@@ -219,6 +219,16 @@
    "seen_at": "2027-01-01T01:07+00:00"
   },
   {
+   "key": "2027-01",
+   "price": 2799,
+   "when": "07.01.2027 – 14.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "2027-04-07-2027-04-17",
    "price": 2884,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNPUkQaIBIKMjAyNy0wNC0xNygAagcIARIDT1JEcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -228,6 +238,16 @@
    "id": "Google:chicago:2027-04-07-2027-04-17",
    "limit": 2200,
    "seen_at": "2027-01-01T00:03+00:00"
+  },
+  {
+   "key": "2027-03",
+   "price": 2999,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-03",
+   "limit": 3000
   },
   {
    "key": "2027-01",
@@ -249,6 +269,16 @@
    "source": "Serwis",
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174998,wypoczynek-bezposrednio-nad-oceanem-kenia-4-hotel-z-all-inclusive-za-3999-zl",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3099,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-02",
    "limit": 3000
   },
   {
@@ -1704,6 +1734,16 @@
    "limit": 2600
   },
   {
+   "key": "2027-01",
+   "price": 5799,
+   "when": "03.01.2027 – 17.01.2027, Warszawa Chopin",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "price": 5885,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
@@ -2955,6 +2995,16 @@
    "seen_at": "2027-01-01T18:42+00:00"
   },
   {
+   "key": "2027-03",
+   "price": 7299,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-03",
+   "limit": 3000
+  },
+  {
    "key": "Zielonego Przylądka , Sal W sercu Cabo Verde-2027-03-5-Warszawa-Okęcie",
    "price": 7299,
    "when": "05.03 – 13.03.2027 (8 dni), Warszawa-Okęcie · Zielonego Przylądka , Sal W sercu Cabo Verde",
@@ -2974,6 +3024,16 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-01T11:12+00:00"
+  },
+  {
+   "key": "2027-02",
+   "price": 7399,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/cancun?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Cancun",
+   "id": "Rainbow:cancun:2027-02",
+   "limit": 3000
   },
   {
    "key": "Punta Cana Resort-2027-01-9-Warszawa-Okęcie",
@@ -3146,17 +3206,6 @@
    "seen_at": "2027-01-01T18:42+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "price": 7733,
-   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:42+00:00"
-  },
-  {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7753,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3187,6 +3236,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-01T05:47+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 7794,
+   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T16:27+00:00"
   },
   {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
@@ -4180,17 +4240,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "price": 9993,
-   "when": "07.01.2027 (16 dni), Warszawa · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T18:48+00:00"
-  },
-  {
    "key": "2027-04",
    "price": 9999,
    "when": "najtaniej w: kwi 2027",
@@ -4231,6 +4280,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-01T18:12+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "price": 10219,
+   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T18:52+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
