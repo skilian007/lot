@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:06+00:00",
+ "checked": "2027-01-01T06:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -38,7 +38,7 @@
   "Rainbow wycieczka Wycieczka: Kenia kenia": "10 ofert",
   "TUI wycieczka Wycieczka: Wietnam oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Wietnam wietnam": "10 ofert",
-  "TUI wycieczka Wycieczka: Sri Lanka oferty-last-minute": "11 ofert",
+  "TUI wycieczka Wycieczka: Sri Lanka oferty-last-minute": "10 ofert",
   "Rainbow wycieczka Wycieczka: Sri Lanka sri-lanka": "9 ofert",
   "TUI wycieczka Wycieczka: Malediwy oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Malediwy malediwy": "10 ofert",
@@ -3432,16 +3432,6 @@
    "seen_at": "2027-01-01T03:38+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-5341 opinii Heritance Ahungalla Sri Lanka Ahungalla",
-   "price": 8116,
-   "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5341 opinii Heritance Ahungalla Sri Lanka Ahungalla",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-5341 opinii Heritance Ahungalla Sri Lanka Ahungalla",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-13-Katowice-Faro Tylko w TUI Dla rodzin Dominikana Punta Cana Uvero Alto",
    "price": 8150,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Faro Tylko w TUI Dla rodzin Dominikana Punta Cana Uvero Alto",
@@ -4116,6 +4106,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Poznań-Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "price": 9927,
+   "when": "03.01.2027 (16 dni), Poznań · Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Wietnamu z Phu Quoc Soul Boutique Hotel Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-01T06:12+00:00"
+  },
+  {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
    "price": 9959,
    "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
@@ -4175,16 +4176,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-inute Winsuites Saigon Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-01T03:42+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "price": 10200,
-   "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "limit": 3000
   },
   {
    "key": "2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
@@ -4436,6 +4427,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
    "limit": 3000,
    "seen_at": "2026-12-31T21:07+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "price": 11237,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "limit": 3000,
+   "seen_at": "2027-01-01T06:12+00:00"
   },
   {
    "key": "2027-01-19-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4998,17 +5000,6 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
    "seen_at": "2026-12-31T20:12+00:00"
-  },
-  {
-   "key": "2027-01-03-Poznań-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 30737,
-   "when": "03.01.2027 (16 dni), Poznań · Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-03-Poznań-Quoc Esencja Wietnamu z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-01T05:52+00:00"
   },
   {
    "key": "2027-01-06-Poznań- Tanzania w pigułce Iberostar Selection Zanzibar (w cenie) zmień hotel",
