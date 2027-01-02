@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T16:32+00:00",
+ "checked": "2027-01-02T16:37+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -152,18 +152,6 @@
    "source": "Serwis",
    "dest": "pepper.pl",
    "id": "Serwis:https://www.pepper.pl/promocje/kenia-8-dni-7-nocy-4-12-stycznia-1424679?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=kenia-8-dni-7-nocy-4-12-stycznia-1424679",
-   "limit": 3000
-  },
-  {
-   "key": "https://www.pepper.pl/promocje/las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368",
-   "price": 0,
-   "hint": 3774,
-   "url": "https://www.pepper.pl/promocje/las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368",
-   "when": "Las Vegas (USA) 13 nocy: Masquerade Tower at Rio 3* z śniadaniami, loty British Airways/AA z BER/MUN/FRA, bagaż rejestrowany od 850 euro/os.",
-   "date": "2026-12-30T16:35+00:00",
-   "source": "Serwis",
-   "dest": "pepper.pl",
-   "id": "Serwis:https://www.pepper.pl/promocje/las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=las-vegas-usa-13-nocy-masquerade-tower-at-rio-3-z-sniadaniami-loty-british-airwaysaa-z-bermunfra-bagaz-rejestrowany-od-850-euroos-1424368",
    "limit": 3000
   },
   {
@@ -2736,17 +2724,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 6587,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:42+00:00"
-  },
-  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2808,6 +2785,17 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 6714,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:37+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
@@ -3862,17 +3850,6 @@
    "seen_at": "2027-01-02T15:47+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
-   "price": 8480,
-   "when": "10.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
-  },
-  {
    "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "price": 8482,
    "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
@@ -4004,28 +3981,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "price": 8630,
-   "when": "10.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "price": 8630,
-   "when": "10.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
-  },
-  {
    "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
    "price": 8672,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
@@ -4101,6 +4056,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "price": 8799,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:37+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
@@ -4189,17 +4155,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-15-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
    "limit": 3000,
    "seen_at": "2027-01-02T10:47+00:00"
-  },
-  {
-   "key": "2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "price": 8999,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:27+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-ylko w TUI Aquapark Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4354,17 +4309,6 @@
    "seen_at": "2027-01-02T06:37+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Tulum",
-   "price": 9530,
-   "when": "10.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Tulum",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-Minute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Tulum",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:17+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "price": 9563,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4397,6 +4341,17 @@
    "seen_at": "2027-01-02T14:47+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "price": 9742,
+   "when": "03.01.2027 (16 dni), Warszawa · mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:37+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "price": 9833,
    "when": "14.01.2027 (11 dni), Warszawa ·  Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4417,17 +4372,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa- Minute! Wypoczynek • Meksyk: Cancun Dos Playas Beach House by Faranda",
-   "price": 9951,
-   "when": "10.01.2027 (9 dni), Warszawa ·  Minute! Wypoczynek • Meksyk: Cancun Dos Playas Beach House by Faranda",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa- Minute! Wypoczynek • Meksyk: Cancun Dos Playas Beach House by Faranda",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:22+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
@@ -4747,6 +4691,17 @@
    "seen_at": "2027-01-02T09:27+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "price": 11634,
+   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:32+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
    "price": 11644,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4822,17 +4777,6 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-e wakacje, Casuarina Resort & Spa Zilwa Attitude (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
-   "price": 12030,
-   "when": "07.01.2027 (9 dni), Katowice · ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
@@ -5065,17 +5009,6 @@
    "seen_at": "2027-01-02T15:54+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
-   "price": 13787,
-   "when": "07.01.2027 (16 dni), Katowice · epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 14198,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -5142,6 +5075,17 @@
    "seen_at": "2027-01-02T15:37+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "price": 15552,
+   "when": "03.01.2027 (16 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
    "price": 16032,
    "when": "14.01.2027 (11 dni), Warszawa · e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -5173,6 +5117,28 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "price": 18295,
+   "when": "03.01.2027 (16 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "price": 18415,
+   "when": "03.01.2027 (16 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
+  },
+  {
    "key": "2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
    "price": 18642,
    "when": "06.01.2027 (16 dni), Poznań · anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
@@ -5195,6 +5161,17 @@
    "seen_at": "2027-01-02T15:37+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "price": 20845,
+   "when": "03.01.2027 (16 dni), Warszawa · ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
+  },
+  {
    "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "price": 21247,
    "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
@@ -5204,6 +5181,17 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "price": 21895,
+   "when": "03.01.2027 (16 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
   }
  ]
 }
