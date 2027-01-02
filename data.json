@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T04:47+00:00",
+ "checked": "2027-01-02T04:52+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1470,6 +1470,17 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
+   "key": "2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "price": 5243,
+   "when": "27.01 – 04.02.2027 (7 nocy), Wrocław · 1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
    "key": "2027-01-12-Katowice-1206 opinii Turtle Bay Beach Club Kenia",
    "price": 5305,
    "when": "12.01 – 20.01.2027 (7 nocy), Katowice · 1206 opinii Turtle Bay Beach Club Kenia",
@@ -1500,17 +1511,6 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
    "limit": 3000,
    "seen_at": "2027-01-01T15:07+00:00"
-  },
-  {
-   "key": "2027-01-20-Poznań-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
-   "price": 5368,
-   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:37+00:00"
   },
   {
    "key": "Zielonego Przylądka , Sal Hotel Royal Horizon Ponta Sino-2027-03-29-Katowice",
@@ -2560,6 +2560,17 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-01-27-Wrocław-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "price": 6358,
+   "when": "27.01 – 04.02.2027 (7 nocy), Wrocław · 455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
+   "limit": 3000,
+   "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
    "key": "2027-01-10-Katowice-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
    "price": 6364,
    "when": "10.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
@@ -2999,17 +3010,6 @@
    "seen_at": "2027-01-01T21:32+00:00"
   },
   {
-   "key": "2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "price": 7196,
-   "when": "24.01 – 02.02.2027 (7 nocy), Warszawa-Chopina · 455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-24-Warszawa-Chopina-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
-   "limit": 3000,
-   "seen_at": "2027-01-01T16:33+00:00"
-  },
-  {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
    "price": 7199,
    "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · Zanzibar Hotel Sultan Sands Island Resort",
@@ -3177,6 +3177,17 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Hua Hin Mövenpick Asara Resort & Spa-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-27-Wrocław-91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
+   "price": 7527,
+   "when": "27.01 – 04.02.2027 (7 nocy), Wrocław · 91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T04:52+00:00"
   },
   {
    "key": "2027-01-19-Kraków-378 opinii ROBINSON NAM HOI AN Wietnam Da Nang Hoi An",
@@ -3582,6 +3593,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-27-Wrocław-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
+   "price": 8169,
+   "when": "27.01 – 04.02.2027 (7 nocy), Wrocław · 4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
+   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
    "key": "2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 8191,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3591,28 +3613,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-02T04:32+00:00"
-  },
-  {
-   "key": "2027-01-20-Poznań-91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
-   "price": 8252,
-   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-91 opinii LUX* Marijani Zanzibar Luksusowy Zanzibar Kiwengwa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:37+00:00"
-  },
-  {
-   "key": "2027-01-20-Poznań-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
-   "price": 8294,
-   "when": "20.01 – 28.01.2027 (7 nocy), Poznań · 4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
-   "url": "https://www.tui.pl/wypoczynek/zanzibar/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "TUI wycieczka:w-zanzibar:2027-01-20-Poznań-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T20:37+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
