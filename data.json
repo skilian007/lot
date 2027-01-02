@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T05:17+00:00",
+ "checked": "2027-01-02T05:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -48,7 +48,7 @@
   "Serwis fly4free.pl": "1 pasujących",
   "Serwis mlecznepodroze.pl": "2 pasujących",
   "Serwis wakacyjnipiraci.pl": "brak pasujących wpisów",
-  "Serwis pepper.pl": "5 pasujących",
+  "Serwis pepper.pl": "6 pasujących",
   "Serwis lastminuter.pl": "3 pasujących"
  },
  "diag": {},
@@ -76,6 +76,19 @@
    "dest": "mlecznepodroze.pl",
    "id": "Serwis:https://bit.ly/4A6L08r#new_tab",
    "limit": 3000
+  },
+  {
+   "key": "https://www.pepper.pl/promocje/21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489",
+   "price": 0,
+   "hint": 9852,
+   "url": "https://www.pepper.pl/promocje/21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489",
+   "when": "21 dni w kraju kwitnącej wiśni [Japonia] od 2224€ za osobę. Tokio, Osaka, Kioto. Wylot , Monachium lub Frankfurtu.",
+   "date": "2027-01-02T05:15+00:00",
+   "source": "Serwis",
+   "dest": "pepper.pl",
+   "id": "Serwis:https://www.pepper.pl/promocje/21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=21-dni-w-kraju-kwitnacej-wisni-japonia-od-2224eur-za-osobe-tokio-osaka-kioto-wylot-monachium-lub-frankfurtu-1425489",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:22+00:00"
   },
   {
    "key": "https://www.pepper.pl/promocje/7-dniowy-rejs-statkiem-karaiby-i-antyle-dominikana-grand-turk-199eur-12eur-obowiazkowej-oplaty-hotelowej-za-dobe-1425488?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=7-dniowy-rejs-statkiem-karaiby-i-antyle-dominikana-grand-turk-199eur-12eur-obowiazkowej-oplaty-hotelowej-za-dobe-1425488",
@@ -4944,15 +4957,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T02:47+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
