@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T17:03+00:00",
+ "checked": "2027-01-02T17:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1279,17 +1279,6 @@
    "seen_at": "2027-01-02T14:27+00:00"
   },
   {
-   "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
-   "price": 4342,
-   "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:57+00:00"
-  },
-  {
    "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
    "price": 4342,
    "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
@@ -1297,6 +1286,17 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:57+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "price": 4342,
+   "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
    "limit": 3000,
    "seen_at": "2027-01-02T16:57+00:00"
   },
@@ -1448,6 +1448,17 @@
    "limit": 2600
   },
   {
+   "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "price": 4986,
+   "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:07+00:00"
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
    "price": 4996,
    "when": "04.01.2027 – 12.01.2027, Warszawa-Okęcie",
@@ -1498,17 +1509,6 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Poznań- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-02T14:04+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "price": 5186,
-   "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:47+00:00"
   },
   {
    "key": "2027-04-30-2027-05-14",
@@ -1676,6 +1676,17 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
+   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "price": 5587,
+   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:07+00:00"
+  },
+  {
    "key": "Warszawa-Okęcie-2027-01-16-2027-01-23",
    "price": 5596,
    "when": "16.01.2027 – 23.01.2027, Warszawa-Okęcie",
@@ -1798,17 +1809,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1022 opinie Papillon Lagoon Reef Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "price": 5787,
-   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:37+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-1354 opinie Swahili Beach Resort Kenia Diani Beach",
@@ -3155,6 +3155,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "price": 7426,
+   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:07+00:00"
+  },
+  {
    "key": "2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
    "price": 7430,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
@@ -3283,17 +3294,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-762 opinie Dos Playas Faranda Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "price": 7632,
-   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:05+00:00"
   },
   {
    "key": "2027-01-19-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -3696,17 +3696,6 @@
    "seen_at": "2027-01-02T17:03+00:00"
   },
   {
-   "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "price": 8186,
-   "when": "06.01.2027 (9 dni), Poznań · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T17:03+00:00"
-  },
-  {
    "key": "Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
    "price": 8199,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Beach & Spa Resort",
@@ -3773,17 +3762,6 @@
    "seen_at": "2027-01-02T16:57+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "price": 8330,
-   "when": "10.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
-   "limit": 3000,
-   "seen_at": "2027-01-02T17:03+00:00"
-  },
-  {
    "key": "2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
    "price": 8330,
    "when": "10.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
@@ -3791,6 +3769,17 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:03+00:00"
+  },
+  {
+   "key": "2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "price": 8330,
+   "when": "10.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
    "limit": 3000,
    "seen_at": "2027-01-02T17:03+00:00"
   },
@@ -4493,17 +4482,6 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "price": 10219,
-   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T17:03+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
    "price": 10253,
    "when": "14.01.2027 (11 dni), Warszawa · Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
@@ -4641,6 +4619,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-07-Katowice- i Piramidy Bogów Iberostar Selection Playa Mita (w cenie) zmień hotel",
+   "price": 10703,
+   "when": "07.01.2027 (16 dni), Katowice ·  i Piramidy Bogów Iberostar Selection Playa Mita (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice- i Piramidy Bogów Iberostar Selection Playa Mita (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:07+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
    "price": 10793,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4692,17 +4681,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-21-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "price": 11162,
-   "when": "07.01.2027 (16 dni), Katowice · ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:42+00:00"
   },
   {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
@@ -4832,6 +4810,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 12219,
+   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:32+00:00"
   },
   {
    "key": "2027-01-21-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
@@ -5095,6 +5084,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
    "limit": 3000,
    "seen_at": "2027-01-02T15:37+00:00"
+  },
+  {
+   "key": "2027-01-20-Poznań-t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
+   "price": 15656,
+   "when": "20.01.2027 (9 dni), Poznań · t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
+   "limit": 3000,
+   "seen_at": "2027-01-02T17:07+00:00"
   },
   {
    "key": "2027-01-07-Poznań- Luxury Boutique Hotel Hondaafushi Island Resort (w cenie) zmień hotel",
