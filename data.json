@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T14:22+00:00",
+ "checked": "2027-01-02T14:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -26,7 +26,7 @@
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
   "Itaka wycieczka Wycieczka: Meksyk meksyk": "2 ofert",
   "TUI wycieczka Wycieczka: Meksyk oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Meksyk meksyk": "10 ofert",
+  "Rainbow wycieczka Wycieczka: Meksyk meksyk": "6 ofert",
   "Itaka wycieczka Wycieczka: Dominikana dominikana": "12 ofert",
   "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
@@ -49,7 +49,7 @@
   "Serwis mlecznepodroze.pl": "2 pasujących",
   "Serwis wakacyjnipiraci.pl": "brak pasujących wpisów",
   "Serwis pepper.pl": "4 pasujących",
-  "Serwis lastminuter.pl": "3 pasujących"
+  "Serwis lastminuter.pl": "2 pasujących"
  },
  "diag": {},
  "offers": [
@@ -241,6 +241,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01",
+   "price": 2599,
+   "when": "05.01.2027 – 12.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-01",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
    "key": "2027-04-30-2027-05-14",
    "price": 2761,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhopEgoyMDI3LTA0LTMwKABqBwgBEgNXQVdyBwgBEgNERUxyBwgBEgNCT00aKRIKMjAyNy0wNS0xNCgAagcIARIDREVMagcIARIDQk9NcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -295,16 +306,6 @@
    "source": "Rainbow",
    "dest": "Meksyk – Puerto Vallarta",
    "id": "Rainbow:vallarta:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 2999,
-   "when": "06.01.2027 – 13.01.2027, Gdańsk",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-01",
    "limit": 3000
   },
   {
@@ -476,6 +477,17 @@
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Katowice-2027-03-18-2027-03-25",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "price": 3792,
+   "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-02-25-2027-03-05",
@@ -930,6 +942,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Katowice-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "price": 4190,
+   "when": "05.01.2027 (9 dni), Katowice · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
    "key": "2027-01",
    "price": 4199,
    "when": "27.01.2027 – 03.02.2027, Poznań",
@@ -1212,15 +1235,26 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
-   "price": 4380,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "key": "2027-01-05-Katowice-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
+   "price": 4322,
+   "when": "05.01.2027 (9 dni), Katowice · ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
    "url": "https://r.pl/kenia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
    "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "price": 4462,
+   "when": "05.01.2027 (9 dni), Katowice · e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
@@ -1232,6 +1266,17 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
+   "price": 4562,
+   "when": "05.01.2027 (9 dni), Katowice ·  Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-519 opinii Temple Point Watamu Kenia",
@@ -1275,6 +1320,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Katowice- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "price": 4621,
+   "when": "05.01.2027 (9 dni), Katowice ·  z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
    "key": "2027-10",
    "price": 4664,
    "when": "najtaniej w: paź 2027",
@@ -1295,15 +1351,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
-   "price": 4780,
-   "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "key": "2027-01-05-Katowice-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "price": 4689,
+   "when": "05.01.2027 (9 dni), Katowice · e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
    "url": "https://r.pl/kenia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
    "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
@@ -1337,17 +1393,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
-   "price": 4800,
-   "when": "05.01.2027 (9 dni), Warszawa · e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
    "price": 4813,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 917 opinii Mnarani Beach Club Kenia",
@@ -1357,6 +1402,39 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-917 opinii Mnarani Beach Club Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "price": 4821,
+   "when": "05.01.2027 (9 dni), Katowice · skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-skie Trio, Sarova Whitesands Beach Resort & SPA 3 noce + objazd 4 noce",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "price": 4838,
+   "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "price": 4838,
+   "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-97 opinii Shaba Boutique Hotel Zanzibar",
@@ -1378,39 +1456,6 @@
    "dest": "Tajlandia – Phuket",
    "id": "Rainbow:phuket:2027-03",
    "limit": 2600
-  },
-  {
-   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Watamu AHG Lion Beach Resort",
-   "price": 4900,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Watamu AHG Lion Beach Resort",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Watamu AHG Lion Beach Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:22+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
-   "price": 4950,
-   "when": "05.01.2027 (9 dni), Warszawa ·  z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
-   "price": 4979,
-   "when": "05.01.2027 (9 dni), Warszawa · ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-ia: Mombasa Północna Kenijskie Trio, Reef Hotel 3 noce + objazd 4 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
   },
   {
    "key": "Warszawa-Okęcie-2027-01-04-2027-01-12",
@@ -1441,28 +1486,6 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
-   "price": 5029,
-   "when": "05.01.2027 (9 dni), Warszawa ·  Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa- Beach Powitanie z Afryką, Papillon Lagoon Reef 4 noce + objazd 3 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "price": 5030,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
   },
   {
    "key": "2027-01-12-Katowice-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
@@ -1513,17 +1536,6 @@
    "seen_at": "2027-01-02T14:04+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-basa Północna Powitanie z Afryką, Bamburi Beach 4 noce + objazd 3 noce",
-   "price": 5210,
-   "when": "05.01.2027 (9 dni), Warszawa · basa Północna Powitanie z Afryką, Bamburi Beach 4 noce + objazd 3 noce",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-basa Północna Powitanie z Afryką, Bamburi Beach 4 noce + objazd 3 noce",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:22+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
    "price": 5223,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 301 opinii Bahari Beach Hotel Kenia Nyali Beach",
@@ -1555,17 +1567,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
    "limit": 3000,
    "seen_at": "2027-01-02T04:52+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
-   "price": 5251,
-   "when": "05.01.2027 (9 dni), Warszawa · e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
   },
   {
    "key": "2027-01-12-Katowice-1206 opinii Turtle Bay Beach Club Kenia",
@@ -2698,6 +2699,17 @@
    "seen_at": "2027-01-02T14:04+00:00"
   },
   {
+   "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "price": 6438,
+   "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice-i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
    "price": 6484,
    "when": "07.01.2027 (12 dni), Katowice · i Lanka Sri Lanka - Perły Północy Club Waskaduwa (w cenie) zmień hotel",
@@ -3312,15 +3324,15 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-08-Katowice-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "key": "2027-01-08-Katowice-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "price": 7636,
-   "when": "08.01.2027 (9 dni), Katowice · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "when": "08.01.2027 (9 dni), Katowice · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "url": "https://r.pl/tajlandia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-19-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4114,6 +4126,17 @@
    "seen_at": "2027-01-02T10:47+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 8990,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
    "price": 8999,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
@@ -4383,6 +4406,17 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-04",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Katowice-a, Srebro i Piramidy Bogów Friendly Fun Vallarta (w cenie) zmień hotel",
+   "price": 10033,
+   "when": "07.01.2027 (16 dni), Katowice · a, Srebro i Piramidy Bogów Friendly Fun Vallarta (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-a, Srebro i Piramidy Bogów Friendly Fun Vallarta (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:19+00:00"
   },
   {
    "key": "2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4824,17 +4858,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "price": 12452,
-   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
    "price": 12613,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
@@ -4988,28 +5011,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "price": 13681,
-   "when": "03.01.2027 (9 dni), Warszawa · ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "price": 14181,
-   "when": "03.01.2027 (9 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "price": 14198,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -5019,17 +5020,6 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
-   "price": 14231,
-   "when": "03.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:37+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-1868 opinii Riu Atoll Malediwy Południowy Atol Nilandhe",
@@ -5054,28 +5044,6 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "price": 14657,
-   "when": "03.01.2027 (16 dni), Warszawa · yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-yk, Gwatemala i Belize) Dreams Jade Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
-  },
-  {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
    "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
    "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
@@ -5085,17 +5053,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
    "seen_at": "2027-01-02T09:11+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "price": 15552,
-   "when": "03.01.2027 (16 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -5127,17 +5084,6 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-st Minute! Wypoczynek • Malediwy: Meemu Atoll Medhufushi Island Resort",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "price": 18295,
-   "when": "03.01.2027 (16 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
   },
   {
    "key": "2027-01-07-Katowice- Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
@@ -5193,6 +5139,17 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-Majów (Meksyk, Gwatemala i Belize) Secrets Tulum (w cenie) zmień hotel",
+   "price": 21873,
+   "when": "03.01.2027 (16 dni), Warszawa · Majów (Meksyk, Gwatemala i Belize) Secrets Tulum (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Majów (Meksyk, Gwatemala i Belize) Secrets Tulum (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
   }
  ]
 }
