@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T14:47+00:00",
+ "checked": "2027-01-02T14:52+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -366,17 +366,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-02",
-   "price": 3499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Sri Lanka – Colombo",
-   "id": "Rainbow:colombo:2027-02",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:52+00:00"
-  },
-  {
    "key": "2027-01",
    "price": 3499,
    "when": "10.01.2027 – 18.01.2027, Poznań",
@@ -396,6 +385,17 @@
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-02",
    "limit": 2600
+  },
+  {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-02",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01",
@@ -1778,6 +1778,17 @@
    "seen_at": "2027-01-01T19:49+00:00"
   },
   {
+   "key": "Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-4-Warszawa-Okęcie",
+   "price": 5699,
+   "when": "04.01 – 12.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin",
+   "url": "https://www.itaka.pl/last-minute/tajlandia/",
+   "source": "Itaka wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-4-Warszawa-Okęcie",
+   "limit": 3000,
+   "seen_at": "2027-01-02T08:07+00:00"
+  },
+  {
    "key": "Tajlandia!-2027-01-11-Warszawa-Okęcie",
    "price": 5699,
    "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia!",
@@ -2489,17 +2500,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
-   "price": 6199,
-   "when": "06.01 – 14.01.2027 (9 dni), Warszawa-Okęcie · Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin",
-   "url": "https://www.itaka.pl/last-minute/tajlandia/",
-   "source": "Itaka wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Hua Hin Veranda Resort & Villas Hua Hin-2027-01-6-Warszawa-Okęcie",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:42+00:00"
-  },
-  {
    "key": "Tajlandia , Phuket Kora Beach Resort Phuket-2027-01-10-Warszawa-Okęcie",
    "price": 6199,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Phuket Kora Beach Resort Phuket",
@@ -2840,17 +2840,6 @@
    "seen_at": "2027-01-02T08:13+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 6880,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
-  },
-  {
    "key": "2027-01-08-Katowice-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
    "price": 6894,
    "when": "08.01.2027 (9 dni), Katowice · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
@@ -2981,17 +2970,6 @@
    "seen_at": "2027-01-02T14:19+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina- Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7075,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina ·  Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina- Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
-  },
-  {
    "key": "2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "price": 7077,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
@@ -3001,6 +2979,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-am Beach Boutique Resort and Spa Wietnam Ho Chi Minh Ho Tram",
    "limit": 3000,
    "seen_at": "2027-01-02T04:32+00:00"
+  },
+  {
+   "key": "2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7107,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-pinii Zazz Urban Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-27-Wrocław-515 opinii Royal Mandarin Hotel & Resort Zanzibar Kiwengwa",
@@ -3131,6 +3120,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-19-Warszawa-Chopina- Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7302,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina ·  Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina- Novotel Living Saigon South Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
    "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
    "price": 7371,
    "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Wietnam: Phu Quoc Movenpick Resort Waverly",
@@ -3172,17 +3172,6 @@
    "dest": "Meksyk – Cancun",
    "id": "Rainbow:cancun:2027-02",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7399,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
@@ -3347,17 +3336,6 @@
    "seen_at": "2027-01-02T14:27+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7654,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice- • Meksyk: Puerto Vallarta - Riviera Nayarit Tropicana Puerto Vallarta",
    "price": 7661,
    "when": "07.01.2027 (9 dni), Katowice ·  • Meksyk: Puerto Vallarta - Riviera Nayarit Tropicana Puerto Vallarta",
@@ -3379,26 +3357,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 7716,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7714,
+   "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "id": "TUI wycieczka:w-wietnam:2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina- Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
-   "price": 7757,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina ·  Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina- Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-13-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
@@ -3410,6 +3377,17 @@
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
+  },
+  {
+   "key": "2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7773,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3476,6 +3454,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-19-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 7881,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
    "key": "Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
    "price": 7899,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Karaibskie inspiracje",
@@ -3519,17 +3508,6 @@
    "seen_at": "2027-01-02T14:08+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
-   "price": 7971,
-   "when": "07.01.2027 (12 dni), Katowice · st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:32+00:00"
-  },
-  {
    "key": "2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7977,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3539,6 +3517,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław- Hilton Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
+  },
+  {
+   "key": "2027-01-19-Warszawa-Chopina- Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
+   "price": 7984,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina ·  Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina- Ho Tram Beach Resort Dla rodzin Wietnam Ho Chi Minh Ho Tram",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-19-Wrocław- Lupita Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3625,15 +3614,15 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 8104,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "key": "2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 8142,
+   "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
+   "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-13-Katowice-Faro Tylko w TUI Dla rodzin Dominikana Punta Cana Uvero Alto",
@@ -3665,6 +3654,17 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-4027 opinii TUI BLUE Bahari Zanzibar Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
+   "price": 8174,
+   "when": "07.01.2027 (12 dni), Katowice · st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
@@ -4084,6 +4084,17 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "price": 8905,
+   "when": "07.01.2027 (16 dni), Warszawa · od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
    "key": "2027-01-27-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8908,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4104,17 +4115,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "price": 8962,
-   "when": "08.01.2027 (16 dni), Poznań · tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:47+00:00"
   },
   {
    "key": "2027-01-15-Warszawa-Chopina-ams Los Cabos Suites Golf Resort & Spa Meksyk Cabo San Lucas",
@@ -4192,6 +4192,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "price": 9115,
+   "when": "08.01.2027 (16 dni), Poznań · gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4356,15 +4367,15 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa- Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
-   "price": 9934,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "price": 9989,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
    "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
+   "seen_at": "2027-01-02T14:04+00:00"
   },
   {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4386,17 +4397,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-04",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10045,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
   },
   {
    "key": "2027-01-26-Kraków-156 opinii Wyndham Danang Golden Bay Wietnam Da Nang Da Nang",
@@ -4431,17 +4431,6 @@
    "seen_at": "2027-01-02T14:04+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "price": 10156,
-   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:47+00:00"
-  },
-  {
    "key": "2027-01-21-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
    "price": 10210,
    "when": "21.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · 44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
@@ -4451,17 +4440,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-21-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "price": 10219,
-   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:32+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-Last Minute! Wypoczynek • Malediwy: Atol Male Arrival Beach & SPA",
@@ -4474,6 +4452,28 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-08-Poznań-k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "price": 10269,
+   "when": "08.01.2027 (16 dni), Poznań · k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-k i perły Morza Andamańskiego Pearl Hotel Phuket (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
+   "key": "2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 10272,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
    "price": 10333,
    "when": "14.01.2027 (11 dni), Warszawa · egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
@@ -4482,6 +4482,28 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa-Gwatemala i Belize) Bahia Principe Explore Tulum (w cenie) zmień hotel",
+   "price": 10336,
+   "when": "03.01.2027 (16 dni), Warszawa · Gwatemala i Belize) Bahia Principe Explore Tulum (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Gwatemala i Belize) Bahia Principe Explore Tulum (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
+   "key": "2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "price": 10383,
+   "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "url": "https://www.tui.pl/wypoczynek/wietnam/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:52+00:00"
   },
   {
    "key": "2027-01-25-Warszawa-Chopina-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4673,6 +4695,17 @@
    "seen_at": "2027-01-02T09:27+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "price": 11634,
+   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:32+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
    "price": 11644,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4726,17 +4759,6 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "price": 11834,
-   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:37+00:00"
   },
   {
    "key": "2027-01-21-Warszawa-Chopina-pinii Cinnamon Dhonveli Maldives Malediwy Północny Atol Male",
@@ -4991,17 +5013,6 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-08-Katowice-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "price": 13337,
-   "when": "08.01.2027 (9 dni), Katowice · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
    "key": "2027-01-13-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
    "price": 13641,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1203 opinie Brennia Kottefaru Malediwy Atol Raa",
@@ -5119,17 +5130,6 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-st Minute! Wypoczynek • Malediwy: Meemu Atoll Medhufushi Island Resort",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "price": 17688,
-   "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Secrets The Vine Cancun (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:37+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
