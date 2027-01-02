@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T10:52+00:00",
+ "checked": "2027-01-02T10:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "5 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -215,16 +215,15 @@
    "limit": 3000
   },
   {
-   "key": "https://www.pepper.pl/promocje/chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152",
-   "price": 2431,
-   "hint": 0,
-   "url": "https://www.pepper.pl/promocje/chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152",
-   "when": "CHINY (PEKIN) - loty z bagażem rejetrowanym 23 kg Royal Jordanian za 2431 zł, wylot Berlin, marzec/kwiecień",
-   "date": "2026-12-30T10:57+00:00",
-   "source": "Serwis",
-   "dest": "pepper.pl",
-   "id": "Serwis:https://www.pepper.pl/promocje/chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152?utm_source=rss&utm_medium=rss&utm_campaign=group-podroze&utm_content=chiny-pekin-loty-z-bagazem-rejetrowanym-23-kg-na-pokladzie-bardzo-dobry-royal-jordanian-za-2431-zl-wylot-berlin-marzeckwiecien-1424152",
-   "limit": 3000
+   "key": "2027-01-04-2027-01-11",
+   "price": 2549,
+   "when": "04.01.2027 – 11.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01-04-2027-01-11",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:57+00:00"
   },
   {
    "key": "2027-04-30-2027-05-14",
@@ -367,7 +366,7 @@
   {
    "key": "2027-01",
    "price": 3499,
-   "when": "10.01.2027 – 18.01.2027, Poznań",
+   "when": "najtaniej w: sty 2027",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
@@ -2494,6 +2493,17 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
+   "key": "2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "price": 6192,
+   "when": "04.01.2027 (8 dni), Katowice · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:57+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6199,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -3121,17 +3131,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Minute! Wypoczynek • Wietnam: Phu Quoc Vinpearl Resort Phu Quoc & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:02+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "price": 7383,
-   "when": "07.01.2027 (9 dni), Warszawa · ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ast Minute! Bestseller Wypoczynek • Wietnam: Phu Quoc Mercury Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-02T09:02+00:00"
   },
@@ -3976,17 +3975,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
-   "price": 8805,
-   "when": "07.01.2027 (16 dni), Warszawa · od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:22+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
@@ -5136,6 +5124,28 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-04-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "price": 18795,
+   "when": "04.01.2027 (8 dni), Katowice · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:57+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "price": 18886,
+   "when": "07.01.2027 (16 dni), Warszawa · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:57+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "price": 19807,
    "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
@@ -5145,17 +5155,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "price": 21247,
-   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:27+00:00"
   }
  ]
 }
