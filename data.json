@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T01:03+00:00",
+ "checked": "2027-01-02T01:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -188,17 +188,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 2699,
-   "when": "04.01.2027 – 18.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
-   "limit": 3000,
-   "seen_at": "2027-01-01T17:12+00:00"
-  },
-  {
    "key": "2027-04-30-2027-05-14",
    "price": 2761,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhopEgoyMDI3LTA0LTMwKABqBwgBEgNXQVdyBwgBEgNERUxyBwgBEgNCT00aKRIKMjAyNy0wNS0xNCgAagcIARIDREVMagcIARIDQk9NcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -229,6 +218,17 @@
    "dest": "Meksyk – Puerto Vallarta",
    "id": "Rainbow:vallarta:2027-01",
    "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2849,
+   "when": "04.01.2027 – 11.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01",
+   "limit": 3000,
+   "seen_at": "2027-01-02T01:07+00:00"
   },
   {
    "key": "2027-04-07-2027-04-17",
@@ -4975,15 +4975,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-01T17:22+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
