@@ -1,7 +1,7 @@
 {
- "checked": "2027-01-02T13:38+00:00",
+ "checked": "2027-01-02T13:42+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
+  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
   "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
@@ -379,6 +379,27 @@
    "seen_at": "2027-01-02T08:27+00:00"
   },
   {
+   "key": "2027-02",
+   "price": 3599,
+   "when": "26.02.2027 – 06.03.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-02",
+   "limit": 2600
+  },
+  {
+   "key": "2027-01",
+   "price": 3699,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-01",
+   "limit": 2600,
+   "seen_at": "2027-01-02T00:02+00:00"
+  },
+  {
    "key": "Katowice-2027-02-25-2027-03-04",
    "price": 3790,
    "when": "25.02.2027 – 04.03.2027, Katowice",
@@ -537,6 +558,16 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
+  },
+  {
+   "key": "2027-03",
+   "price": 3949,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tajlandia – Bangkok",
+   "id": "Rainbow:bangkok:2027-03",
+   "limit": 2600
   },
   {
    "key": "2027-01",
@@ -1795,6 +1826,17 @@
    "dest": "Meksyk – Cancun",
    "id": "Rainbow:cancun:2027-01",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-10-Katowice-appy Hours Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "price": 5857,
+   "when": "10.01.2027 (9 dni), Katowice · appy Hours Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-appy Hours Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T13:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice-s Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
@@ -4407,6 +4449,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 10140,
+   "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T13:42+00:00"
+  },
+  {
    "key": "2027-01-19-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 10156,
    "when": "19.01 – 27.01.2027 (6 nocy), Warszawa-Chopina · minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4748,17 +4801,6 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
-   "key": "2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
-   "price": 12139,
-   "when": "09.01.2027 (17 dni), Warszawa · zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-11-Warszawa-Chopina-5964 opinie Ellaidhoo Maldives by Cinnamon Malediwy Atol Ari",
    "price": 12236,
    "when": "11.01 – 19.01.2027 (6 nocy), Warszawa-Chopina · 5964 opinie Ellaidhoo Maldives by Cinnamon Malediwy Atol Ari",
@@ -4856,17 +4898,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
    "limit": 3000,
    "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
-   "key": "2027-01-09-Katowice-tnam Wielka azjatycka przygoda The Regent Cha Am (w cenie) zmień hotel",
-   "price": 12858,
-   "when": "09.01.2027 (16 dni), Katowice · tnam Wielka azjatycka przygoda The Regent Cha Am (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-tnam Wielka azjatycka przygoda The Regent Cha Am (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T13:34+00:00"
   },
   {
    "key": "2027-01-21-Warszawa-Chopina-e Centara Mirage Lagoon Maldives Malediwy Północny Atol Male",
@@ -5022,17 +5053,6 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
    "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
    "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
@@ -5044,15 +5064,15 @@
    "seen_at": "2027-01-02T09:11+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
-   "price": 15656,
-   "when": "20.01.2027 (9 dni), Poznań · t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "price": 14691,
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-t Minute! Wypoczynek • Tanzania: Zanzibar Iberostar Selection Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-02T13:34+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice- Luxury Boutique Hotel Hondaafushi Island Resort (w cenie) zmień hotel",
@@ -5106,6 +5126,17 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice-.Earl’s Reef Beruwala) Hondaafushi Island Resort (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T13:34+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań-zynek • Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "price": 18392,
+   "when": "06.01.2027 (16 dni), Poznań · zynek • Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-zynek • Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T13:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Happy Hours Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
