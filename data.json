@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T09:22+00:00",
+ "checked": "2027-01-02T09:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3339,6 +3339,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "price": 7733,
+   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
+  },
+  {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7745,
    "when": "13.01 – 21.01.2027 (7 nocy), Kraków · 2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3392,17 +3403,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-ii Eastin Grand Hotel Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:07+00:00"
   },
   {
    "key": "2027-01-13-Katowice- Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -3966,16 +3966,6 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
-   "key": "2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
-   "price": 8686,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-16-Gdańsk-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
    "price": 8701,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
@@ -4007,17 +3997,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
-  },
-  {
-   "key": "2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "price": 8799,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
-   "limit": 3000,
-   "seen_at": "2027-01-01T12:32+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
@@ -4053,6 +4032,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
+   "price": 8886,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-2180 opinii Hotel Citrus Hikkaduwa Sri Lanka Hikkaduwa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
    "price": 8905,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 1871 opinii TMS Hotel Danang Beach Wietnam Da Nang Da Nang",
@@ -4084,6 +4074,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "price": 8999,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-4357 opinii Riu Sri Lanka Tylko w TUI Sri Lanka Ahungalla",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-ylko w TUI Aquapark Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4378,6 +4379,17 @@
    "seen_at": "2027-01-02T06:37+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "price": 10164,
+   "when": "07.01.2027 (16 dni), Warszawa · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
+  },
+  {
    "key": "2027-01-25-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 10165,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4559,16 +4571,6 @@
    "seen_at": "2027-01-02T03:27+00:00"
   },
   {
-   "key": "2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
-   "price": 10663,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "price": 10683,
    "when": "07.01.2027 (9 dni), Katowice · ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
@@ -4578,17 +4580,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "price": 10686,
-   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:22+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4611,6 +4602,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
    "limit": 3000,
    "seen_at": "2027-01-02T08:37+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
+   "price": 10863,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
@@ -4665,17 +4667,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "price": 11237,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
-   "limit": 3000,
-   "seen_at": "2027-01-01T06:12+00:00"
-  },
-  {
    "key": "2027-01-17-Warszawa-Chopina-44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
    "price": 11272,
    "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 44 opinie Kuredu Island Resort & Spa Malediwy Atol Lhaviyani",
@@ -4705,6 +4696,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:ie Wyspy Dziewicze, Saint Martin i Saint Kitts z La Romana - MSC OPERA-2027-02-13-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "price": 11437,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4981,16 +4983,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
-   "price": 13998,
-   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
-   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
    "price": 14153,
    "when": "26.01 – 03.02.2027 (6 nocy), Warszawa-Chopina · 1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
@@ -5011,6 +5003,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
    "limit": 3000,
    "seen_at": "2027-01-02T08:37+00:00"
+  },
+  {
+   "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
+   "price": 14198,
+   "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
+   "url": "https://www.tui.pl/wypoczynek/sri-lanka/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:27+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
@@ -5035,15 +5038,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-02T09:11+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
