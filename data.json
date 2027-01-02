@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T09:37+00:00",
+ "checked": "2027-01-02T09:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -29,7 +29,7 @@
   "Rainbow wycieczka Wycieczka: Meksyk meksyk": "10 ofert",
   "Itaka wycieczka Wycieczka: Dominikana dominikana": "12 ofert",
   "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Dominikana dominikana": "7 ofert",
+  "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
   "TUI wycieczka Wycieczka: Tajlandia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "10 ofert",
@@ -4357,17 +4357,6 @@
    "seen_at": "2027-01-02T06:37+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "price": 10164,
-   "when": "07.01.2027 (16 dni), Warszawa · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
    "key": "2027-01-25-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 10165,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · 5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4389,6 +4378,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Katowice-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "price": 10282,
+   "when": "07.01.2027 (9 dni), Katowice · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:42+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
    "price": 10333,
    "when": "14.01.2027 (11 dni), Warszawa · egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
@@ -4397,17 +4397,6 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "price": 10362,
-   "when": "09.01.2027 (17 dni), Warszawa ·  Jalsa Beach Hotel & SPA Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T03:27+00:00"
   },
   {
    "key": "2027-01-25-Warszawa-Chopina-ntral Saigon Citypoint Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4454,6 +4443,17 @@
    "seen_at": "2027-01-02T08:47+00:00"
   },
   {
+   "key": "2027-01-07-Katowice-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "price": 10482,
+   "when": "07.01.2027 (9 dni), Katowice · t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:42+00:00"
+  },
+  {
    "key": "Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
    "price": 10499,
    "when": "09.01 – 17.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino",
@@ -4483,6 +4483,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-st Minute! Wypoczynek • Tanzania: Zanzibar AHG Dream’s Bay Beach Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 10540,
+   "when": "09.01.2027 (17 dni), Warszawa ·  Jalsa Beach Hotel & SPA Coral Azur Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Coral Azur Beach Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:42+00:00"
   },
   {
    "key": "2027-01-20-Warszawa-Chopina-minute Bay Hotel Ho Chi Minh Wietnam Ho Chi Minh Ho Chi Minh",
@@ -4547,6 +4558,28 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 10686,
+   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:22+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "price": 10753,
+   "when": "07.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:42+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4665,6 +4698,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "price": 11402,
+   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:42+00:00"
+  },
+  {
    "key": "2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "price": 11437,
    "when": "17.01 – 29.01.2027 (11 nocy), Warszawa-Chopina · 3817 opinii The Eden Beruwala Sri Lanka Beruwala",
@@ -4683,17 +4727,6 @@
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Malediwy",
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
-   "price": 11714,
-   "when": "17.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
-   "url": "https://www.tui.pl/wypoczynek/malediwy/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "TUI wycieczka:w-malediwy:2027-01-17-Warszawa-Chopina-049 opinii Niva Kurumba Maldives Malediwy Północny Atol Male",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
   },
@@ -5005,15 +5038,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-02T09:11+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
