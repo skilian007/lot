@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T15:54+00:00",
+ "checked": "2027-01-02T15:57+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -12,11 +12,11 @@
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
   "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
+  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
-  "Rainbow Tanzania – Zanzibar zanzibar": "błąd: The read operation timed out",
+  "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
@@ -227,6 +227,17 @@
    "id": "Serwis:https://www.fly4free.pl/odwiedz-usa-od-1760-pln/",
    "limit": 3000,
    "seen_at": "2027-01-02T13:34+00:00"
+  },
+  {
+   "key": "2027-01",
+   "price": 1999,
+   "when": "05.01.2027 – 12.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-01",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:42+00:00"
   },
   {
    "key": "https://www.fly4free.pl/loty-na-seszele-od-2319-pln/",
@@ -590,6 +601,16 @@
    "seen_at": "2027-01-02T12:42+00:00"
   },
   {
+   "key": "2027-03",
+   "price": 3959,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-03",
+   "limit": 3000
+  },
+  {
    "key": "Katowice-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Katowice",
@@ -657,6 +678,16 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4046,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -910,6 +941,26 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01",
+   "price": 4199,
+   "when": "27.01.2027 – 03.02.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4249,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-02",
+   "limit": 3000
   },
   {
    "key": "Warszawa-Okęcie-2027-01-07-2027-01-15",
@@ -1240,6 +1291,26 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
+   "key": "2027-03",
+   "price": 4599,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-06",
+   "price": 4621,
+   "when": "najtaniej w: cze 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-06",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-05-Katowice- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
    "price": 4621,
    "when": "05.01.2027 (9 dni), Katowice ·  z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
@@ -1249,6 +1320,26 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice- z Afryką, Sarova Whitesands Beach Resort & SPA 4 noce + objazd 3 noce",
    "limit": 3000,
    "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-10",
+   "price": 4664,
+   "when": "najtaniej w: paź 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-10",
+   "limit": 3000
+  },
+  {
+   "key": "2027-09",
+   "price": 4685,
+   "when": "najtaniej w: wrz 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-09",
+   "limit": 3000
   },
   {
    "key": "2027-01-05-Katowice-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
@@ -1271,6 +1362,26 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-07",
+   "price": 4793,
+   "when": "najtaniej w: lip 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-07",
+   "limit": 3000
+  },
+  {
+   "key": "2027-08",
+   "price": 4793,
+   "when": "najtaniej w: sie 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-08",
+   "limit": 3000
   },
   {
    "key": "Zanzibar Blackstone Beach Resort-2027-01-6-Poznań",
@@ -1306,17 +1417,6 @@
    "seen_at": "2027-01-02T14:27+00:00"
   },
   {
-   "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "price": 4838,
-   "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:27+00:00"
-  },
-  {
    "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
    "price": 4838,
    "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
@@ -1324,6 +1424,17 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "price": 4838,
+   "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
    "limit": 3000,
    "seen_at": "2027-01-02T14:27+00:00"
   },
@@ -3219,15 +3330,15 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-08-Katowice-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "key": "2027-01-08-Katowice-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "price": 7636,
-   "when": "08.01.2027 (9 dni), Katowice · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "when": "08.01.2027 (9 dni), Katowice · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "url": "https://r.pl/tajlandia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T15:54+00:00"
+   "seen_at": "2027-01-02T14:27+00:00"
   },
   {
    "key": "2027-01-07-Katowice- • Meksyk: Puerto Vallarta - Riviera Nayarit Tropicana Puerto Vallarta",
@@ -4014,17 +4125,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "price": 8933,
-   "when": "08.01.2027 (16 dni), Poznań · tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:34+00:00"
-  },
-  {
    "key": "2027-01-27-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
    "price": 8951,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -4111,6 +4211,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "price": 9115,
+   "when": "08.01.2027 (16 dni), Poznań · gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-gkok - Ayutthaya Baśniowa Tajlandia Siam Bayview (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:57+00:00"
   },
   {
    "key": "2027-01-07-Poznań-chodnia Sri Lanka Esencja Cejlonu Pandanus Beach (w cenie) zmień hotel",
@@ -4454,26 +4565,15 @@
    "seen_at": "2027-01-02T14:04+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
-   "price": 10753,
-   "when": "07.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "key": "2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
+   "price": 10683,
+   "when": "07.01.2027 (9 dni), Katowice · ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "url": "https://r.pl/dominikana/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "price": 10766,
-   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:54+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4579,6 +4679,17 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
+   "price": 11618,
+   "when": "07.01.2027 (16 dni), Warszawa · etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:57+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
