@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T08:24+00:00",
+ "checked": "2027-01-02T08:27+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "5 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -37,7 +37,7 @@
   "TUI wycieczka Wycieczka: Kenia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Kenia kenia": "10 ofert",
   "TUI wycieczka Wycieczka: Wietnam oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Wietnam wietnam": "9 ofert",
+  "Rainbow wycieczka Wycieczka: Wietnam wietnam": "10 ofert",
   "TUI wycieczka Wycieczka: Sri Lanka oferty-last-minute": "10 ofert",
   "Rainbow wycieczka Wycieczka: Sri Lanka sri-lanka": "10 ofert",
   "TUI wycieczka Wycieczka: Malediwy oferty-last-minute": "20 ofert",
@@ -246,17 +246,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 2849,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
-   "limit": 3000,
-   "seen_at": "2027-01-02T01:07+00:00"
-  },
-  {
    "key": "2027-04-07-2027-04-17",
    "price": 2884,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNPUkQaIBIKMjAyNy0wNC0xNygAagcIARIDT1JEcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -362,15 +351,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-10-2027-01-18",
+   "key": "2027-01",
    "price": 3499,
    "when": "10.01.2027 – 18.01.2027, Poznań",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01-10-2027-01-18",
+   "id": "Rainbow:phuquoc:2027-01",
    "limit": 3000,
-   "seen_at": "2027-01-02T08:24+00:00"
+   "seen_at": "2027-01-02T08:27+00:00"
   },
   {
    "key": "2027-02",
@@ -5017,15 +5006,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
@@ -5134,6 +5123,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "price": 21247,
+   "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T08:27+00:00"
   }
  ]
 }
