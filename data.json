@@ -1,12 +1,12 @@
 {
- "checked": "2027-01-02T11:07+00:00",
+ "checked": "2027-01-02T11:11+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
   "Rainbow Tajlandia – Phuket phuket": "3 ofert",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
-  "Rainbow Malezja – Penang penang": "3 ofert",
+  "Rainbow Malezja – Penang penang": "4 ofert",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "5 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -32,7 +32,7 @@
   "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
   "TUI wycieczka Wycieczka: Tajlandia oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "10 ofert",
+  "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "7 ofert",
   "Itaka wycieczka Wycieczka: Wyspy Zielonego Przylądka wyspy-zielonego-przyladka": "7 ofert",
   "TUI wycieczka Wycieczka: Kenia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Kenia kenia": "10 ofert",
@@ -217,7 +217,7 @@
   {
    "key": "2027-01",
    "price": 2549,
-   "when": "04.01.2027 – 11.01.2027, Katowice",
+   "when": "najtaniej w: sty 2027",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
@@ -313,13 +313,24 @@
   {
    "key": "2027-01",
    "price": 3199,
-   "when": "06.01.2027 – 14.01.2027, Warszawa Chopin",
+   "when": "najtaniej w: sty 2027",
    "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Malezja – Penang",
    "id": "Rainbow:penang:2027-01",
    "limit": 4000,
    "seen_at": "2027-01-01T20:02+00:00"
+  },
+  {
+   "key": "2027-01-06-2027-01-14",
+   "price": 3249,
+   "when": "06.01.2027 – 14.01.2027, Warszawa Chopin",
+   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Malezja – Penang",
+   "id": "Rainbow:penang:2027-01-06-2027-01-14",
+   "limit": 4000,
+   "seen_at": "2027-01-02T11:11+00:00"
   },
   {
    "key": "2027-03",
@@ -362,6 +373,17 @@
    "id": "Rainbow:colombo:2027-02",
    "limit": 3000,
    "seen_at": "2027-01-02T10:52+00:00"
+  },
+  {
+   "key": "2027-01-10-2027-01-18",
+   "price": 3499,
+   "when": "10.01.2027 – 18.01.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Wietnam – Phu Quoc",
+   "id": "Rainbow:phuquoc:2027-01-10-2027-01-18",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:11+00:00"
   },
   {
    "key": "2027-02",
@@ -1486,17 +1508,6 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
-   "price": 5233,
-   "when": "05.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:10+00:00"
-  },
-  {
    "key": "2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
    "price": 5243,
    "when": "27.01 – 04.02.2027 (7 nocy), Wrocław · 1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
@@ -1506,6 +1517,17 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
    "limit": 3000,
    "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "price": 5251,
+   "when": "05.01.2027 (9 dni), Warszawa · e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-e! Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:11+00:00"
   },
   {
    "key": "2027-01-12-Katowice-1206 opinii Turtle Bay Beach Club Kenia",
@@ -1704,17 +1726,6 @@
    "dest": "Wycieczka: inne dalekie kierunki",
    "id": "Itaka wycieczka:w-egzotyka:Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 5665,
-   "when": "07.01.2027 (9 dni), Warszawa · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:07+00:00"
   },
   {
    "key": "Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Poznań",
@@ -2449,17 +2460,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "price": 6079,
-   "when": "07.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:07+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
    "price": 6100,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
@@ -2855,6 +2855,17 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 6837,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:11+00:00"
+  },
+  {
    "key": "Tajlandia , Krabi Chada Lanta Beach Resort-2027-01-10-Warszawa-Okęcie",
    "price": 6899,
    "when": "10.01 – 18.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Krabi Chada Lanta Beach Resort",
@@ -2874,17 +2885,6 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-02T06:52+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 6968,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
@@ -3401,17 +3401,6 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 7897,
-   "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:07+00:00"
   },
   {
    "key": "Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
@@ -4153,17 +4142,6 @@
    "seen_at": "2027-01-02T06:32+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9234,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:04+00:00"
-  },
-  {
    "key": "2027-01-19-Kraków-187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
    "price": 9279,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
@@ -4270,6 +4248,17 @@
    "id": "Itaka wycieczka:w-dominikana:Punta Cana Hotel Caribe Deluxe Princess-2027-01-6-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2027-01-02T09:22+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 9532,
+   "when": "07.01.2027 (16 dni), Warszawa · ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:11+00:00"
   },
   {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -5049,15 +5038,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-02T09:11+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
