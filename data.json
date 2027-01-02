@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T10:10+00:00",
+ "checked": "2027-01-02T10:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -16,10 +16,10 @@
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
-  "Rainbow Tanzania – Zanzibar zanzibar": "błąd: The read operation timed out",
+  "Rainbow Tanzania – Zanzibar zanzibar": "3 ofert",
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
-  "Rainbow Malediwy male": "błąd: The read operation timed out",
-  "Rainbow Sri Lanka – Colombo colombo": "błąd: The read operation timed out",
+  "Rainbow Malediwy male": "brak lotów w sprzedaży",
+  "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
   "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
@@ -323,6 +323,16 @@
    "seen_at": "2027-01-01T20:02+00:00"
   },
   {
+   "key": "2027-03",
+   "price": 3299,
+   "when": "21.03.2027 – 02.04.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-03",
+   "limit": 3000
+  },
+  {
    "key": "2027-04-30-2027-05-14",
    "price": 3316,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTMwKABqBwgBEgNXQVdyBwgBEgNZWVoaIBIKMjAyNy0wNS0xNCgAagcIARIDWVlacgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -332,6 +342,16 @@
    "id": "Google:kanada:2027-04-30-2027-05-14",
    "limit": 3000,
    "seen_at": "2027-01-02T00:02+00:00"
+  },
+  {
+   "key": "2027-02",
+   "price": 3449,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-02",
+   "limit": 3000
   },
   {
    "key": "Wrocław-2027-01-04-2027-01-11",
@@ -626,6 +646,16 @@
    "limit": 3000
   },
   {
+   "key": "2027-01",
+   "price": 3999,
+   "when": "najtaniej w: sty 2027",
+   "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Sri Lanka – Colombo",
+   "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "2027-02",
    "price": 4046,
    "when": "najtaniej w: lut 2027",
@@ -874,6 +904,26 @@
    "source": "Itaka",
    "dest": "Kenia – Mombasa",
    "id": "Itaka:mombasa:Wrocław-2027-02-22-2027-03-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 4199,
+   "when": "27.01.2027 – 03.02.2027, Poznań",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4249,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-02",
    "limit": 3000
   },
   {
@@ -1192,6 +1242,16 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Bestseller Wypoczynek • Kenia: Malindi Diamonds Malindi",
    "limit": 3000,
    "seen_at": "2027-01-02T08:42+00:00"
+  },
+  {
+   "key": "2027-03",
+   "price": 4599,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/tanzania/zanzibar?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Tanzania – Zanzibar",
+   "id": "Rainbow:zanzibar:2027-03",
+   "limit": 3000
   },
   {
    "key": "Zanzibar Blackstone Beach Resort-2027-01-6-Gdańsk",
@@ -4511,6 +4571,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 10686,
+   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:22+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
    "price": 10793,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4636,17 +4707,6 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "price": 11538,
-   "when": "07.01.2027 (16 dni), Warszawa · etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:10+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
