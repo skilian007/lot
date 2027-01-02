@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T15:42+00:00",
+ "checked": "2027-01-02T15:47+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1415,17 +1415,6 @@
    "seen_at": "2027-01-02T14:27+00:00"
   },
   {
-   "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "price": 4838,
-   "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:27+00:00"
-  },
-  {
    "key": "2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
    "price": 4838,
    "when": "05.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
@@ -1433,6 +1422,17 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Kenia",
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-Last Minute! Wypoczynek • Kenia: Diani Beach Papillon Lagoon Reef",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:27+00:00"
+  },
+  {
+   "key": "2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "price": 4838,
+   "when": "05.01.2027 (9 dni), Katowice · óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-óły Last Minute! Wypoczynek • Kenia: Mombasa Bamburi SEVERIN SEA LODGE",
    "limit": 3000,
    "seen_at": "2027-01-02T14:27+00:00"
   },
@@ -2689,15 +2689,26 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
-   "price": 6523,
-   "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "key": "2027-01-08-Katowice-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "price": 6423,
+   "when": "08.01.2027 (9 dni), Katowice · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
    "url": "https://r.pl/tajlandia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
    "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
+   "seen_at": "2027-01-02T14:04+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "price": 6529,
+   "when": "07.01.2027 (12 dni), Poznań · ! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-70 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
@@ -3036,17 +3047,6 @@
    "seen_at": "2027-01-02T14:08+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "price": 7194,
-   "when": "05.01.2027 (9 dni), Warszawa · nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
    "price": 7199,
    "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · Zanzibar Hotel Sultan Sands Island Resort",
@@ -3066,17 +3066,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T14:05+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-ia Sri Lanka Harce na Lance Koggala Beach Resort (w cenie) zmień hotel",
-   "price": 7294,
-   "when": "07.01.2027 (12 dni), Poznań · ia Sri Lanka Harce na Lance Koggala Beach Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-ia Sri Lanka Harce na Lance Koggala Beach Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
   },
   {
    "key": "2027-03",
@@ -3425,17 +3414,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-, Gwatemala i Belize) Imperial Laguna by Faranda (w cenie) zmień hotel",
-   "price": 7864,
-   "when": "03.01.2027 (16 dni), Warszawa · , Gwatemala i Belize) Imperial Laguna by Faranda (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-, Gwatemala i Belize) Imperial Laguna by Faranda (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:42+00:00"
-  },
-  {
    "key": "Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
    "price": 7879,
    "when": "15.03 – 23.03.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Pattaya Sea Sand Sun Resort and Villas",
@@ -3489,15 +3467,15 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
-   "price": 7954,
-   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "key": "2027-01-08-Katowice-ne oblicze Tajlandii light M Social Hotel Phuket (w cenie) zmień hotel",
+   "price": 7936,
+   "when": "08.01.2027 (9 dni), Katowice · ne oblicze Tajlandii light M Social Hotel Phuket (w cenie) zmień hotel",
    "url": "https://r.pl/tajlandia/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-ne oblicze Tajlandii light M Social Hotel Phuket (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
+   "seen_at": "2027-01-02T15:47+00:00"
   },
   {
    "key": "2027-01-08-Poznań-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
@@ -3870,6 +3848,17 @@
    "seen_at": "2027-01-02T11:37+00:00"
   },
   {
+   "key": "2027-01-07-Poznań-hodnia Sri Lanka Harce na Lance Sheraton Kosgoda (w cenie) zmień hotel",
+   "price": 8428,
+   "when": "07.01.2027 (12 dni), Poznań · hodnia Sri Lanka Harce na Lance Sheraton Kosgoda (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-hodnia Sri Lanka Harce na Lance Sheraton Kosgoda (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
+  },
+  {
    "key": "2027-01-27-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8491,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4111,6 +4100,17 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "price": 8905,
+   "when": "07.01.2027 (16 dni), Warszawa · od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
+  },
+  {
    "key": "2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "price": 8919,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
@@ -4120,6 +4120,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "price": 8933,
+   "when": "08.01.2027 (16 dni), Poznań · tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-tthaya Baśniowa Tajlandia Bayphere Hotel Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:34+00:00"
   },
   {
    "key": "2027-01-27-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -4489,6 +4500,28 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
+   "key": "2027-01-07-Poznań-kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "price": 10405,
+   "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
+  },
+  {
+   "key": "2027-01-07-Poznań-kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "price": 10405,
+   "when": "07.01.2027 (12 dni), Poznań · kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/malediwy/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Malediwy",
+   "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań-kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
+  },
+  {
    "key": "2027-03-14-Warszawa-azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
    "price": 10436,
    "when": "14.03.2027 (17 dni), Warszawa · azd • Chiny: Hainan - Pekin Chiny - od Wielkiego Muru po palmy Hajnanu",
@@ -4518,28 +4551,6 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:Dominikana z Miami - MSC Meraviglia-2027-02-11-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-07-Poznań- z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "price": 10500,
-   "when": "07.01.2027 (12 dni), Poznań ·  z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań- z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "price": 10500,
-   "when": "07.01.2027 (12 dni), Poznań ·  z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "url": "https://r.pl/malediwy/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Malediwy",
-   "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Poznań- z wypoczynkiem na Malediwach Hotel 78 Guraidhoo (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
   },
   {
    "key": "2027-01-20-Poznań-st Minute! Wypoczynek • Tanzania: Zanzibar AHG Dream’s Bay Beach Hotel",
@@ -4744,6 +4755,17 @@
    "seen_at": "2027-01-02T14:08+00:00"
   },
   {
+   "key": "2027-01-07-Poznań-Degrees Luxury Boutique Hotel Hotel 78 Guraidhoo (w cenie) zmień hotel",
+   "price": 11805,
+   "when": "07.01.2027 (12 dni), Poznań · Degrees Luxury Boutique Hotel Hotel 78 Guraidhoo (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-Degrees Luxury Boutique Hotel Hotel 78 Guraidhoo (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
+  },
+  {
    "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
    "price": 11822,
    "when": "06.01.2027 (17 dni), Warszawa · Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
@@ -4852,6 +4874,17 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
    "limit": 3000,
    "seen_at": "2027-01-02T14:04+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "price": 12686,
+   "when": "03.01.2027 (16 dni), Warszawa · (Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-(Meksyk, Gwatemala i Belize) Occidental Tucancun (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
   },
   {
    "key": "2027-01-11-Warszawa-Chopina-ort & Spa Maldives Dla dorosłych Malediwy Północny Atol Male",
@@ -4974,6 +5007,17 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
+   "key": "2027-01-08-Katowice-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "price": 13337,
+   "when": "08.01.2027 (9 dni), Katowice · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
+   "limit": 3000,
+   "seen_at": "2027-01-02T14:08+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
    "price": 13641,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1203 opinie Brennia Kottefaru Malediwy Atol Raa",
@@ -4983,6 +5027,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina-1203 opinie Brennia Kottefaru Malediwy Atol Raa",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań-gkok i perły Morza Andamańskiego COMO Point Yamu (w cenie) zmień hotel",
+   "price": 14185,
+   "when": "08.01.2027 (16 dni), Poznań · gkok i perły Morza Andamańskiego COMO Point Yamu (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-gkok i perły Morza Andamańskiego COMO Point Yamu (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:47+00:00"
   },
   {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -5027,17 +5082,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "price": 14857,
-   "when": "05.01.2027 (9 dni), Warszawa · poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
   },
   {
    "key": "2027-01-08-Poznań-, Wietnam Wielka azjatycka przygoda Siam Bayview (w cenie) zmień hotel",
@@ -5124,50 +5168,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T15:07+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 18986,
-   "when": "07.01.2027 (16 dni), Warszawa · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:07+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-s Luxury Boutique Hotel Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "price": 19449,
-   "when": "07.01.2027 (12 dni), Poznań · s Luxury Boutique Hotel Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-s Luxury Boutique Hotel Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "price": 19807,
-   "when": "05.01.2027 (9 dni), Warszawa · Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-Szczegóły Last Minute! Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
-   "key": "2027-01-07-Poznań-x.Earl’s Reef Beruwala) Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "price": 20549,
-   "when": "07.01.2027 (12 dni), Poznań · x.Earl’s Reef Beruwala) Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-x.Earl’s Reef Beruwala) Maldives Resort Kuda Rah (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
