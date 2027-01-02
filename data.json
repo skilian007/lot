@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T10:57+00:00",
+ "checked": "2027-01-02T11:04+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -10,9 +10,9 @@
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
-  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
+  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "błąd: The read operation timed out",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
+  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
@@ -20,7 +20,7 @@
   "Itaka Tanzania – Zanzibar zanzibar": "20 ofert",
   "Rainbow Malediwy male": "brak lotów w sprzedaży",
   "Rainbow Sri Lanka – Colombo colombo": "3 ofert",
-  "Rainbow Wietnam – Phu Quoc phu-quoc": "5 ofert",
+  "Rainbow Wietnam – Phu Quoc phu-quoc": "4 ofert",
   "Itaka wycieczka Wycieczka: Zanzibar zanzibar": "14 ofert",
   "TUI wycieczka Wycieczka: Zanzibar oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Zanzibar zanzibar": "10 ofert",
@@ -215,15 +215,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-04-2027-01-11",
+   "key": "2027-01",
    "price": 2549,
    "when": "04.01.2027 – 11.01.2027, Katowice",
    "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
    "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01-04-2027-01-11",
+   "id": "Rainbow:phuquoc:2027-01",
    "limit": 3000,
-   "seen_at": "2027-01-02T10:57+00:00"
+   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-04-30-2027-05-14",
@@ -248,16 +248,6 @@
    "seen_at": "2027-01-01T00:03+00:00"
   },
   {
-   "key": "2027-01",
-   "price": 2799,
-   "when": "07.01.2027 – 14.01.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Puerto Vallarta",
-   "id": "Rainbow:vallarta:2027-01",
-   "limit": 3000
-  },
-  {
    "key": "2027-04-07-2027-04-17",
    "price": 2884,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNPUkQaIBIKMjAyNy0wNC0xNygAagcIARIDT1JEcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -269,26 +259,6 @@
    "seen_at": "2027-01-01T00:03+00:00"
   },
   {
-   "key": "2027-03",
-   "price": 2999,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Puerto Vallarta",
-   "id": "Rainbow:vallarta:2027-03",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 2999,
-   "when": "06.01.2027 – 13.01.2027, Gdańsk",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-01",
-   "limit": 3000
-  },
-  {
    "key": "https://www.lastminuter.pl/okazje/174998,wypoczynek-bezposrednio-nad-oceanem-kenia-4-hotel-z-all-inclusive-za-3999-zl",
    "price": 2999,
    "hint": 0,
@@ -298,16 +268,6 @@
    "source": "Serwis",
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174998,wypoczynek-bezposrednio-nad-oceanem-kenia-4-hotel-z-all-inclusive-za-3999-zl",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 3099,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Meksyk – Puerto Vallarta",
-   "id": "Rainbow:vallarta:2027-02",
    "limit": 3000
   },
   {
@@ -362,17 +322,6 @@
    "id": "Rainbow:colombo:2027-02",
    "limit": 3000,
    "seen_at": "2027-01-02T10:52+00:00"
-  },
-  {
-   "key": "2027-01",
-   "price": 3499,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Wietnam – Phu Quoc",
-   "id": "Rainbow:phuquoc:2027-01",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:27+00:00"
   },
   {
    "key": "2027-02",
@@ -566,16 +515,6 @@
    "limit": 2600
   },
   {
-   "key": "2027-03",
-   "price": 3959,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-03",
-   "limit": 3000
-  },
-  {
    "key": "Gdańsk-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Gdańsk",
@@ -653,16 +592,6 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
-   "limit": 3000
-  },
-  {
-   "key": "2027-02",
-   "price": 4046,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -1189,17 +1118,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "price": 4302,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:52+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "price": 4380,
    "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
@@ -1209,6 +1127,17 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T08:42+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "price": 4453,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-01-26-Warszawa-Chopina-92 opinie Baobab Sea Lodge Kenia",
@@ -1264,36 +1193,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-06",
-   "price": 4621,
-   "when": "najtaniej w: cze 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-06",
-   "limit": 3000
-  },
-  {
-   "key": "2027-10",
-   "price": 4664,
-   "when": "najtaniej w: paź 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-10",
-   "limit": 3000
-  },
-  {
-   "key": "2027-09",
-   "price": 4685,
-   "when": "najtaniej w: wrz 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-09",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "price": 4780,
    "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -1314,26 +1213,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-07",
-   "price": 4793,
-   "when": "najtaniej w: lip 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-07",
-   "limit": 3000
-  },
-  {
-   "key": "2027-08",
-   "price": 4793,
-   "when": "najtaniej w: sie 2027",
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Kenia – Mombasa",
-   "id": "Rainbow:mombasa:2027-08",
-   "limit": 3000
   },
   {
    "key": "2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
@@ -1996,6 +1875,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-10-Katowice-ast Minute! Wypoczynek • Wietnam: Phu Quoc Vinholidays Fiesta Phu Quoc",
+   "price": 5927,
+   "when": "10.01.2027 (9 dni), Katowice · ast Minute! Wypoczynek • Wietnam: Phu Quoc Vinholidays Fiesta Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-ast Minute! Wypoczynek • Wietnam: Phu Quoc Vinholidays Fiesta Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
+  },
+  {
    "key": "2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
    "price": 5937,
    "when": "06.01.2027 (9 dni), Poznań ·  Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
@@ -2460,17 +2350,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Katowice-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "price": 6157,
-   "when": "10.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-st Minute! Wypoczynek • Wietnam: Phu Quoc Soul Boutique Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:02+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
    "price": 6164,
    "when": "07.01.2027 (12 dni), Katowice · ! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
@@ -2633,17 +2512,6 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
-   "key": "2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
-   "price": 6398,
-   "when": "10.01.2027 (9 dni), Katowice · Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Aquasun Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:02+00:00"
-  },
-  {
    "key": "Zanzibar-2027-01-13-Gdańsk",
    "price": 6399,
    "when": "13.01 – 21.01.2027 (8 dni), Gdańsk · Zanzibar",
@@ -2735,17 +2603,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 6560,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:52+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-70 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
@@ -2907,6 +2764,17 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-02T06:52+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 6968,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
@@ -3145,17 +3013,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "price": 7426,
-   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:02+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
    "price": 7429,
    "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
@@ -3305,6 +3162,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-26-Wrocław-762 opinie Dos Playas Faranda Meksyk Półwysep Jukatan Cancun",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "price": 7632,
+   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-a Villas & Suites Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -4109,6 +3977,17 @@
    "seen_at": "2027-01-02T05:42+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 9092,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
+  },
+  {
    "key": "2027-01-13-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
    "price": 9101,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -4164,6 +4043,17 @@
    "seen_at": "2027-01-02T06:32+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "price": 9234,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
    "price": 9279,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · 187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
@@ -4173,17 +4063,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
    "limit": 3000,
    "seen_at": "2027-01-02T04:32+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 9296,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:22+00:00"
   },
   {
    "key": "2027-01-16-Gdańsk-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
@@ -4315,6 +4194,17 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "price": 9909,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
+  },
+  {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
    "price": 9991,
    "when": "20.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4355,17 +4245,6 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
    "limit": 3000,
    "seen_at": "2027-01-02T09:37+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "price": 10139,
-   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:52+00:00"
   },
   {
    "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
@@ -4884,6 +4763,17 @@
    "seen_at": "2027-01-02T03:27+00:00"
   },
   {
+   "key": "2027-01-09-Katowice- azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
+   "price": 13143,
+   "when": "09.01.2027 (16 dni), Katowice ·  azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice- azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:04+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
    "price": 13158,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 4141 opinii NH Collection Maldives Havodda Resort Malediwy",
@@ -5049,15 +4939,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-02T09:11+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
@@ -5131,17 +5021,6 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
    "id": "Rainbow wycieczka:w-wietnam:2027-01-04-Katowice-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-02T10:57+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 18886,
-   "when": "07.01.2027 (16 dni), Warszawa · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T10:57+00:00"
   },
