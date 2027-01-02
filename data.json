@@ -1,12 +1,12 @@
 {
- "checked": "2027-01-02T18:07+00:00",
+ "checked": "2027-01-02T18:13+00:00",
  "status": {
-  "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
+  "Rainbow Tajlandia – Bangkok bangkok": "błąd: The read operation timed out",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
-  "Rainbow Tajlandia – Phuket phuket": "3 ofert",
+  "Rainbow Tajlandia – Phuket phuket": "błąd: nie znaleziono cen",
   "Itaka Tajlandia – Phuket phuket": "12 ofert",
   "Itaka Tajlandia – Krabi krabi": "10 ofert",
-  "Rainbow Malezja – Penang penang": "3 ofert",
+  "Rainbow Malezja – Penang penang": "brak lotów w sprzedaży",
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
@@ -51,7 +51,9 @@
   "Serwis pepper.pl": "4 pasujących",
   "Serwis lastminuter.pl": "1 pasujących"
  },
- "diag": {},
+ "diag": {
+  "Rainbow Tajlandia – Phuket phuket": "html=251055 tekst=3597 | Loty na Phuket od 4899 zł | Bilety czarterowe ▷ Rainbow | R.pl Przejdź do treści ... Bilety czarterowe Tajlandia Phuket Loty na Phuket Brak wystarczającej liczby miejsc Zmień konfigurację, aby zobaczyć dostępne oferty Aktualnie liczba dostępnych foteli na wybrane przeloty jest mniejsza niż wskazana w zapytaniu. Zmień liczbę uczestników lub wybierz inny termin. Zmień Zobacz wycieczki Oprócz lotów czarterowych organizujemy kompleksowe wakacje - od wczasów w hotelach przy najpiękniejszych plażach świata (z różnymi formami wyżywienia, w tym All Inclusive), po wycieczki objazdowe z trasami łączącymi popularne atrakcje i nieznane skarby. Wybierając wyjazd z Rainbow, możesz liczyć nie tylko na wygo"
+ },
  "offers": [
   {
    "key": "https://www.fly4free.pl/usa-i-izrael-znow-atakuja-iran-samolot-lot-zawrocil-do-warszawy-sa-odwolane-loty-z-polski-sa-wybuchy-w-dubaju/",
@@ -378,16 +380,6 @@
   {
    "key": "2027-02",
    "price": 3599,
-   "when": "26.02.2027 – 06.03.2027, Poznań",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-02",
-   "limit": 2600
-  },
-  {
-   "key": "2027-02",
-   "price": 3599,
    "when": "najtaniej w: lut 2027",
    "url": "https://r.pl/bilety-czarterowe/sri-lanka/colombo?wiek=1996-12-31&oneWay=false",
    "source": "Rainbow",
@@ -406,17 +398,6 @@
    "id": "Rainbow wycieczka:w-kenia:2027-01-05-Katowice-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T16:57+00:00"
-  },
-  {
-   "key": "2027-01",
-   "price": 3699,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-02T00:02+00:00"
   },
   {
    "key": "Katowice-2027-02-25-2027-03-04",
@@ -577,27 +558,6 @@
    "dest": "Wietnam – Phu Quoc",
    "id": "Rainbow:phuquoc:2027-03",
    "limit": 3000
-  },
-  {
-   "key": "2027-03",
-   "price": 3949,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Bangkok",
-   "id": "Rainbow:bangkok:2027-03",
-   "limit": 2600
-  },
-  {
-   "key": "2027-01",
-   "price": 3949,
-   "when": "13.01.2027 – 21.01.2027, Warszawa Chopin",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-01",
-   "limit": 4000,
-   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-03",
@@ -1438,16 +1398,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-03",
-   "price": 4899,
-   "when": "12.03.2027 – 20.03.2027, Katowice",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-03",
-   "limit": 2600
-  },
-  {
    "key": "2027-01-06-Poznań-ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
    "price": 4986,
    "when": "06.01.2027 (9 dni), Poznań · ute! Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
@@ -1611,36 +1561,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-1678 opinii Diani Sea Resort Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-02",
-   "limit": 2600
-  },
-  {
-   "key": "2027-02",
-   "price": 5499,
-   "when": "najtaniej w: lut 2027",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-02",
-   "limit": 4000
-  },
-  {
-   "key": "2027-03",
-   "price": 5499,
-   "when": "najtaniej w: mar 2027",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-03",
-   "limit": 4000
   },
   {
    "key": "2027-01-13-Wrocław-7 opinii Nest Style Zanzibar Tylko w TUI Zanzibar Makunduchi",
@@ -1980,17 +1900,6 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Salinas Sea-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
-  },
-  {
-   "key": "2027-01",
-   "price": 5949,
-   "when": "najtaniej w: sty 2027",
-   "url": "https://r.pl/bilety-czarterowe/tajlandia/phuket?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Tajlandia – Phuket",
-   "id": "Rainbow:phuket:2027-01",
-   "limit": 2600,
-   "seen_at": "2027-01-02T18:03+00:00"
   },
   {
    "key": "2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
