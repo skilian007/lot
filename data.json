@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T12:37+00:00",
+ "checked": "2027-01-02T12:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -300,17 +300,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01",
-   "price": 3249,
-   "when": "06.01.2027 – 14.01.2027, Warszawa Chopin",
-   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
-   "source": "Rainbow",
-   "dest": "Malezja – Penang",
-   "id": "Rainbow:penang:2027-01",
-   "limit": 4000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-03",
    "price": 3299,
    "when": "21.03.2027 – 02.04.2027, Poznań",
@@ -553,6 +542,17 @@
    "dest": "Tajlandia – Bangkok",
    "id": "Rainbow:bangkok:2027-03",
    "limit": 2600
+  },
+  {
+   "key": "2027-01",
+   "price": 3949,
+   "when": "13.01.2027 – 21.01.2027, Warszawa Chopin",
+   "url": "https://r.pl/bilety-czarterowe/malezja/penang?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Malezja – Penang",
+   "id": "Rainbow:penang:2027-01",
+   "limit": 4000,
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-03",
@@ -1391,17 +1391,6 @@
    "seen_at": "2027-01-01T07:42+00:00"
   },
   {
-   "key": "2027-01-06-Poznań-ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "price": 4836,
-   "when": "06.01.2027 (9 dni), Poznań · ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-rs Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
    "price": 4851,
    "when": "05.01.2027 (9 dni), Warszawa · rs Wypoczynek • Kenia: Diani Beach Jacaranda Indian Ocean Beach Resort",
@@ -1462,6 +1451,17 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Hotel Oasis Atlantico Belorizonte-2027-01-11-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-06-Wrocław-ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "price": 5028,
+   "when": "06.01.2027 (9 dni), Wrocław · ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Wrocław-ours Wypoczynek • Tanzania: Zanzibar AHG Hisia Nungwi Experience Hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-01-12-Katowice-609 opinii Severin Sea Lodge Kenia Bamburi Beach",
@@ -3113,17 +3113,6 @@
    "seen_at": "2027-01-02T12:22+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 7338,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:26+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-appy Hours Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
    "price": 7369,
    "when": "07.01.2027 (12 dni), Katowice · appy Hours Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
@@ -3154,17 +3143,6 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-4841 opinii Baobab Beach Resort & Spa Kenia Diani Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "price": 7433,
-   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:13+00:00"
   },
   {
    "key": "Zanzibar Hotel Bluebay Beach Resort & Spa-2027-03-7-Warszawa-Okęcie",
@@ -3296,6 +3274,17 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "price": 7654,
+   "when": "05.01.2027 (9 dni), Warszawa · ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-ieznane oblicze Tajlandii light Pamookkoo Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice- • Meksyk: Puerto Vallarta - Riviera Nayarit Tropicana Puerto Vallarta",
    "price": 7661,
    "when": "07.01.2027 (9 dni), Katowice ·  • Meksyk: Puerto Vallarta - Riviera Nayarit Tropicana Puerto Vallarta",
@@ -3326,6 +3315,17 @@
    "dest": "Wycieczka: Zanzibar",
    "id": "Itaka wycieczka:w-zanzibar:Zanzibar-2027-03-10-Poznań",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-06-Wrocław- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 7728,
+   "when": "06.01.2027 (9 dni), Wrocław ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Wrocław- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-01-13-Kraków-2 opinie Garden Plaza Saigon Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3747,17 +3747,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "price": 8337,
-   "when": "06.01.2027 (9 dni), Poznań · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-27-Katowice- Spa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8362,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice ·  Spa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -3855,6 +3844,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
+  },
+  {
+   "key": "2027-01-06-Wrocław-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "price": 8528,
+   "when": "06.01.2027 (9 dni), Wrocław · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Wrocław-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-01-27-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4197,17 +4197,6 @@
    "seen_at": "2027-01-02T06:32+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "price": 9232,
-   "when": "07.01.2027 (16 dni), Warszawa · ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:37+00:00"
-  },
-  {
    "key": "2027-01-19-Wrocław-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
    "price": 9279,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
@@ -4294,6 +4283,17 @@
    "seen_at": "2027-01-02T09:22+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa- Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 9534,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Vietnam z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:34+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "price": 9563,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4313,17 +4313,6 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
    "limit": 3000,
    "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9689,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:07+00:00"
   },
   {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4709,6 +4698,17 @@
    "seen_at": "2027-01-02T12:03+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 11919,
+   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
+  },
+  {
    "key": "2027-01-21-Warszawa-Chopina-pinii Cinnamon Dhonveli Maldives Malediwy Północny Atol Male",
    "price": 11930,
    "when": "21.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · pinii Cinnamon Dhonveli Maldives Malediwy Północny Atol Male",
@@ -4775,15 +4775,15 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-09-Katowice-ża, Wietnam Wielka azjatycka przygoda NH Hua Hin (w cenie) zmień hotel",
-   "price": 12373,
-   "when": "09.01.2027 (16 dni), Katowice · ża, Wietnam Wielka azjatycka przygoda NH Hua Hin (w cenie) zmień hotel",
+   "key": "2027-01-09-Katowice-, Wietnam Wielka azjatycka przygoda Siam Bayview (w cenie) zmień hotel",
+   "price": 12446,
+   "when": "09.01.2027 (16 dni), Katowice · , Wietnam Wielka azjatycka przygoda Siam Bayview (w cenie) zmień hotel",
    "url": "https://r.pl/wietnam/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-ża, Wietnam Wielka azjatycka przygoda NH Hua Hin (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-, Wietnam Wielka azjatycka przygoda Siam Bayview (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:32+00:00"
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
@@ -5080,17 +5080,6 @@
    "seen_at": "2027-01-02T12:37+00:00"
   },
   {
-   "key": "2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
-   "price": 18292,
-   "when": "06.01.2027 (16 dni), Poznań · anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-R Degrees Luxury Boutique Hotel Kandima Maldives (w cenie) zmień hotel",
    "price": 18340,
    "when": "07.01.2027 (12 dni), Katowice · R Degrees Luxury Boutique Hotel Kandima Maldives (w cenie) zmień hotel",
@@ -5100,6 +5089,17 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice-R Degrees Luxury Boutique Hotel Kandima Maldives (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T12:37+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "price": 18492,
+   "when": "06.01.2027 (16 dni), Poznań · anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice-uwala (ex.Earl’s Reef Beruwala) Kandima Maldives (w cenie) zmień hotel",
