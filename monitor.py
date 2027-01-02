@@ -290,9 +290,23 @@ def google_flights(dest, key, today, count=len(GOOGLE_DATES), start=0):
             link = data.get("search_metadata", {}).get("google_flights_url", "https://www.google.com/travel/flights")
             offers.append({"key": f"{out}-{back}", "price": min(prices), "url": link,
                            "when": f"{out:%d.%m.%Y} – {back:%d.%m.%Y}, Warszawa"})
+            typical = (data.get("price_insights") or {}).get("typical_price_range")
+            if isinstance(typical, list) and len(typical) == 2:
+                offers[-1]["typical"] = typical
     if errors and len(errors) == count:
         raise errors[0]
     return offers
+
+
+def price_note(o):
+    """Porównanie z typowym przedziałem cen Google dla tej trasy i terminu (jeśli go podał)."""
+    if not o.get("typical"):
+        return ""
+    low, high = o["typical"]
+    label = ("🔥 dużo poniżej typowej" if o["price"] <= 0.75 * low else
+             "👍 poniżej typowej" if o["price"] < low else
+             "typowa cena" if o["price"] <= high else "drożej niż zwykle")
+    return f"{label} (zwykle {low}–{high} zł)"
 
 
 def push(title, message, url=None):
@@ -357,7 +371,8 @@ def send_reminders(offers, state, now):
             del pending[k]
     for dest, items in by_dest.items():
         items.sort(key=lambda o: o["price"])
-        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" for o in items[:5]]
+        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" + (f" – {price_note(o)}" if o.get("typical") else "")
+                 for o in items[:5]]
         if push(f"Przypomnienie: {dest} od {items[0]['price']} zł", "\n".join(lines), items[0]["url"]):
             for o in items:
                 del pending[o["id"]]
@@ -385,7 +400,7 @@ def main():
     # Darmowy limit SerpApi: 7 zapytań dziennie. Pierwszy kierunek (Bangkok) dostaje resztę po 1 dla pozostałych.
     google_ids = [d["id"] for d in catalog if d.get("iata")
                   and config.get("destinations", {}).get(d["id"], {"enabled": d.get("nowy")}).get("enabled")]
-    google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}/{len(google_ids)}"
+    google_stamp = f"{today.isoformat()}/{len(GOOGLE_DATES)}/{len(google_ids)}/typ"
     google_due = bool(serp) and state.get("google_day") != google_stamp
     # Więcej kierunków niż zapytań: pierwszy codziennie, pozostałe po kolei.
     google_today = google_ids
@@ -505,7 +520,8 @@ def main():
     for o in new:
         by_dest.setdefault(o["dest"], []).append(o)
     for dest, items in by_dest.items():
-        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" for o in items[:5]]
+        lines = [f"{o['price']} zł/os. {o['when']} ({o['source']})" + (f" – {price_note(o)}" if o.get("typical") else "")
+                 for o in items[:5]]
         if len(items) > 5:
             lines.append(f"…i {len(items) - 5} więcej w aplikacji")
         title = f"Okazja: {dest} od {items[0]['price']} zł"

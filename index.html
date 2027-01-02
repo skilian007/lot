@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-v="9"><head><meta charset="utf-8">
+<html lang="pl" data-v="10"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Okazje lotów">
@@ -133,6 +133,13 @@ function since(o){
 let order='cena'; try{order=localStorage.getItem('order')||'cena'}catch{}
 function setOrder(v){order=v;try{localStorage.setItem('order',v)}catch{} renderOffers()}
 $('sortCena').onclick=()=>setOrder('cena'); $('sortCzas').onclick=()=>setOrder('czas');
+// Typowy przedział cen Google dla tej trasy i terminu (tylko oferty z Google Flights).
+function note(o){
+  if(!o.typical)return '';
+  const [low,high]=o.typical;
+  const t=o.price<=0.75*low?'🔥 Dużo poniżej typowej':o.price<low?'👍 Poniżej typowej':o.price<=high?'Typowa cena':'Drożej niż zwykle';
+  return t+' (zwykle '+low+'–'+high+' zł)';
+}
 function renderOffers(){
   const list=((data&&data.offers)||[]).filter(o=>kindOfOffer(o)===tab);
   const newest=order==='czas', when=o=>(o.source==='Serwis'?o.date:o.seen_at)||'';
@@ -145,7 +152,7 @@ function renderOffers(){
     if(/^https:\/\//.test(o.url))a.href=o.url;
     return el('div',{className:'card'},
       el('div',{className:'price'+(o.price<=limit?' hit':''),textContent:o.price?`${o.price} zł`:o.hint?`od ok. ${o.hint} zł`:'cena we wpisie'}),
-      el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},el('small',{textContent:since(o)})),el('div',{},a));
+      el('div',{textContent:o.dest.replace(/^Wycieczka: /,'')}),el('small',{textContent:o.when}),el('div',{},el('small',{textContent:note(o)})),el('div',{},el('small',{textContent:since(o)})),el('div',{},a));
   }):[el('div',{className:'card',textContent:'Brak ofert. Poczekaj na następne sprawdzenie.'})]));
 }
 function show(t){
