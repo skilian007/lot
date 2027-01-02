@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T11:04+00:00",
+ "checked": "2027-01-02T11:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -10,9 +10,9 @@
   "Rainbow Emiraty – Dubaj dubaj": "brak lotów w sprzedaży",
   "Itaka Dominikana – Punta Cana punta-cana": "20 ofert",
   "Rainbow Meksyk – Cancun cancun": "3 ofert",
-  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "błąd: The read operation timed out",
+  "Rainbow Meksyk – Puerto Vallarta puerto-vallarta": "3 ofert",
   "Rainbow Kuba – Varadero varadero": "brak lotów w sprzedaży",
-  "Rainbow Kenia – Mombasa mombasa": "błąd: The read operation timed out",
+  "Rainbow Kenia – Mombasa mombasa": "8 ofert",
   "Itaka Kenia – Mombasa warszawa-do-mombasa": "20 ofert",
   "Itaka Kenia – Mombasa katowice-do-mombasa": "18 ofert",
   "Itaka Kenia – Mombasa wroclaw-do-mombasa": "13 ofert",
@@ -248,6 +248,16 @@
    "seen_at": "2027-01-01T00:03+00:00"
   },
   {
+   "key": "2027-01",
+   "price": 2799,
+   "when": "07.01.2027 – 14.01.2027, Katowice",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "2027-04-07-2027-04-17",
    "price": 2884,
    "url": "https://www.google.com/travel/flights?hl=pl&gl=us&curr=PLN&tfs=CBwQAhogEgoyMDI3LTA0LTA3KABqBwgBEgNXQVdyBwgBEgNPUkQaIBIKMjAyNy0wNC0xNygAagcIARIDT1JEcgcIARIDV0FXQAFIAXABmAEB&tfu=EgIIAQ",
@@ -259,6 +269,26 @@
    "seen_at": "2027-01-01T00:03+00:00"
   },
   {
+   "key": "2027-03",
+   "price": 2999,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-03",
+   "limit": 3000
+  },
+  {
+   "key": "2027-01",
+   "price": 2999,
+   "when": "06.01.2027 – 13.01.2027, Gdańsk",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-01",
+   "limit": 3000
+  },
+  {
    "key": "https://www.lastminuter.pl/okazje/174998,wypoczynek-bezposrednio-nad-oceanem-kenia-4-hotel-z-all-inclusive-za-3999-zl",
    "price": 2999,
    "hint": 0,
@@ -268,6 +298,16 @@
    "source": "Serwis",
    "dest": "lastminuter.pl",
    "id": "Serwis:https://www.lastminuter.pl/okazje/174998,wypoczynek-bezposrednio-nad-oceanem-kenia-4-hotel-z-all-inclusive-za-3999-zl",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 3099,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Meksyk – Puerto Vallarta",
+   "id": "Rainbow:vallarta:2027-02",
    "limit": 3000
   },
   {
@@ -515,6 +555,16 @@
    "limit": 2600
   },
   {
+   "key": "2027-03",
+   "price": 3959,
+   "when": "najtaniej w: mar 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-03",
+   "limit": 3000
+  },
+  {
    "key": "Gdańsk-2027-01-06-2027-01-13",
    "price": 3996,
    "when": "06.01.2027 – 13.01.2027, Gdańsk",
@@ -592,6 +642,16 @@
    "source": "Rainbow",
    "dest": "Sri Lanka – Colombo",
    "id": "Rainbow:colombo:2027-01",
+   "limit": 3000
+  },
+  {
+   "key": "2027-02",
+   "price": 4046,
+   "when": "najtaniej w: lut 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-02",
    "limit": 3000
   },
   {
@@ -1193,6 +1253,36 @@
    "limit": 3000
   },
   {
+   "key": "2027-06",
+   "price": 4621,
+   "when": "najtaniej w: cze 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-06",
+   "limit": 3000
+  },
+  {
+   "key": "2027-10",
+   "price": 4664,
+   "when": "najtaniej w: paź 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-10",
+   "limit": 3000
+  },
+  {
+   "key": "2027-09",
+   "price": 4685,
+   "when": "najtaniej w: wrz 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-09",
+   "limit": 3000
+  },
+  {
    "key": "2027-01-05-Warszawa-inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
    "price": 4780,
    "when": "05.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Kenia: Mombasa Północna Mombasa Continental Resort",
@@ -1213,6 +1303,26 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-239 opinii Kilifi Bay Beach Resort Kenia",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-07",
+   "price": 4793,
+   "when": "najtaniej w: lip 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-07",
+   "limit": 3000
+  },
+  {
+   "key": "2027-08",
+   "price": 4793,
+   "when": "najtaniej w: sie 2027",
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa?wiek=1996-12-31&oneWay=false",
+   "source": "Rainbow",
+   "dest": "Kenia – Mombasa",
+   "id": "Rainbow:mombasa:2027-08",
+   "limit": 3000
   },
   {
    "key": "2027-01-05-Warszawa-e z Afryką, Jacaranda Indian Ocean Beach Resort 4 noce + objazd 3 noce",
@@ -1452,17 +1562,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "price": 5431,
-   "when": "08.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:13+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-539 opinii Neptune Beach Resort Kenia Bamburi Beach",
    "price": 5431,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 539 opinii Neptune Beach Resort Kenia Bamburi Beach",
@@ -1605,6 +1704,17 @@
    "dest": "Wycieczka: inne dalekie kierunki",
    "id": "Itaka wycieczka:w-egzotyka:Senegal Hotel Riu Baobab-2027-03-7-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 5665,
+   "when": "07.01.2027 (9 dni), Warszawa · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:07+00:00"
   },
   {
    "key": "Zanzibar Hotel VOI Kiwengwa Resort-2027-03-3-Poznań",
@@ -2339,6 +2449,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "price": 6079,
+   "when": "07.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-inute! Wypoczynek • Tajlandia: Pattaya/Jomtien Cholchan Pattaya Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:07+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
    "price": 6100,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · a Cliff Resort & Spa Zanzibar Dla rodzin Zanzibar Mangapwani",
@@ -2616,17 +2737,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-08-Poznań-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 6590,
-   "when": "08.01.2027 (9 dni), Poznań · zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-zotyka Light - Tajlandia Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:13+00:00"
-  },
-  {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
    "price": 6599,
    "when": "10.01 – 18.01.2027 (8 dni), Katowice · Zanzibar Jaz Amaluna",
@@ -2884,17 +2994,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Katowice-Last Minute! Wypoczynek • Tajlandia: Phuket Phuket Merlin Hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T00:07+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "price": 7188,
-   "when": "08.01.2027 (9 dni), Poznań · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:13+00:00"
   },
   {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
@@ -3302,6 +3401,17 @@
    "dest": "Wycieczka: Tajlandia",
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "price": 7897,
+   "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-07-Warszawa-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:07+00:00"
   },
   {
    "key": "Punta Cana Karaibskie inspiracje-2027-01-9-Warszawa-Okęcie",
@@ -4194,17 +4304,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9909,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:04+00:00"
-  },
-  {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
    "price": 9991,
    "when": "20.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4643,6 +4742,17 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 12139,
+   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:07+00:00"
+  },
+  {
    "key": "2027-01-09-Warszawa- wakacje, Zilwa Attitude Coral Azur Beach Resort (w cenie) zmień hotel",
    "price": 12161,
    "when": "09.01.2027 (17 dni), Warszawa ·  wakacje, Zilwa Attitude Coral Azur Beach Resort (w cenie) zmień hotel",
@@ -4731,6 +4841,17 @@
    "seen_at": "2027-01-02T08:37+00:00"
   },
   {
+   "key": "2027-01-09-Katowice-zygoda Mercure Rayong Lomtalay Villas and Resort (w cenie) zmień hotel",
+   "price": 12904,
+   "when": "09.01.2027 (16 dni), Katowice · zygoda Mercure Rayong Lomtalay Villas and Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-zygoda Mercure Rayong Lomtalay Villas and Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:07+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa-zegóły Last Minute! Wypoczynek • Malediwy: Atol Male Stone Beach Hotel",
    "price": 13032,
    "when": "14.01.2027 (11 dni), Warszawa · zegóły Last Minute! Wypoczynek • Malediwy: Atol Male Stone Beach Hotel",
@@ -4761,17 +4882,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-11-Kraków-5964 opinie Ellaidhoo Maldives by Cinnamon Malediwy Atol Ari",
    "limit": 3000,
    "seen_at": "2027-01-02T03:27+00:00"
-  },
-  {
-   "key": "2027-01-09-Katowice- azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "price": 13143,
-   "when": "09.01.2027 (16 dni), Katowice ·  azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice- azjatycka przygoda Marriott Rayong Resort & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:04+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-4141 opinii NH Collection Maldives Havodda Resort Malediwy",
