@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T09:58+00:00",
+ "checked": "2027-01-02T10:02+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1802,17 +1802,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "price": 5878,
-   "when": "10.01.2027 (9 dni), Katowice ·  Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:02+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
    "price": 5885,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 1210 opinii Serena Beach Resort & Spa Kenia Shanzu Beach",
@@ -2016,6 +2005,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Minute! Wypoczynek • Tanzania: Zanzibar AHG Waridi Beach Resort & SPA",
    "limit": 3000,
    "seen_at": "2027-01-02T08:47+00:00"
+  },
+  {
+   "key": "2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "price": 5959,
+   "when": "10.01.2027 (9 dni), Katowice ·  Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-10-Katowice- Minute! Wypoczynek • Wietnam: Phu Quoc Amerys Boutique Hotel Phu Quoc",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:02+00:00"
   },
   {
    "key": "2027-01-07-Katowice-! Bestseller Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Club Palm Bay",
@@ -3145,6 +3145,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "price": 7426,
+   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:02+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
    "price": 7429,
    "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
@@ -3402,6 +3413,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Bavaro Beach Dla dorosłych Dominikana Punta Cana Punta Cana",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-03-Warszawa- Gwatemala, Belize Zaginione miasta Majów (Meksyk, Gwatemala i Belize)",
+   "price": 7826,
+   "when": "03.01.2027 (9 dni), Warszawa ·  Gwatemala, Belize Zaginione miasta Majów (Meksyk, Gwatemala i Belize)",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa- Gwatemala, Belize Zaginione miasta Majów (Meksyk, Gwatemala i Belize)",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:02+00:00"
   },
   {
    "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
@@ -4624,17 +4646,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "price": 11034,
-   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:42+00:00"
-  },
-  {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
    "price": 11199,
    "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie · Meksyk W samo południe",
@@ -5005,15 +5016,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-02T09:11+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
@@ -5025,17 +5036,6 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "price": 15119,
-   "when": "03.01.2027 (16 dni), Warszawa · temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-temala i Belize) Iberostar Waves Paraiso del Mar (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:56+00:00"
   },
   {
    "key": "2027-01-06-Poznań-nzania w pigułce Sea Cliff Resort & SPA Zanzibar (w cenie) zmień hotel",
