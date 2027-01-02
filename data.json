@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T16:27+00:00",
+ "checked": "2027-01-02T16:32+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -4004,17 +4004,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "price": 8630,
-   "when": "10.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:12+00:00"
-  },
-  {
    "key": "2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
    "price": 8630,
    "when": "10.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
@@ -4022,6 +4011,17 @@
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
    "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
+  },
+  {
+   "key": "2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "price": 8630,
+   "when": "10.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
    "limit": 3000,
    "seen_at": "2027-01-02T16:12+00:00"
   },
@@ -4246,17 +4246,6 @@
    "seen_at": "2027-01-02T14:57+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa-orning, Vietnam z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "price": 9095,
-   "when": "07.01.2027 (16 dni), Warszawa · orning, Vietnam z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-orning, Vietnam z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:22+00:00"
-  },
-  {
    "key": "2027-01-19-Wrocław-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "price": 9111,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
@@ -4386,6 +4375,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 9632,
+   "when": "07.01.2027 (16 dni), Warszawa · ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:07+00:00"
+  },
+  {
    "key": "Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-20-Warszawa-Okęcie",
    "price": 9699,
    "when": "20.01 – 28.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Serenade Caribe Club Family & Beach Resort",
@@ -4439,17 +4439,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
    "limit": 3000,
    "seen_at": "2027-01-02T16:17+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9989,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
   },
   {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4857,6 +4846,17 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "price": 12219,
+   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:32+00:00"
+  },
+  {
    "key": "2027-01-21-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
    "price": 12238,
    "when": "21.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · 1538 opinii Reethi Faru Resort Malediwy Atol Raa",
@@ -5120,15 +5120,15 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-02T09:11+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
