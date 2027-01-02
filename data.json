@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T16:07+00:00",
+ "checked": "2027-01-02T16:12+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -49,7 +49,7 @@
   "Serwis mlecznepodroze.pl": "2 pasujących",
   "Serwis wakacyjnipiraci.pl": "brak pasujących wpisów",
   "Serwis pepper.pl": "4 pasujących",
-  "Serwis lastminuter.pl": "2 pasujących"
+  "Serwis lastminuter.pl": "1 pasujących"
  },
  "diag": {},
  "offers": [
@@ -2810,17 +2810,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "price": 6779,
-   "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:05+00:00"
-  },
-  {
    "key": "2027-01-06-Gdańsk-2665 opinii Southern Palms Beach Resort Kenia Diani Beach",
    "price": 6782,
    "when": "06.01 – 14.01.2027 (7 nocy), Gdańsk · 2665 opinii Southern Palms Beach Resort Kenia Diani Beach",
@@ -2852,6 +2841,17 @@
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Bambusowe łodzie Złotego Buddy-2027-01-11-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2027-01-02T08:13+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "price": 6879,
+   "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01",
@@ -3071,17 +3071,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
-   "price": 7279,
-   "when": "07.01.2027 (9 dni), Katowice · rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:05+00:00"
-  },
-  {
    "key": "2027-01-07-Poznań-- Esencja Cejlonu Premium Avenra Beach Hikkaduwa (w cenie) zmień hotel",
    "price": 7281,
    "when": "07.01.2027 (12 dni), Poznań · - Esencja Cejlonu Premium Avenra Beach Hikkaduwa (w cenie) zmień hotel",
@@ -3211,6 +3200,17 @@
    "seen_at": "2027-01-02T15:54+00:00"
   },
   {
+   "key": "2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
+   "price": 7479,
+   "when": "07.01.2027 (9 dni), Katowice · rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-rto Plata Egzotyka Light - Dominikana, Senator Puerto Plata Spa Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
+  },
+  {
    "key": "2027-01-13-Katowice- Bayahibe Dla dorosłych Dominikana Punta Cana Playa Bayahibe",
    "price": 7485,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Bayahibe Dla dorosłych Dominikana Punta Cana Playa Bayahibe",
@@ -3274,17 +3274,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Kraków-378 opinii ROBINSON NAM HOI AN Wietnam Da Nang Hoi An",
    "limit": 3000,
    "seen_at": "2027-01-02T04:32+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "price": 7579,
-   "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:05+00:00"
   },
   {
    "key": "2027-01-07-Katowice-pinii Royal Palms Beach Hotel Tylko w TUI Sri Lanka Kalutara",
@@ -3395,6 +3384,17 @@
    "seen_at": "2027-01-02T14:57+00:00"
   },
   {
+   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "price": 7733,
+   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
+  },
+  {
    "key": "2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7773,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3404,17 +3404,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-02T14:52+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:07+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3459,6 +3448,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "price": 7879,
+   "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "Tajlandia , Pattaya Sea Sand Sun Resort and Villas-2027-03-15-Warszawa-Okęcie",
@@ -3873,6 +3873,17 @@
    "seen_at": "2027-01-02T15:47+00:00"
   },
   {
+   "key": "2027-01-10-Warszawa-Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
+   "price": 8480,
+   "when": "10.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-Last Minute! Wypoczynek • Meksyk: Cancun Imperial Laguna by Faranda",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
+  },
+  {
    "key": "2027-01-27-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "price": 8491,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
@@ -4002,6 +4013,28 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-luna Beach Resort–Adult Only 16+ Dla dorosłych Zanzibar Uroa",
    "limit": 3000,
    "seen_at": "2027-01-02T06:52+00:00"
+  },
+  {
+   "key": "2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "price": 8630,
+   "when": "10.01.2027 (9 dni), Warszawa · stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-stseller Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Coba",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
+  },
+  {
+   "key": "2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "price": 8630,
+   "when": "10.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-10-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
@@ -4386,17 +4419,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9989,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:37+00:00"
-  },
-  {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
    "price": 9991,
    "when": "20.01.2027 (9 dni), Poznań · inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4598,6 +4620,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "price": 10766,
+   "when": "07.01.2027 (16 dni), Warszawa · uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-uoc Esencja Wietnamu z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:54+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
    "price": 10793,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4651,6 +4684,17 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
+   "key": "2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
+   "price": 11162,
+   "when": "07.01.2027 (16 dni), Katowice · ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T15:42+00:00"
+  },
+  {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
    "price": 11199,
    "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie · Meksyk W samo południe",
@@ -4690,17 +4734,6 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "price": 11634,
-   "when": "03.01.2027 (16 dni), Warszawa · Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:32+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
@@ -4778,6 +4811,17 @@
    "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-e wakacje, Casuarina Resort & Spa Zilwa Attitude (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
+   "price": 12030,
+   "when": "07.01.2027 (9 dni), Katowice · ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ksyk: Puerto Vallarta - Riviera Nayarit Iberostar Selection Playa Mita",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
@@ -4999,15 +5043,15 @@
    "seen_at": "2027-01-02T15:54+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
-   "price": 14151,
-   "when": "03.01.2027 (16 dni), Warszawa · ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
+   "key": "2027-01-07-Katowice-epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
+   "price": 13787,
+   "when": "07.01.2027 (16 dni), Katowice · epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
    "url": "https://r.pl/meksyk/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ala i Belize) Dreams Riviera Cancun Resort & Spa (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-epoki kolonialnej Iberostar Selection Playa Mita (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T16:07+00:00"
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01-17-Warszawa-Chopina-5380 opinii Taj Bentota Resort & Spa Sri Lanka Bentota",
@@ -5076,17 +5120,6 @@
    "seen_at": "2027-01-02T15:37+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "price": 15552,
-   "when": "03.01.2027 (16 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
-  },
-  {
    "key": "2027-01-08-Poznań-tnam Wielka azjatycka przygoda The Regent Cha Am (w cenie) zmień hotel",
    "price": 15620,
    "when": "08.01.2027 (16 dni), Poznań · tnam Wielka azjatycka przygoda The Regent Cha Am (w cenie) zmień hotel",
@@ -5129,26 +5162,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
-   "price": 18295,
-   "when": "03.01.2027 (16 dni), Warszawa · Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "key": "2027-01-03-Warszawa-relos Resort & Spa (ex. Hyatt Ziva Riviera Maya) (w cenie) zmień hotel",
+   "price": 17496,
+   "when": "03.01.2027 (16 dni), Warszawa · relos Resort & Spa (ex. Hyatt Ziva Riviera Maya) (w cenie) zmień hotel",
    "url": "https://r.pl/meksyk/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Last Minute! Wypoczynek • Meksyk: Riviera Maya Iberostar Waves Quetzal",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-relos Resort & Spa (ex. Hyatt Ziva Riviera Maya) (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "price": 18415,
-   "when": "03.01.2027 (16 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
+   "seen_at": "2027-01-02T16:12+00:00"
   },
   {
    "key": "2027-01-06-Poznań-anzibar Tanzania w pigułce Kappa Senses Zanzibar (w cenie) zmień hotel",
@@ -5173,17 +5195,6 @@
    "seen_at": "2027-01-02T15:37+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "price": 20845,
-   "when": "03.01.2027 (16 dni), Warszawa · ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ute! Wypoczynek • Meksyk: Riviera Maya Grand Riviera & Sunset Princess",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
-  },
-  {
    "key": "2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "price": 21247,
    "when": "07.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
@@ -5193,17 +5204,6 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Last Minute! Wypoczynek • Wietnam: Phu Quoc Regent Phu Quoc",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "price": 21895,
-   "when": "03.01.2027 (16 dni), Warszawa · ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Riviera Maya Family Club Princess",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:19+00:00"
   }
  ]
 }
