@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T16:37+00:00",
+ "checked": "2027-01-02T16:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2480,17 +2480,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
-   "price": 6172,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-261 opinii Spice Tree by Turaco Zanzibar",
    "price": 6199,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 261 opinii Spice Tree by Turaco Zanzibar",
@@ -2534,26 +2523,15 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
-   "price": 6212,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-19-Warszawa-Chopina-le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
+   "key": "2027-01-18-Warszawa-Chopina-le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
    "price": 6223,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-le Grand Jomtien Beach Club Resort Tajlandia Bangkok Jomtien",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
@@ -2702,6 +2680,28 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-18-Warszawa-Chopina-2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
+   "price": 6424,
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-2184 opinie Century Park Hotel Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
+   "key": "2027-01-12-Kraków-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "price": 6457,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-ast minute Manhattan Pattaya Hotel Tajlandia Bangkok Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
    "price": 6523,
    "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
@@ -2765,17 +2765,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
-   "price": 6677,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina- opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
    "price": 6700,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina ·  opinie Neptune Paradise Beach Resort & Spa Kenia Galu Beach",
@@ -2796,17 +2785,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T16:37+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
-   "price": 6727,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
   },
   {
    "key": "2027-01-06-Gdańsk-2665 opinii Southern Palms Beach Resort Kenia Diani Beach",
@@ -2853,6 +2831,17 @@
    "seen_at": "2027-01-02T16:12+00:00"
   },
   {
+   "key": "2027-01-19-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
+   "price": 6889,
+   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-UI BLUE Maduzi Bangkok Tylko w TUI Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01",
    "price": 6899,
    "when": "10.01.2027 – 24.01.2027, Warszawa Chopin",
@@ -2885,15 +2874,15 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
-   "price": 6977,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
+   "key": "2027-01-18-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
+   "price": 6939,
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-ast minute Wyndham Jomtien Pattaya Tajlandia Bangkok Pattaya",
    "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "Zanzibar Hotel My Blue-2027-03-10-Katowice",
@@ -2917,15 +2906,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
+   "key": "2027-01-18-Warszawa-Chopina-nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
    "price": 7027,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-nii Montien Hotel Surawong Bangkok Tajlandia Bangkok Bangkok",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
@@ -2983,6 +2972,17 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 7157,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:01+00:00"
+  },
+  {
    "key": "2027-01-19-Wrocław- Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 7186,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław ·  Carmen Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3025,6 +3025,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-08-Poznań-st Minute! Wypoczynek • Tajlandia: Rayong Marriott Rayong Resort & Spa",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
+  },
+  {
+   "key": "2027-01-18-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
+   "price": 7189,
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-nek • Tajlandia: Phuket - Khao Lak Phuket i nieznane oblicze Tajlandii",
@@ -3372,6 +3383,17 @@
    "seen_at": "2027-01-02T14:57+00:00"
   },
   {
+   "key": "2027-01-19-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
+   "price": 7722,
+   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "price": 7733,
    "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
@@ -3394,17 +3416,6 @@
    "seen_at": "2027-01-02T14:52+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
-   "price": 7806,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
-  },
-  {
    "key": "2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
    "price": 7838,
    "when": "07.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
@@ -3414,28 +3425,6 @@
    "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-st Minute! Wypoczynek • Wietnam: Phu Quoc Best Western Premier Sonasea",
    "limit": 3000,
    "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
-   "price": 7858,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "price": 7858,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
   },
   {
    "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
@@ -3489,17 +3478,6 @@
    "id": "Itaka wycieczka:w-tajlandia:Tajlandia , Krabi Hotel Cha-Da Thai Village Resort-2027-03-7-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2026-12-31T21:57+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
-   "price": 7905,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
   },
   {
    "key": "2027-01-08-Poznań-a Light - Tajlandia Marriott Rayong Resort & Spa (w cenie) zmień hotel",
@@ -3574,6 +3552,17 @@
    "dest": "Wycieczka: Wyspy Zielonego Przylądka",
    "id": "Itaka wycieczka:w-wzp:Zielonego Przylądka , Sal Trekking na Cabo Verde-2027-01-29-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-12-Kraków-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
+   "price": 8020,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-26-Kraków- Bliss Hoi An Beach Resort & Wellness Wietnam Da Nang Hoi An",
@@ -3652,6 +3641,17 @@
    "seen_at": "2027-01-02T14:57+00:00"
   },
   {
+   "key": "2027-01-12-Kraków-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "price": 8089,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · 5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-5129 opinii The Sukosol Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-13-Wrocław-1063 opinie Reef & Beach Resort + Safari Zanzibar Jambiani",
    "price": 8102,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 1063 opinie Reef & Beach Resort + Safari Zanzibar Jambiani",
@@ -3683,6 +3683,17 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-st Minute! Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
    "limit": 3000,
    "seen_at": "2027-01-02T15:37+00:00"
+  },
+  {
+   "key": "2027-01-12-Kraków-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
+   "price": 8136,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-Last minute Hotel Baraquda Pattaya Tajlandia Bangkok Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3751,17 +3762,6 @@
    "seen_at": "2027-01-02T14:57+00:00"
   },
   {
-   "key": "2027-01-12-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "price": 8273,
-   "when": "12.01 – 19.01.2027 (6 nocy), Warszawa-Chopina · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
-  },
-  {
    "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
    "price": 8294,
    "when": "07.01 – 15.01.2027 (7 nocy), Warszawa-Chopina · 531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
@@ -3773,15 +3773,15 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
+   "key": "2027-01-18-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
    "price": 8316,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
    "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
@@ -3850,6 +3850,17 @@
    "seen_at": "2027-01-02T15:47+00:00"
   },
   {
+   "key": "2027-01-12-Kraków-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "price": 8476,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "price": 8482,
    "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
@@ -3894,26 +3905,15 @@
    "seen_at": "2027-01-02T15:54+00:00"
   },
   {
-   "key": "2027-01-19-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
+   "key": "2027-01-18-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
    "price": 8534,
-   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina · ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-ubionych Last minute Aetas Lumpini Tajlandia Bangkok Bangkok",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "price": 8536,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3905 opinii Club Palm Bay Sri Lanka Marawila",
@@ -4124,15 +4124,15 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
-   "price": 8919,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
+   "key": "2027-01-12-Kraków-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
+   "price": 8939,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · 2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
    "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
    "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-27-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -4212,6 +4212,17 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
+   "key": "2027-01-12-Kraków-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
+   "price": 9150,
+   "when": "12.01 – 19.01.2027 (6 nocy), Kraków · 688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-12-Kraków-688 opinii Woodlands Hotel Resort Tajlandia Bangkok Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-07-Poznań-chodnia Sri Lanka Esencja Cejlonu Pandanus Beach (w cenie) zmień hotel",
    "price": 9183,
    "when": "07.01.2027 (12 dni), Poznań · chodnia Sri Lanka Esencja Cejlonu Pandanus Beach (w cenie) zmień hotel",
@@ -4221,17 +4232,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań-chodnia Sri Lanka Esencja Cejlonu Pandanus Beach (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T15:54+00:00"
-  },
-  {
-   "key": "2027-01-10-Warszawa-Chopina- opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
-   "price": 9227,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina ·  opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina- opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T06:32+00:00"
   },
   {
    "key": "2027-01-19-Wrocław-l Riviera Tylko w TUI Meksyk Półwysep Jukatan Puerto Morelos",
@@ -4266,15 +4266,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
-   "price": 9348,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
+   "key": "2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "price": 9334,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Morning, Vietnam z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:34+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
@@ -4309,6 +4309,17 @@
    "seen_at": "2027-01-02T06:37+00:00"
   },
   {
+   "key": "2027-01-18-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
+   "price": 9560,
+   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
+  },
+  {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "price": 9563,
    "when": "07.01 – 18.01.2027 (10 nocy), Katowice · 5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4319,15 +4330,15 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "price": 9632,
-   "when": "07.01.2027 (16 dni), Warszawa · ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-ood Morning, Vietnam z Phu Quoc Mercury Phu Quoc (w cenie) zmień hotel",
+   "key": "2027-01-19-Warszawa-Chopina- Veranda Resort Pattaya – MGallery Tajlandia Bangkok Pattaya",
+   "price": 9605,
+   "when": "19.01 – 26.01.2027 (6 nocy), Warszawa-Chopina ·  Veranda Resort Pattaya – MGallery Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-19-Warszawa-Chopina- Veranda Resort Pattaya – MGallery Tajlandia Bangkok Pattaya",
    "limit": 3000,
-   "seen_at": "2027-01-02T16:07+00:00"
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-20-Warszawa-Okęcie",
@@ -4339,17 +4350,6 @@
    "id": "Itaka wycieczka:w-dominikana:Punta Cana Serenade Caribe Club Family & Beach Resort-2027-01-20-Warszawa-Okęcie",
    "limit": 3000,
    "seen_at": "2027-01-02T14:47+00:00"
-  },
-  {
-   "key": "2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
-   "price": 9742,
-   "when": "03.01.2027 (16 dni), Warszawa · mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-mala i Belize) Dos Playas Beach House by Faranda (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:37+00:00"
   },
   {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4468,6 +4468,17 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-19-Warszawa-Chopina-5262 opinie Nikko Saigon Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-02T14:52+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "price": 10302,
+   "when": "07.01.2027 (16 dni), Warszawa · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
@@ -4639,17 +4650,6 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "price": 11162,
-   "when": "07.01.2027 (16 dni), Katowice · ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ów The Hacienda at Krystal Grand Puerto Vallarta (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T15:42+00:00"
-  },
-  {
    "key": "Meksyk W samo południe-2027-01-30-Warszawa-Okęcie",
    "price": 11199,
    "when": "30.01 – 08.02.2027 (9 dni), Warszawa-Okęcie · Meksyk W samo południe",
@@ -4689,6 +4689,17 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
+  },
+  {
+   "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
+   "price": 11522,
+   "when": "06.01.2027 (17 dni), Warszawa · Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-Minute! Bestseller Objazd • Meksyk: Cancun Wielka, meksykańska wyprawa",
@@ -4746,17 +4757,6 @@
    "seen_at": "2027-01-02T15:47+00:00"
   },
   {
-   "key": "2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
-   "price": 11822,
-   "when": "06.01.2027 (17 dni), Warszawa · Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-06-Warszawa-Mauritius W rytmie mora, mora Zakwaterowanie MRU (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T14:08+00:00"
-  },
-  {
    "key": "2027-01-21-Warszawa-Chopina-pinii Cinnamon Dhonveli Maldives Malediwy Północny Atol Male",
    "price": 11930,
    "when": "21.01 – 28.01.2027 (6 nocy), Warszawa-Chopina · pinii Cinnamon Dhonveli Maldives Malediwy Północny Atol Male",
@@ -4788,17 +4788,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
-   "price": 12219,
-   "when": "07.01.2027 (16 dni), Warszawa · Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Wietnamu z Phu Quoc Sonaga Beach Resort Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T16:32+00:00"
   },
   {
    "key": "2027-01-21-Warszawa-Chopina-1538 opinii Reethi Faru Resort Malediwy Atol Raa",
@@ -5053,15 +5042,15 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-02T09:11+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
@@ -5073,6 +5062,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
    "limit": 3000,
    "seen_at": "2027-01-02T15:37+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-temala i Belize) Grand Riviera & Sunset Princess (w cenie) zmień hotel",
+   "price": 15045,
+   "when": "03.01.2027 (16 dni), Warszawa · temala i Belize) Grand Riviera & Sunset Princess (w cenie) zmień hotel",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-temala i Belize) Grand Riviera & Sunset Princess (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T16:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
