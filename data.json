@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T12:03+00:00",
+ "checked": "2027-01-02T12:07+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2018,17 +2018,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "price": 5979,
-   "when": "07.01.2027 (9 dni), Katowice · nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
    "price": 5979,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 9 opinii Neptune Village Beach Resort & Spa Kenia Galu Beach",
@@ -2471,17 +2460,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 6137,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-05-Warszawa-ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
    "price": 6154,
    "when": "05.01.2027 (9 dni), Warszawa · ajlandia: Bangkok - Phuket Phuket, Bangkok i perły Morza Andamańskiego",
@@ -2569,15 +2547,15 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "price": 6229,
-   "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 6264,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
    "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
+   "seen_at": "2027-01-02T12:07+00:00"
   },
   {
    "key": "Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
@@ -2631,6 +2609,28 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-27-Wrocław-455 opinii Sunshine Marine Lodge Zanzibar Matemwe",
    "limit": 3000,
    "seen_at": "2027-01-02T04:52+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "price": 6379,
+   "when": "07.01.2027 (9 dni), Katowice · nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T07:42+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "price": 6379,
+   "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:07+00:00"
   },
   {
    "key": "Zanzibar-2027-01-13-Gdańsk",
@@ -2704,17 +2704,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "price": 6482,
-   "when": "07.01.2027 (9 dni), Katowice ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-70 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
    "price": 6570,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 70 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
@@ -2724,6 +2713,17 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-70 opinii AHG Sun Bay Mlilile Beach Hotel Zanzibar Matemwe",
    "limit": 3000,
    "seen_at": "2027-01-02T06:52+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "price": 6582,
+   "when": "07.01.2027 (9 dni), Katowice ·  Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice- Bestseller Wypoczynek • Dominikana: Puerto Plata Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:07+00:00"
   },
   {
    "key": "Zanzibar Jaz Amaluna-2027-01-10-Katowice",
@@ -2974,17 +2974,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "price": 7029,
-   "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-13-Wrocław-132 opinie JAZ Elite Adonia Zanzibar Uroa",
    "price": 7065,
    "when": "13.01 – 21.01.2027 (7 nocy), Wrocław · 132 opinie JAZ Elite Adonia Zanzibar Uroa",
@@ -3060,6 +3049,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
    "limit": 3000,
    "seen_at": "2027-01-02T12:03+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "price": 7179,
+   "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:07+00:00"
   },
   {
    "key": "Zanzibar Hotel Sultan Sands Island Resort-2027-01-13-Gdańsk",
@@ -3824,6 +3824,17 @@
    "seen_at": "2027-01-02T11:37+00:00"
   },
   {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 8492,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:07+00:00"
+  },
+  {
    "key": "2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
    "price": 8503,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
@@ -4120,17 +4131,6 @@
    "seen_at": "2027-01-02T05:42+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 9092,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:04+00:00"
-  },
-  {
    "key": "2027-01-13-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
    "price": 9101,
    "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
@@ -4282,6 +4282,17 @@
    "seen_at": "2027-01-02T12:03+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "price": 9689,
+   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:07+00:00"
+  },
+  {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "price": 9833,
    "when": "14.01.2027 (11 dni), Warszawa ·  Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4302,17 +4313,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "price": 9919,
-   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
   },
   {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4580,6 +4580,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
    "limit": 3000,
    "seen_at": "2027-01-02T07:42+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "price": 10753,
+   "when": "07.01.2027 (9 dni), Katowice · st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-st Minute! Wypoczynek • Dominikana: Puerto Plata Emotions Playa Dorada",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:33+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-1672 opinie Embudu Village Malediwy Południowy Atol Male",
@@ -4937,17 +4948,6 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-21-Warszawa-Chopina-1374 opinie Dhigufaru Island Resort Malediwy Atol Baa",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
-  },
-  {
-   "key": "2027-01-07-Katowice-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "price": 13283,
-   "when": "07.01.2027 (9 dni), Katowice · te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
   },
   {
    "key": "2027-01-07-Katowice- Degrees Luxury Boutique Hotel Stone Beach Hotel (w cenie) zmień hotel",
