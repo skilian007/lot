@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T07:31+00:00",
+ "checked": "2027-01-02T07:33+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -3310,6 +3310,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "price": 7733,
+   "when": "05.01.2027 (9 dni), Warszawa · nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/tajlandia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T07:33+00:00"
+  },
+  {
    "key": "2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "price": 7773,
    "when": "25.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3319,17 +3330,6 @@
    "id": "TUI wycieczka:w-wietnam:2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
    "limit": 3000,
    "seen_at": "2027-01-02T04:32+00:00"
-  },
-  {
-   "key": "2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "price": 7794,
-   "when": "05.01.2027 (9 dni), Warszawa · znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "url": "https://r.pl/tajlandia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-znane oblicze Tajlandii light Pearl Hotel Phuket (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T06:42+00:00"
   },
   {
    "key": "Punta Cana-2027-01-9-Warszawa-Okęcie",
