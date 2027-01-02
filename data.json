@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T12:17+00:00",
+ "checked": "2027-01-02T12:22+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -2800,17 +2800,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-07-Katowice- Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
-   "price": 6737,
-   "when": "07.01.2027 (12 dni), Katowice ·  Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
-   "url": "https://r.pl/sri-lanka/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Sri Lanka",
-   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice- Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:13+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice- Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
    "price": 6781,
    "when": "07.01.2027 (9 dni), Katowice ·  Wypoczynek • Dominikana: Puerto Plata Senator Puerto Plata Spa Resort",
@@ -2918,6 +2907,17 @@
    "id": "TUI wycieczka:w-zanzibar:2027-01-13-Wrocław-nii Ocean Paradise Resort & Spa Dla rodzin Zanzibar Kiwengwa",
    "limit": 3000,
    "seen_at": "2027-01-02T06:52+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice- Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
+   "price": 6940,
+   "when": "07.01.2027 (12 dni), Katowice ·  Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
+   "url": "https://r.pl/sri-lanka/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Sri Lanka",
+   "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice- Zachodnia Sri Lanka Harce na Lance Club Kurumba (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:22+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-3202 opinie The Landmark Bangkok Tajlandia Bangkok Bangkok",
@@ -3029,17 +3029,6 @@
    "seen_at": "2027-01-02T06:52+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "price": 7132,
-   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
    "price": 7179,
    "when": "07.01.2027 (9 dni), Katowice · a light - Dominikana - Caribbean Vibe, Senator Puerto Plata Spa Resort",
@@ -3133,6 +3122,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa- Gwatemala, Belize Zaginione miasta Majów (Meksyk, Gwatemala i Belize)",
    "limit": 3000,
    "seen_at": "2027-01-02T12:03+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "price": 7337,
+   "when": "07.01.2027 (9 dni), Katowice · ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-07-Katowice-ynek • Meksyk: Puerto Vallarta - Riviera Nayarit Friendly Fun Vallarta",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:22+00:00"
   },
   {
    "key": "2027-01-07-Katowice-appy Hours Wypoczynek • Sri Lanka: Zachodnia Sri Lanka Tangerine Beach",
@@ -3813,17 +3813,6 @@
    "seen_at": "2027-01-02T11:37+00:00"
   },
   {
-   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "price": 8492,
-   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "url": "https://r.pl/meksyk/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:07+00:00"
-  },
-  {
    "key": "2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
    "price": 8503,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
@@ -3986,6 +3975,17 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-19-Wrocław-ncipe Explore Coba Dla rodzin Meksyk Półwysep Jukatan Akumal",
    "limit": 3000,
    "seen_at": "2027-01-02T11:47+00:00"
+  },
+  {
+   "key": "2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "price": 8696,
+   "when": "03.01.2027 (9 dni), Warszawa · Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "url": "https://r.pl/meksyk/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Meksyk",
+   "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-Bestseller Wypoczynek • Meksyk: Riviera Maya Barcelo Maya Grand Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:22+00:00"
   },
   {
    "key": "2027-01-26-Wrocław-Cancun Bay Resort Tylko w TUI Meksyk Półwysep Jukatan Cancun",
@@ -4368,17 +4368,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
-   "price": 10140,
-   "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
-  },
-  {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis Ocean V",
    "price": 10159,
    "when": "09.01.2027 (17 dni), Warszawa · Happy Hours Wypoczynek • Mauritius: Port Luis Ocean V",
@@ -4720,6 +4709,17 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
+   "key": "2027-01-09-Katowice-ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "price": 11697,
+   "when": "09.01.2027 (16 dni), Katowice · ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:13+00:00"
+  },
+  {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
    "price": 11788,
    "when": "09.01.2027 (17 dni), Warszawa · Happy Hours Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
@@ -4751,6 +4751,17 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
    "limit": 3000,
    "seen_at": "2027-01-01T14:07+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
+   "price": 12139,
+   "when": "09.01.2027 (17 dni), Warszawa · zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-zynek • Mauritius: Rivière du Rempart Sea Diamond Boutique Hotel & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:03+00:00"
   },
   {
    "key": "2027-01-11-Warszawa-Chopina-5964 opinie Ellaidhoo Maldives by Cinnamon Malediwy Atol Ari",
@@ -5014,17 +5025,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
    "seen_at": "2027-01-02T09:11+00:00"
-  },
-  {
-   "key": "2027-01-08-Poznań- Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
-   "price": 15081,
-   "when": "08.01.2027 (16 dni), Poznań ·  Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-08-Poznań- Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:17+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
