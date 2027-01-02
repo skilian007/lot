@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T09:32+00:00",
+ "checked": "2027-01-02T09:37+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -29,7 +29,7 @@
   "Rainbow wycieczka Wycieczka: Meksyk meksyk": "10 ofert",
   "Itaka wycieczka Wycieczka: Dominikana dominikana": "12 ofert",
   "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "20 ofert",
-  "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
+  "Rainbow wycieczka Wycieczka: Dominikana dominikana": "7 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
   "TUI wycieczka Wycieczka: Tajlandia oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Tajlandia tajlandia": "10 ofert",
@@ -927,17 +927,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "price": 4280,
-   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T08:42+00:00"
-  },
-  {
    "key": "Warszawa-Okęcie-2027-01-07-2027-01-15",
    "price": 4290,
    "when": "07.01.2027 – 15.01.2027, Warszawa-Okęcie",
@@ -1198,6 +1187,17 @@
    "dest": "Tanzania – Zanzibar",
    "id": "Itaka:zanzibar:Warszawa-Okęcie-2027-02-17-2027-02-28",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "price": 4302,
+   "when": "05.01.2027 (9 dni), Warszawa · Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Bamburi Neptune Beach Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Last Minute! Wypoczynek • Kenia: Mombasa Północna Reef Hotel",
@@ -3318,17 +3318,6 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "price": 7682,
-   "when": "04.01.2027 (9 dni), Warszawa · Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
    "key": "Zanzibar-2027-03-10-Poznań",
    "price": 7699,
    "when": "10.03 – 18.03.2027 (8 dni), Poznań · Zanzibar",
@@ -3571,17 +3560,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-3507 opinii Trinco Blu by Cinnamon Sri Lanka Uppuveli",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "price": 8052,
-   "when": "04.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-t Minute! Wypoczynek • Dominikana: Puerto Plata BlueBay Villas Doradas",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:37+00:00"
   },
   {
    "key": "2027-01-13-Wrocław-1063 opinie Reef & Beach Resort + Safari Zanzibar Jambiani",
@@ -4142,17 +4120,6 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
-   "key": "2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "price": 9103,
-   "when": "04.01.2027 (9 dni), Warszawa · te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
    "key": "2027-01-16-Gdańsk-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
    "price": 9130,
    "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
@@ -4262,6 +4229,17 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
+   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
+   "price": 9358,
+   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
    "key": "Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino-2027-01-13-Warszawa-Okęcie",
    "price": 9399,
    "when": "13.01 – 21.01.2027 (8 dni), Warszawa-Okęcie · Punta Cana Lopesan Caoba Lagoon Resort, Spa & Casino",
@@ -4302,17 +4280,6 @@
    "dest": "Wycieczka: Sri Lanka",
    "id": "TUI wycieczka:w-srilanka:2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
-   "price": 9609,
-   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4368,6 +4335,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
+   "price": 10109,
+   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
    "key": "2027-01-19-Kraków-inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
    "price": 10164,
    "when": "19.01 – 27.01.2027 (6 nocy), Kraków · inii Shilla Monogram Quangnam Danang Wietnam Da Nang Da Nang",
@@ -4419,17 +4397,6 @@
    "dest": "Wycieczka: Malediwy",
    "id": "Rainbow wycieczka:w-malediwy:2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
    "limit": 3000
-  },
-  {
-   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
-   "price": 10359,
-   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Casuarina Resort & Spa",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-09-Warszawa- Jalsa Beach Hotel & SPA Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
@@ -4485,17 +4452,6 @@
    "id": "Rainbow wycieczka:w-malediwy:2027-01-07-Katowice-kiem na Malediwach Triton Prestige Seaview & Spa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T08:47+00:00"
-  },
-  {
-   "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "price": 10461,
-   "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Rajskie wakacje, Ocean V Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T03:27+00:00"
   },
   {
    "key": "Punta Cana Hotel Lopesan Costa Bávaro Resort, Spa & Casino-2027-01-9-Warszawa-Okęcie",
@@ -4560,15 +4516,26 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-09-Warszawa-, Casuarina Resort & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "price": 10632,
-   "when": "09.01.2027 (17 dni), Warszawa · , Casuarina Resort & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
+   "key": "2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 10640,
+   "when": "09.01.2027 (17 dni), Warszawa · Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
    "url": "https://r.pl/mauritius/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-, Casuarina Resort & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Rajskie wakacje, Ocean V Coral Azur Beach Resort (w cenie) zmień hotel",
    "limit": 3000,
-   "seen_at": "2027-01-02T03:27+00:00"
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
+   "price": 10659,
+   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
   },
   {
    "key": "2027-01-07-Katowice-ana: Samana Eurostars Grand Cayacoa (ex. Bahia Principe Grand Cayacoa)",
@@ -4593,6 +4560,17 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
+   "key": "2027-01-09-Warszawa-, Casuarina Resort & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 10810,
+   "when": "09.01.2027 (17 dni), Warszawa · , Casuarina Resort & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-, Casuarina Resort & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
    "key": "2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
    "price": 10818,
    "when": "03.01.2027 (9 dni), Warszawa · inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Explore Akumal",
@@ -4613,17 +4591,6 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-pinie Sheraton Kosgoda Turtle Beach Resort Sri Lanka Kosgoda",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
-   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
-   "price": 10909,
-   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Ocean V",
-   "limit": 3000,
-   "seen_at": "2027-01-01T14:07+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3717 opinii Avani Kalutara Resort Sri Lanka Kalutara",
@@ -4731,28 +4698,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-09-Warszawa-ond Boutique Hotel & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "price": 11911,
-   "when": "09.01.2027 (17 dni), Warszawa · ond Boutique Hotel & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-ond Boutique Hotel & Spa Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T03:27+00:00"
-  },
-  {
-   "key": "2027-01-09-Warszawa- wakacje, Zilwa Attitude Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "price": 11982,
-   "when": "09.01.2027 (17 dni), Warszawa ·  wakacje, Zilwa Attitude Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- wakacje, Zilwa Attitude Jalsa Beach Hotel & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T03:27+00:00"
-  },
-  {
    "key": "2027-01-03-Warszawa-syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
    "price": 11986,
    "when": "03.01.2027 (16 dni), Warszawa · syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
@@ -4762,6 +4707,17 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-syk, Gwatemala i Belize) Bluebay Grand Esmeralda (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T09:22+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa-ond Boutique Hotel & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 12090,
+   "when": "09.01.2027 (17 dni), Warszawa · ond Boutique Hotel & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-ond Boutique Hotel & Spa Coral Azur Beach Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
   },
   {
    "key": "2027-01-20-Poznań-zegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Pongwe Beach Hotel",
@@ -4786,6 +4742,28 @@
    "seen_at": "2027-01-01T14:07+00:00"
   },
   {
+   "key": "2027-01-09-Warszawa- wakacje, Zilwa Attitude Coral Azur Beach Resort (w cenie) zmień hotel",
+   "price": 12161,
+   "when": "09.01.2027 (17 dni), Warszawa ·  wakacje, Zilwa Attitude Coral Azur Beach Resort (w cenie) zmień hotel",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa- wakacje, Zilwa Attitude Coral Azur Beach Resort (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
+   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
+   "price": 12288,
+   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
+   "url": "https://r.pl/mauritius/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Mauritius",
+   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
+   "limit": 3000,
+   "seen_at": "2027-01-02T09:37+00:00"
+  },
+  {
    "key": "2027-01-13-Warszawa-Chopina-294 opinie Dreamland, Maldives Malediwy Atol Baa",
    "price": 12314,
    "when": "13.01 – 20.01.2027 (6 nocy), Warszawa-Chopina · 294 opinie Dreamland, Maldives Malediwy Atol Baa",
@@ -4806,17 +4784,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-ły Last Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Cancun",
    "limit": 3000,
    "seen_at": "2027-01-02T08:37+00:00"
-  },
-  {
-   "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
-   "price": 12539,
-   "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
-   "url": "https://r.pl/mauritius/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Mauritius",
-   "id": "Rainbow wycieczka:w-mauritius:2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
-   "limit": 3000,
-   "seen_at": "2027-01-02T03:02+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-Thulhagiri Island Resort and Spa Malediwy Północny Atol Male",
@@ -5038,15 +5005,15 @@
    "seen_at": "2027-01-02T05:32+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
    "limit": 3000,
-   "seen_at": "2027-01-02T09:11+00:00"
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-poczynek • Tajlandia: Phuket Radisson Blu Resort Phuket Mai Khao Beach",
