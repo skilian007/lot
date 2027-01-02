@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T11:32+00:00",
+ "checked": "2027-01-02T11:37+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -1453,17 +1453,6 @@
    "seen_at": "2027-01-02T00:02+00:00"
   },
   {
-   "key": "2027-01-05-Warszawa-t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "price": 5180,
-   "when": "05.01.2027 (9 dni), Warszawa · t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "url": "https://r.pl/kenia/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Kenia",
-   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-t Minute! Wypoczynek • Kenia: Galu Neptune Paradise Beach Resort & SPA",
-   "limit": 3000,
-   "seen_at": "2027-01-02T09:02+00:00"
-  },
-  {
    "key": "2027-01-26-Warszawa-Chopina-301 opinii Bahari Beach Hotel Kenia Nyali Beach",
    "price": 5223,
    "when": "26.01 – 03.02.2027 (7 nocy), Warszawa-Chopina · 301 opinii Bahari Beach Hotel Kenia Nyali Beach",
@@ -1484,6 +1473,17 @@
    "id": "TUI wycieczka:w-kenia:2027-01-26-Warszawa-Chopina-7982 opinie Voyager Beach Resort Kenia Nyali Beach",
    "limit": 3000,
    "seen_at": "2027-01-01T07:42+00:00"
+  },
+  {
+   "key": "2027-01-05-Warszawa-st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
+   "price": 5233,
+   "when": "05.01.2027 (9 dni), Warszawa · st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
+   "url": "https://r.pl/kenia/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Kenia",
+   "id": "Rainbow wycieczka:w-kenia:2027-01-05-Warszawa-st Minute! Wypoczynek • Kenia: Galu Neptune Village Beach Resort & SPA",
+   "limit": 3000,
+   "seen_at": "2027-01-02T10:10+00:00"
   },
   {
    "key": "2027-01-27-Wrocław-1288 opinii Paradise Beach Resort Tylko w TUI Zanzibar Uroa",
@@ -3747,6 +3747,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-26-Warszawa-Chopina-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
+   "price": 8410,
+   "when": "26.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · 1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-26-Warszawa-Chopina-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:37+00:00"
+  },
+  {
    "key": "2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
    "price": 8503,
    "when": "27.01 – 04.02.2027 (7 nocy), Katowice · re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
@@ -3823,6 +3834,17 @@
    "limit": 3000
   },
   {
+   "key": "2027-01-26-Warszawa-Chopina-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "price": 8580,
+   "when": "26.01 – 02.02.2027 (6 nocy), Warszawa-Chopina · onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Tajlandia",
+   "id": "TUI wycieczka:w-tajlandia:2027-01-26-Warszawa-Chopina-onych Last minute Jasmine 59 Hotel Tajlandia Bangkok Bangkok",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:37+00:00"
+  },
+  {
    "key": "2027-01-26-Wrocław-HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8599,
    "when": "26.01 – 03.02.2027 (7 nocy), Wrocław · HM Playa del Carmen Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3876,17 +3898,6 @@
    "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
-  },
-  {
-   "key": "2027-01-18-Warszawa-Chopina-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
-   "price": 8670,
-   "when": "18.01 – 25.01.2027 (6 nocy), Warszawa-Chopina · 1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-18-Warszawa-Chopina-1070 opinii Mytt Hotel Pattaya Tajlandia Bangkok Pattaya",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
   },
   {
    "key": "2027-01-19-Kraków-nie Vinpearl Resort & Golf Nam Hoi An Wietnam Da Nang Hoi An",
@@ -4218,17 +4229,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-10-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
-   "price": 9348,
-   "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
-   "url": "https://www.tui.pl/wypoczynek/tajlandia/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Tajlandia",
-   "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
    "key": "2027-01-09-Warszawa-Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
    "price": 9358,
    "when": "09.01.2027 (17 dni), Warszawa · Last Minute! Wypoczynek • Mauritius: Port Luis Jalsa Beach Hotel & SPA",
@@ -4387,6 +4387,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-Minute! Wypoczynek • Dominikana: Puerto Plata Casa Marina Beach & Reef",
    "limit": 3000,
    "seen_at": "2027-01-02T10:37+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "price": 10302,
+   "when": "07.01.2027 (16 dni), Warszawa · sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-sencja Wietnamu z Phu Quoc SOL by Melia Phu Quoc (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T11:37+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-egóły Last Minute! Wypoczynek • Malediwy: Atol Male Hotel 78 Guraidhoo",
@@ -4696,17 +4707,6 @@
    "id": "TUI wycieczka:w-srilanka:2027-01-17-Warszawa-Chopina-3817 opinii The Eden Beruwala Sri Lanka Beruwala",
    "limit": 3000,
    "seen_at": "2027-01-02T09:27+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "price": 11538,
-   "when": "07.01.2027 (16 dni), Warszawa · etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-etnamu z Phu Quoc Vinpearl Resort Phu Quoc & Spa (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T11:27+00:00"
   },
   {
    "key": "2027-01-13-Warszawa-Chopina-13028 opinii Villa Park Sun Island Malediwy Atol Ari",
