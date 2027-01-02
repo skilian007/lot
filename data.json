@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T12:13+00:00",
+ "checked": "2027-01-02T12:17+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -58,7 +58,7 @@
    "price": 0,
    "hint": 0,
    "url": "https://www.fly4free.pl/usa-i-izrael-znow-atakuja-iran-samolot-lot-zawrocil-do-warszawy-sa-odwolane-loty-z-polski-sa-wybuchy-w-dubaju/",
-   "when": "USA i Izrael znów atakują Iran. Samolot LOT zawrócił do Warszawy, są odwołane loty z Polski i ofiara śmiertelna w Dubaju",
+   "when": "USA i Izrael znów atakują Iran. Odwołane wszystkie loty z Polski do Tel Awiwu, do Dubaju wielogodzinne opóźnienia",
    "date": "2027-01-02T08:27+00:00",
    "source": "Serwis",
    "dest": "fly4free.pl",
@@ -2558,17 +2558,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "price": 6264,
-   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "url": "https://r.pl/tanzania/zanzibar/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:07+00:00"
-  },
-  {
    "key": "Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery-2027-01-11-Warszawa-Okęcie",
    "price": 6299,
    "when": "11.01 – 19.01.2027 (8 dni), Warszawa-Okęcie · Tajlandia , Pattaya Veranda Resort Pattaya Na Jomtien MGallery",
@@ -2622,17 +2611,6 @@
    "seen_at": "2027-01-02T04:52+00:00"
   },
   {
-   "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "price": 6379,
-   "when": "07.01.2027 (9 dni), Katowice · nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "url": "https://r.pl/dominikana/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
-   "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
-  },
-  {
    "key": "2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
    "price": 6379,
    "when": "07.01.2027 (9 dni), Katowice · ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
@@ -2642,6 +2620,17 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-ata Egzotyka light - Dominikana - Caribbean Vibe, Playa Bachata Resort",
    "limit": 3000,
    "seen_at": "2027-01-02T12:07+00:00"
+  },
+  {
+   "key": "2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "price": 6379,
+   "when": "07.01.2027 (9 dni), Katowice · nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "url": "https://r.pl/dominikana/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "Rainbow wycieczka:w-dominikana:2027-01-07-Katowice-nikana: Puerto Plata Egzotyka Light - Dominikana, Playa Bachata Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T07:42+00:00"
   },
   {
    "key": "Zanzibar-2027-01-13-Gdańsk",
@@ -3187,6 +3176,17 @@
    "id": "Rainbow wycieczka:w-tajlandia:2027-01-05-Warszawa-nane oblicze Tajlandii light Phuket Merlin Hotel (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T12:13+00:00"
+  },
+  {
+   "key": "2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "price": 7488,
+   "when": "06.01.2027 (9 dni), Poznań ·  Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "url": "https://r.pl/tanzania/zanzibar/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Zanzibar",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań- Bestseller Wypoczynek • Tanzania: Zanzibar Sultan Sands Island Resort",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:17+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-y ulubionych Last minute U Hua Hin Tajlandia Bangkok Hua Hin",
@@ -3835,6 +3835,17 @@
    "seen_at": "2027-01-02T07:42+00:00"
   },
   {
+   "key": "2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "price": 8505,
+   "when": "07.01.2027 (16 dni), Warszawa · od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-od Morning, Vietnam z Phu Quoc Muong Thanh Hotel (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:17+00:00"
+  },
+  {
    "key": "2027-01-19-Wrocław-smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8508,
    "when": "19.01 – 27.01.2027 (7 nocy), Wrocław · smeralda Dla rodzin Meksyk Półwysep Jukatan Playa del Carmen",
@@ -4282,17 +4293,6 @@
    "seen_at": "2027-01-02T12:03+00:00"
   },
   {
-   "key": "2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "price": 9689,
-   "when": "07.01.2027 (16 dni), Warszawa ·  Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa- Esencja Wietnamu z Phu Quoc Amarin Resort & SPA (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:07+00:00"
-  },
-  {
    "key": "2027-01-14-Warszawa- Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
    "price": 9833,
    "when": "14.01.2027 (11 dni), Warszawa ·  Last Minute! Wypoczynek • Malediwy: Atol Maafushi Kaani Village & Spa",
@@ -4313,6 +4313,17 @@
    "id": "TUI wycieczka:w-malediwy:2027-01-13-Warszawa-Chopina- opinii Kandima Dla rodzin Malediwy Południowy Atol Nilandhe",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "price": 9919,
+   "when": "07.01.2027 (16 dni), Warszawa · cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-cja Wietnamu z Phu Quoc Movenpick Resort Waverly (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:03+00:00"
   },
   {
    "key": "2027-01-20-Poznań-inute! Wypoczynek • Tanzania: Zanzibar Sea Cliff Resort & SPA Zanzibar",
@@ -4709,17 +4720,6 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-09-Katowice-ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "price": 11697,
-   "when": "09.01.2027 (16 dni), Katowice · ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-09-Katowice-ielka azjatycka przygoda Cholchan Pattaya Resort (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:13+00:00"
-  },
-  {
    "key": "2027-01-09-Warszawa-Happy Hours Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
    "price": 11788,
    "when": "09.01.2027 (17 dni), Warszawa · Happy Hours Wypoczynek • Mauritius: Port Luis The Ravenala Attitude",
@@ -5005,15 +5005,26 @@
    "seen_at": "2027-01-02T11:47+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T07:42+00:00"
+   "seen_at": "2027-01-02T09:11+00:00"
+  },
+  {
+   "key": "2027-01-08-Poznań- Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
+   "price": 15081,
+   "when": "08.01.2027 (16 dni), Poznań ·  Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
+   "url": "https://r.pl/wietnam/last-minute",
+   "source": "Rainbow wycieczka",
+   "dest": "Wycieczka: Wietnam",
+   "id": "Rainbow wycieczka:w-wietnam:2027-01-08-Poznań- Wietnam Wielka azjatycka przygoda Melia Pattaya (w cenie) zmień hotel",
+   "limit": 3000,
+   "seen_at": "2027-01-02T12:17+00:00"
   },
   {
    "key": "2027-01-14-Warszawa-e! Wypoczynek • Malediwy: Atol Male - Atol Kaafu Adaaran Club Rannalhi",
@@ -5089,17 +5100,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Katowice- Luxury Boutique Hotel Royal Island Resort & Spa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T12:13+00:00"
-  },
-  {
-   "key": "2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "price": 18586,
-   "when": "07.01.2027 (16 dni), Warszawa · Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "url": "https://r.pl/wietnam/last-minute",
-   "source": "Rainbow wycieczka",
-   "dest": "Wycieczka: Wietnam",
-   "id": "Rainbow wycieczka:w-wietnam:2027-01-07-Warszawa-Good Morning, Vietnam z Phu Quoc Regent Phu Quoc (w cenie) zmień hotel",
-   "limit": 3000,
-   "seen_at": "2027-01-02T12:03+00:00"
   },
   {
    "key": "2027-01-05-Warszawa-Szczegóły Happy Hours Wypoczynek • Tajlandia: Phuket COMO Point Yamu",
