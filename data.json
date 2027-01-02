@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T05:39+00:00",
+ "checked": "2027-01-02T05:42+00:00",
  "status": {
   "Rainbow Tajlandia – Bangkok bangkok": "3 ofert",
   "Itaka Tajlandia – Bangkok bangkok": "19 ofert",
@@ -28,7 +28,7 @@
   "TUI wycieczka Wycieczka: Meksyk oferty-last-minute": "19 ofert",
   "Rainbow wycieczka Wycieczka: Meksyk meksyk": "10 ofert",
   "Itaka wycieczka Wycieczka: Dominikana dominikana": "12 ofert",
-  "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "19 ofert",
+  "TUI wycieczka Wycieczka: Dominikana oferty-last-minute": "20 ofert",
   "Rainbow wycieczka Wycieczka: Dominikana dominikana": "10 ofert",
   "Itaka wycieczka Wycieczka: Tajlandia tajlandia": "15 ofert",
   "TUI wycieczka Wycieczka: Tajlandia oferty-last-minute": "20 ofert",
@@ -3085,17 +3085,6 @@
    "limit": 3000
   },
   {
-   "key": "2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "price": 7395,
-   "when": "09.01 – 17.01.2027 (7 nocy), Wrocław · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-09-Wrocław-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:42+00:00"
-  },
-  {
    "key": "2027-02",
    "price": 7399,
    "when": "najtaniej w: lut 2027",
@@ -3300,6 +3289,17 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
+   "key": "2027-01-27-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
+   "price": 7669,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
    "key": "Zanzibar-2027-03-10-Poznań",
    "price": 7699,
    "when": "10.03 – 18.03.2027 (8 dni), Poznań · Zanzibar",
@@ -3319,16 +3319,6 @@
    "id": "Rainbow wycieczka:w-srilanka:2027-01-07-Poznań- Sri Lanka - Łza z policzka Indii Club Waskaduwa (w cenie) zmień hotel",
    "limit": 3000,
    "seen_at": "2027-01-02T03:27+00:00"
-  },
-  {
-   "key": "2027-01-13-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
-   "price": 7767,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-tions by Hodelpa Juan Dolio Dominikana Punta Cana Juan Dolio",
-   "limit": 3000
   },
   {
    "key": "2027-01-25-Warszawa-Chopina-opinii Novotel Saigon Centre Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3575,6 +3565,17 @@
    "seen_at": "2027-01-01T21:32+00:00"
   },
   {
+   "key": "2027-01-27-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "price": 8096,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
    "key": "2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "price": 8116,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
@@ -3584,6 +3585,17 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-10-Warszawa-Chopina-ok Sukhumvit 11 by Kingston Hotels Tajlandia Bangkok Bangkok",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
+  },
+  {
+   "key": "2027-01-27-Katowice-pinii Impressive Punta Cana Dominikana Punta Cana Punta Cana",
+   "price": 8138,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · pinii Impressive Punta Cana Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-pinii Impressive Punta Cana Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-25-Warszawa-Chopina-n Saigon-Luxury Design Hotel Wietnam Ho Chi Minh Ho Chi Minh",
@@ -3650,6 +3662,17 @@
    "seen_at": "2027-01-02T04:32+00:00"
   },
   {
+   "key": "2027-01-27-Katowice- Spa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8262,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice ·  Spa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice- Spa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
    "key": "2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
    "price": 8294,
    "when": "07.01 – 15.01.2027 (7 nocy), Warszawa-Chopina · 531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
@@ -3659,6 +3682,17 @@
    "id": "TUI wycieczka:w-dominikana:2027-01-07-Warszawa-Chopina-531 opinii Villa Taina Dominikana Puerto Plata Cabarete",
    "limit": 3000,
    "seen_at": "2027-01-02T04:42+00:00"
+  },
+  {
+   "key": "2027-01-27-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
+   "price": 8297,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice ·  Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-12-Warszawa-Chopina-d at Central Plaza Ladprao Bangkok Tajlandia Bangkok Bangkok",
@@ -3680,6 +3714,17 @@
    "dest": "Wycieczka: Dominikana",
    "id": "Itaka wycieczka:w-dominikana:Punta Cana Beach & Spa Resort-2027-01-9-Warszawa-Okęcie",
    "limit": 3000
+  },
+  {
+   "key": "2027-01-27-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8312,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice ·  Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-19-Warszawa-Chopina-opinie Ravindra Beach Resort & Spa Tajlandia Bangkok Pattaya",
@@ -3715,14 +3760,26 @@
    "seen_at": "2027-01-01T15:52+00:00"
   },
   {
-   "key": "2027-01-13-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 8377,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "key": "2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
+   "price": 8403,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
    "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Coco Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-re La Romana Dla rodzin Dominikana Punta Cana Playa Bayahibe",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
+   "key": "2027-01-27-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8432,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-18-Warszawa-Chopina-13475 opinii Riu Santa Fe Aquapark Meksyk Cabo San Lucas",
@@ -3758,16 +3815,6 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 8534,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-plore Punta Cana Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-10-Warszawa-Chopina-2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
    "price": 8536,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · 2036 opinii Veranda Resort Hua Hin Tajlandia Bangkok Hua Hin",
@@ -3779,14 +3826,15 @@
    "seen_at": "2027-01-02T04:27+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
-   "price": 8537,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
+   "key": "2027-01-27-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8541,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
    "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-nie Viva Miches by Wyndham Tylko w TUI Dominikana Punta Cana",
-   "limit": 3000
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-07-Katowice-3905 opinii Club Palm Bay Sri Lanka Marawila",
@@ -3832,14 +3880,15 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 8643,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "key": "2027-01-10-Gdańsk-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 8625,
+   "when": "10.01 – 18.01.2027 (7 nocy), Gdańsk · e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-uesa Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-10-Gdańsk-e & Spa Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-16-Gdańsk-lonia Yucatan Beach Meksyk Półwysep Jukatan Puerto Aventuras",
@@ -3907,6 +3956,17 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
+   "key": "2027-01-27-Katowice-a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
+   "price": 8789,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
    "key": "2027-01-26-Wrocław-Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
    "price": 8797,
    "when": "26.01 – 03.02.2027 (7 nocy), Wrocław · Tequila Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
@@ -3929,6 +3989,17 @@
    "seen_at": "2027-01-01T12:32+00:00"
   },
   {
+   "key": "2027-01-27-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 8808,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
    "key": "2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
    "price": 8837,
    "when": "06.01.2027 (9 dni), Poznań · eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
@@ -3938,16 +4009,6 @@
    "id": "Rainbow wycieczka:w-zanzibar:2027-01-06-Poznań-eller Wypoczynek • Tanzania: Zanzibar Neptune Pwani Beach Resort & Spa",
    "limit": 3000,
    "seen_at": "2027-01-01T17:12+00:00"
-  },
-  {
-   "key": "2027-01-13-Katowice-a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
-   "price": 8845,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-a Games Dla rodzin Aquapark Dominikana Punta Cana Uvero Alto",
-   "limit": 3000
   },
   {
    "key": "2027-01-07-Poznań-nia Sri Lanka Esencja Cejlonu Club Hotel Dolphin (w cenie) zmień hotel",
@@ -3994,34 +4055,48 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 9020,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
+   "key": "2027-01-27-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
+   "price": 9001,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
    "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Sand Tylko w TUI Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
-   "price": 9101,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "key": "2027-01-14-Poznań-Wyndham Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "price": 9034,
+   "when": "14.01 – 22.01.2027 (7 nocy), Poznań · Wyndham Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
    "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
-   "limit": 3000
+   "dest": "Wycieczka: Meksyk",
+   "id": "TUI wycieczka:w-meksyk:2027-01-14-Poznań-Wyndham Tylko w TUI Meksyk Półwysep Jukatan Playa del Carmen",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
-   "price": 9103,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
+   "key": "2027-01-27-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
+   "price": 9062,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice · Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
    "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
    "source": "TUI wycieczka",
    "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-pe Aquamarine Dla dorosłych Dominikana Punta Cana Punta Cana",
-   "limit": 3000
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice-Cana Princess Dla dorosłych Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
+  },
+  {
+   "key": "2027-01-27-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
+   "price": 9120,
+   "when": "27.01 – 04.02.2027 (7 nocy), Katowice ·  Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
+   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
+   "source": "TUI wycieczka",
+   "dest": "Wycieczka: Dominikana",
+   "id": "TUI wycieczka:w-dominikana:2027-01-27-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
+   "limit": 3000,
+   "seen_at": "2027-01-02T05:42+00:00"
   },
   {
    "key": "2027-01-16-Gdańsk-nclusive Tylko w TUI Aquapark Meksyk Półwysep Jukatan Cancun",
@@ -4044,26 +4119,6 @@
    "id": "TUI wycieczka:w-tajlandia:2027-01-13-Warszawa-Chopina- opinii Oriental Residence Bangkok Tajlandia Bangkok Bangkok",
    "limit": 3000,
    "seen_at": "2027-01-02T04:27+00:00"
-  },
-  {
-   "key": "2027-01-13-Katowice- Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 9182,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Bavaro Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
-  },
-  {
-   "key": "2027-01-13-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 9211,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Deluxe Princess Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
   },
   {
    "key": "2027-01-19-Kraków-187 opinii Prince Hotel Da Nang Wietnam Da Nang Da Nang",
@@ -4109,16 +4164,6 @@
    "seen_at": "2027-01-02T04:42+00:00"
   },
   {
-   "key": "2027-01-13-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
-   "price": 9323,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice ·  Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice- Bambu Tylko w TUI Aquapark Dominikana Punta Cana Punta Cana",
-   "limit": 3000
-  },
-  {
    "key": "2027-01-10-Warszawa-Chopina-ubionych Last minute Amari Pattaya Tajlandia Bangkok Pattaya",
    "price": 9327,
    "when": "10.01 – 17.01.2027 (6 nocy), Warszawa-Chopina · ubionych Last minute Amari Pattaya Tajlandia Bangkok Pattaya",
@@ -4139,17 +4184,6 @@
    "id": "Rainbow wycieczka:w-meksyk:2027-01-03-Warszawa-inute! Wypoczynek • Meksyk: Riviera Maya Bahia Principe Escape Tequila",
    "limit": 3000,
    "seen_at": "2027-01-01T17:02+00:00"
-  },
-  {
-   "key": "2027-01-16-Gdańsk-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "price": 9336,
-   "when": "16.01 – 24.01.2027 (7 nocy), Gdańsk · Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "url": "https://www.tui.pl/wypoczynek/meksyk/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Meksyk",
-   "id": "TUI wycieczka:w-meksyk:2027-01-16-Gdańsk-Cancun Tylko w TUI Dla rodzin Meksyk Półwysep Jukatan Cancun",
-   "limit": 3000,
-   "seen_at": "2027-01-02T04:42+00:00"
   },
   {
    "key": "2027-01-10-Warszawa-Chopina-9076 opinii SO/ Bangkok Tajlandia Bangkok Bangkok",
@@ -4182,16 +4216,6 @@
    "id": "Rainbow wycieczka:w-dominikana:2027-01-04-Warszawa-te! Wypoczynek • Dominikana: Puerto Plata Iberostar Waves Costa Dorada",
    "limit": 3000,
    "seen_at": "2027-01-01T15:52+00:00"
-  },
-  {
-   "key": "2027-01-13-Katowice-Cana Beach & Spa Dla rodzin Dominikana Punta Cana Punta Cana",
-   "price": 9407,
-   "when": "13.01 – 21.01.2027 (7 nocy), Katowice · Cana Beach & Spa Dla rodzin Dominikana Punta Cana Punta Cana",
-   "url": "https://www.tui.pl/wypoczynek/dominikana/oferty-last-minute",
-   "source": "TUI wycieczka",
-   "dest": "Wycieczka: Dominikana",
-   "id": "TUI wycieczka:w-dominikana:2027-01-13-Katowice-Cana Beach & Spa Dla rodzin Dominikana Punta Cana Punta Cana",
-   "limit": 3000
   },
   {
    "key": "2027-01-07-Katowice-5083 opinie Club Hotel Dolphin Sri Lanka Waikkal",
@@ -4968,15 +4992,15 @@
    "seen_at": "2027-01-01T15:07+00:00"
   },
   {
-   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "key": "2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "price": 14691,
-   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "when": "20.01.2027 (9 dni), Poznań · Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "url": "https://r.pl/tanzania/zanzibar/last-minute",
    "source": "Rainbow wycieczka",
    "dest": "Wycieczka: Zanzibar",
-   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Amaluna",
+   "id": "Rainbow wycieczka:w-zanzibar:2027-01-20-Poznań-Szczegóły Last Minute! Wypoczynek • Tanzania: Zanzibar Jaz Adonia",
    "limit": 3000,
-   "seen_at": "2027-01-02T02:47+00:00"
+   "seen_at": "2027-01-01T18:42+00:00"
   },
   {
    "key": "2027-01-03-Warszawa-t Minute! Wypoczynek • Meksyk: Cancun Iberostar Selection Coral Cancun",
